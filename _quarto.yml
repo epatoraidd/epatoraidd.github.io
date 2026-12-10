@@ -52,4 +52,8 @@ format:
   html:
     theme: [cosmo, _includes/stile.scss]
     toc: false
+    grid:                 # larghezza delle colonne (default di Quarto: 250px, 800px, 250px)
+      sidebar-width: 260px
+      body-width: 1300px
+      margin-width: 100px
     include-in-header: _includes/password.html   # schermata con password: strumenti/imposta_password.sh

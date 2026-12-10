@@ -90,15 +90,15 @@ Dallo zip `lasso_cox_25novembre2026.zip` (claude.ai), da rendere parametrici sul
 - `python/cv_rsf_cox_globuli_bianchi_novembre25_2026.py`, `python/figura_spline_novembre25_2026.py`
 Possibile anche l'analisi di luglio 2026 in `../lasso_cox_luglio2026`.
 
-## Pubblicazione (non ancora fatta)
+## Pubblicazione
 
-- Visibilità del repository da decidere (vedi `CLAUDE.local.md`). Il sito GitHub Pages è comunque pubblico:
-  serve l'accordo dei coautori prima di attivarlo.
-- Passi: `git init` -> `git status` (nessun file di data/) -> primo commit -> `gh repo create` (dopo conferma)
-  -> `quarto publish gh-pages` una volta -> Settings/Pages sorgente `gh-pages` -> workflow
-  `.github/workflows/publish.yml` (quarto-actions setup@v2 + publish@v2, `target: gh-pages`,
-  `permissions: contents: write`), che ripubblica a ogni push su `main` senza rieseguire R.
-- Chiedere conferma prima di ogni push e di ogni creazione di repository.
+- Repository pubblico `epatoraidd/epatoraidd.github.io` (creato il 2026-12-10), sito https://epatoraidd.github.io.
+  Pubblico anche il codice e i risultati aggregati; i dati per paziente restano fuori (`.gitignore`).
+- GitHub Pages legge il ramo `gh-pages` (root). Il workflow `.github/workflows/publish.yml` ripubblica il sito a
+  ogni push su `main` senza rieseguire R: dopo ogni analisi fare `quarto render` in locale e committare `_freeze/`.
+- Per ora è pubblicata solo la selezione LASSO-Cox (estrazione 2026-11-25). Cox, RSF e validazione incrociata
+  non sono ancora pubblicati.
+- Chiedere conferma prima di ogni push che aggiunge analisi o risultati nuovi.
 
 ## Convenzioni
 

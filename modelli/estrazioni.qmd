@@ -3,12 +3,21 @@ title: "Estrazioni e coorti"
 ---
 
 ```{r}
+# Link alle pagine di analisi esistenti per un'estrazione: modelli/<area>/<id>.qmd
+NOMI_AREE <- c("selezione-lasso" = "LASSO-Cox", cox = "Cox", rsf = "RSF", "confronto-cv" = "Confronto CV")
+link_analisi <- function(id) {
+  f <- list.files("modelli", pattern = paste0("^", id, "\\.qmd$"), recursive = TRUE)
+  if (!length(f)) return("")
+  aree <- dirname(f)
+  etichette <- ifelse(aree %in% names(NOMI_AREE), NOMI_AREE[aree], aree)
+  paste(sprintf("[%s](%s)", etichette, sub("\\.qmd$", ".html", f)), collapse = ", ")
+}
 estrazioni <- lapply(sort(list.files("estrazioni", "\\.yml$", full.names = TRUE)), yaml::read_yaml)
 righe <- do.call(rbind, lapply(estrazioni, function(e) do.call(rbind, lapply(names(e$coorti), function(k) {
   c <- e$coorti[[k]]
   data.frame(Estrazione = e$id, `Pazienti nel database` = e$pazienti, Visite = e$visite,
              Coorte = k, Pazienti = c$pazienti, Eventi = c$eventi,
-             Esito = gsub("_", " ", c$esito), check.names = FALSE)
+             Esito = gsub("_", " ", c$esito), Analisi = link_analisi(e$id), check.names = FALSE)
 }))))
 knitr::kable(righe, row.names = FALSE)
 ```

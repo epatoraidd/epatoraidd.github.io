@@ -1,0 +1,14 @@
+/*-- scss:defaults --*/
+// Colori del logo rAIdD Epato
+$primary: #6A1424;
+$link-color: #0f7a6f;
+$body-color: #2B1A1C;
+$headings-color: #6A1424;
+
+/*-- scss:rules --*/
+.sidebar-navigation .sidebar-item a.active { color: $primary; font-weight: 600; }
+.quarto-sidebar-footer a.esci {
+  display: inline-block; margin-top: .5rem; padding: .3rem .9rem; border-radius: 6px;
+  border: 1px solid #6A1424; color: #6A1424; text-decoration: none; font-size: .9rem;
+}
+.quarto-sidebar-footer a.esci:hover { background: #6A1424; color: #fff; }

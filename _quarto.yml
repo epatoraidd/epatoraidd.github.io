@@ -5,6 +5,8 @@ project:
   render:
     - index.qmd
     - modelli/**/*.qmd
+  resources:
+    - immagini/
 
 lang: it
 
@@ -17,15 +19,21 @@ execute:
 website:
   title: "epatoraidd"
   site-url: "https://epatoraidd.github.io"
+  favicon: immagini/favicon.svg
   page-navigation: true
   sidebar:
-    style: docked
+    style: floating
+    logo: immagini/logo.svg
+    logo-alt: "rAIdD Epato"
+    footer: '<a href="?esci" class="esci">Esci</a>'
     search: true
     contents:
       - index.qmd
       - modelli/estrazioni.qmd
       - section: "Selezione LASSO-Cox"
-        contents: modelli/selezione-lasso/*.qmd
+        href: modelli/selezione-lasso/index.qmd
+        contents:   # una riga per estrazione, la piu' recente in alto
+          - modelli/selezione-lasso/2026-11-25.qmd
       # Nuove sezioni (aggiungere quando esiste almeno una pagina):
       # - section: "Cox"
       #   contents: modelli/cox/*.qmd
@@ -38,5 +46,6 @@ website:
 
 format:
   html:
-    theme: cosmo
-    toc: true
+    theme: [cosmo, _includes/stile.scss]
+    toc: false
+    include-in-header: _includes/password.html   # schermata con password: strumenti/imposta_password.sh

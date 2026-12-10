@@ -3,6 +3,8 @@ title: "Modelli predittivi in epatologia"
 subtitle: "Gruppo ML4H (Joint Group), Università di Messina"
 ---
 
+![](immagini/logo.svg){fig-align="center" width="420px" fig-alt="rAIdD Epato"}
+
 ::: {.callout-warning}
 ## Risultati preliminari
 Le analisi di questo sito sono in corso e non ancora sottoposte a revisione.

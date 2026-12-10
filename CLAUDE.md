@@ -41,6 +41,8 @@ _freeze/                  output congelati di Quarto: si committa
 2. Lanciare gli script con l'id: i risultati vanno in `results/<id>/<area>/`.
 3. Pagina: copiare `modelli/<area>/<id precedente>.qmd` in `modelli/<area>/<id>.qmd` e cambiare `ESTRAZIONE`
    (e i commenti, che vanno riscritti sui nuovi numeri).
+   Aggiungere la pagina nella sezione della sidebar in `_quarto.yml` (elenco esplicito: i glob di Quarto
+   in una sezione con `href` creano sottomenu per cartella).
 4. Nuovo modello: nuova cartella `modelli/<area>/` e nuova `section` nella sidebar di `_quarto.yml`
    (le sezioni commentate sono già predisposte). Funzioni di tabella/grafico in `R/funzioni/pagine.R`.
 5. `quarto render`, controllare, committare anche `_freeze/`. Aggiornare questo file.

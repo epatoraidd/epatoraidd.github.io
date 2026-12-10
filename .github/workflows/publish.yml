@@ -1,0 +1,23 @@
+# Ripubblica il sito su gh-pages a ogni push su main.
+# Non riesegue R: usa i risultati congelati in _freeze/ (committare _freeze/ dopo quarto render).
+name: Pubblica il sito
+
+on:
+  push:
+    branches: main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pubblica:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: quarto-dev/quarto-actions/setup@v2
+      - uses: quarto-dev/quarto-actions/publish@v2
+        with:
+          target: gh-pages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

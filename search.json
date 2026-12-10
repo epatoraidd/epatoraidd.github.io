@@ -1,5 +1,65 @@
 [
   {
+    "objectID": "modelli/selezione-lasso/index.html",
+    "href": "modelli/selezione-lasso/index.html",
+    "title": "Selezione LASSO-Cox",
+    "section": "",
+    "text": "Per ogni estrazione: frequenza di selezione di ciascun esame lungo il percorso del LASSO-Cox, calcolata su sottocampioni di metà dei pazienti.\n\n\n\n\n\n\n\n\n\n\nEstrazione\n\n\n\nCoorte e analisi\n\n\n\n\n\n\n\n\nEstrazione 25 novembre 2026\n\n\nSelezione LASSO-Cox: coorte 355 (92 eventi), esito con varici, tempo dalle date\n\n\n\n\n\n\nNessun risultato",
+    "crumbs": [
+      "Selezione LASSO-Cox"
+    ]
+  },
+  {
+    "objectID": "modelli/estrazioni.html",
+    "href": "modelli/estrazioni.html",
+    "title": "Estrazioni e coorti",
+    "section": "",
+    "text": "Estrazione\nPazienti nel database\nVisite\nCoorte\nPazienti\nEventi\nEsito\nAnalisi\n\n\n\n\n2026-11-25\n451\n1508\ncoorte355\n355\n92\ncon varici\nLASSO-Cox",
+    "crumbs": [
+      "Estrazioni e coorti"
+    ]
+  },
+  {
+    "objectID": "modelli/estrazioni.html#criteri-comuni",
+    "href": "modelli/estrazioni.html#criteri-comuni",
+    "title": "Estrazioni e coorti",
+    "section": "Criteri comuni",
+    "text": "Criteri comuni\n\nBaseline: per ogni paziente, primo valore non vuoto di ogni campo.\nEsito: prima visita di follow-up con una complicanza epatica (ascite, encefalopatia, sanguinamento gastrointestinale, HCC; varici a seconda della definizione dell’esito).\nTempo: anni tra la prima visita e la visita dell’evento, o l’ultima visita.",
+    "crumbs": [
+      "Estrazioni e coorti"
+    ]
+  },
+  {
+    "objectID": "modelli/estrazioni.html#coorti",
+    "href": "modelli/estrazioni.html#coorti",
+    "title": "Estrazioni e coorti",
+    "section": "Coorti",
+    "text": "Coorti\n\nEstrazione del 25 novembre 2026\n\ncoorte355: Criteri ed esito dell’analisi preliminare, senza i pazienti con una sola visita. Esclusi al baseline: ascite, encefalopatia, sanguinamento GI o HCC (47), varici (43), scompenso in atto (4); una sola visita (2).",
+    "crumbs": [
+      "Estrazioni e coorti"
+    ]
+  },
+  {
+    "objectID": "index.html#domanda",
+    "href": "index.html#domanda",
+    "title": "Modelli predittivi in epatologia",
+    "section": "Domanda",
+    "text": "Domanda\nQuali esami di laboratorio di routine, misurati alla prima visita, predicono la prima complicanza epatica in pazienti con epatopatia cronica compensata (coorte mista, prevalentemente HCV; circa il 30% cirrotici)?\nIl modello attuale (Random Survival Forest) usa quattro esami: piastrine, globuli bianchi, gammaglobuline e GGT.",
+    "crumbs": [
+      "Modelli predittivi in epatologia"
+    ]
+  },
+  {
+    "objectID": "index.html#organizzazione-del-sito",
+    "href": "index.html#organizzazione-del-sito",
+    "title": "Modelli predittivi in epatologia",
+    "section": "Organizzazione del sito",
+    "text": "Organizzazione del sito\n\nEstrazioni e coorti: le versioni del database usate e le coorti costruite da ciascuna.\nNel menù a sinistra, una sezione per modello o analisi; dentro ogni sezione, una pagina per estrazione del database.\n\nI codici paziente cambiano tra un’estrazione e l’altra: le estrazioni sono analizzate separatamente e non vengono mai collegate tra loro. Le pagine mostrano solo risultati aggregati; nessun dato per paziente è incluso nel sito.",
+    "crumbs": [
+      "Modelli predittivi in epatologia"
+    ]
+  },
+  {
     "objectID": "modelli/selezione-lasso/2026-11-25.html",
     "href": "modelli/selezione-lasso/2026-11-25.html",
     "title": "Estrazione 25 novembre 2026",
@@ -52,66 +112,6 @@
     "crumbs": [
       "Selezione LASSO-Cox",
       "Estrazione 25 novembre 2026"
-    ]
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Modelli predittivi in epatologia",
-    "section": "",
-    "text": "AvvisoRisultati preliminari\n\n\n\nLe analisi di questo sito sono in corso e non ancora sottoposte a revisione.",
-    "crumbs": [
-      "Modelli predittivi in epatologia"
-    ]
-  },
-  {
-    "objectID": "index.html#domanda",
-    "href": "index.html#domanda",
-    "title": "Modelli predittivi in epatologia",
-    "section": "Domanda",
-    "text": "Domanda\nQuali esami di laboratorio di routine, misurati alla prima visita, predicono la prima complicanza epatica in pazienti con epatopatia cronica compensata (coorte mista, prevalentemente HCV; circa il 30% cirrotici)?\nIl modello attuale (Random Survival Forest) usa quattro esami: piastrine, globuli bianchi, gammaglobuline e GGT.",
-    "crumbs": [
-      "Modelli predittivi in epatologia"
-    ]
-  },
-  {
-    "objectID": "index.html#organizzazione-del-sito",
-    "href": "index.html#organizzazione-del-sito",
-    "title": "Modelli predittivi in epatologia",
-    "section": "Organizzazione del sito",
-    "text": "Organizzazione del sito\n\nEstrazioni e coorti: le versioni del database usate e le coorti costruite da ciascuna.\nNel menù a sinistra, una sezione per modello o analisi; dentro ogni sezione, una pagina per estrazione del database.\n\nI codici paziente cambiano tra un’estrazione e l’altra: le estrazioni sono analizzate separatamente e non vengono mai collegate tra loro. Le pagine mostrano solo risultati aggregati; nessun dato per paziente è incluso nel sito.",
-    "crumbs": [
-      "Modelli predittivi in epatologia"
-    ]
-  },
-  {
-    "objectID": "modelli/estrazioni.html",
-    "href": "modelli/estrazioni.html",
-    "title": "Estrazioni e coorti",
-    "section": "",
-    "text": "Estrazione\nPazienti nel database\nVisite\nCoorte\nPazienti\nEventi\nEsito\n\n\n\n\n2026-11-25\n451\n1508\ncoorte355\n355\n92\ncon varici",
-    "crumbs": [
-      "Estrazioni e coorti"
-    ]
-  },
-  {
-    "objectID": "modelli/estrazioni.html#criteri-comuni",
-    "href": "modelli/estrazioni.html#criteri-comuni",
-    "title": "Estrazioni e coorti",
-    "section": "Criteri comuni",
-    "text": "Criteri comuni\n\nBaseline: per ogni paziente, primo valore non vuoto di ogni campo.\nEsito: prima visita di follow-up con una complicanza epatica (ascite, encefalopatia, sanguinamento gastrointestinale, HCC; varici a seconda della definizione dell’esito).\nTempo: anni tra la prima visita e la visita dell’evento, o l’ultima visita.",
-    "crumbs": [
-      "Estrazioni e coorti"
-    ]
-  },
-  {
-    "objectID": "modelli/estrazioni.html#coorti",
-    "href": "modelli/estrazioni.html#coorti",
-    "title": "Estrazioni e coorti",
-    "section": "Coorti",
-    "text": "Coorti\n\nEstrazione del 25 novembre 2026\n\ncoorte355: Criteri ed esito dell’analisi preliminare, senza i pazienti con una sola visita. Esclusi al baseline: ascite, encefalopatia, sanguinamento GI o HCC (47), varici (43), scompenso in atto (4); una sola visita (2).",
-    "crumbs": [
-      "Estrazioni e coorti"
     ]
   }
 ]

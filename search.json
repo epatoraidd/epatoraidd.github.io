@@ -1,0 +1,117 @@
+[
+  {
+    "objectID": "modelli/selezione-lasso/2026-11-25.html",
+    "href": "modelli/selezione-lasso/2026-11-25.html",
+    "title": "Estrazione 25 novembre 2026",
+    "section": "",
+    "text": "25 esami al baseline. Valori implausibili trattati come mancanti (limiti fissi); trasformazione logaritmica se |asimmetria| &gt; 1; mancanti sostituiti con la mediana; standardizzazione.\nLASSO-Cox con glmnet (alpha = 1, Breslow), 40 penalità, lambda.min.ratio = 0.02.\nStability selection: B sottocampioni di metà dei pazienti (177), gli stessi in R e in Python. Si tengono le penalità stimate in almeno l’80% dei sottocampioni.\nSoglia di stabilità: frequenza di selezione ≥ 0.6. Lambda di riferimento: la penalità più forte con almeno 4 esami stabili (qui 0.0706).\nLambda stabile: la penalità più forte alla quale l’esame supera la soglia (più alta = più robusto).",
+    "crumbs": [
+      "Selezione LASSO-Cox",
+      "Estrazione 25 novembre 2026"
+    ]
+  },
+  {
+    "objectID": "modelli/selezione-lasso/2026-11-25.html#metodo",
+    "href": "modelli/selezione-lasso/2026-11-25.html#metodo",
+    "title": "Estrazione 25 novembre 2026",
+    "section": "",
+    "text": "25 esami al baseline. Valori implausibili trattati come mancanti (limiti fissi); trasformazione logaritmica se |asimmetria| &gt; 1; mancanti sostituiti con la mediana; standardizzazione.\nLASSO-Cox con glmnet (alpha = 1, Breslow), 40 penalità, lambda.min.ratio = 0.02.\nStability selection: B sottocampioni di metà dei pazienti (177), gli stessi in R e in Python. Si tengono le penalità stimate in almeno l’80% dei sottocampioni.\nSoglia di stabilità: frequenza di selezione ≥ 0.6. Lambda di riferimento: la penalità più forte con almeno 4 esami stabili (qui 0.0706).\nLambda stabile: la penalità più forte alla quale l’esame supera la soglia (più alta = più robusto).",
+    "crumbs": [
+      "Selezione LASSO-Cox",
+      "Estrazione 25 novembre 2026"
+    ]
+  },
+  {
+    "objectID": "modelli/selezione-lasso/2026-11-25.html#frequenze-di-selezione-alla-lambda-di-riferimento",
+    "href": "modelli/selezione-lasso/2026-11-25.html#frequenze-di-selezione-alla-lambda-di-riferimento",
+    "title": "Estrazione 25 novembre 2026",
+    "section": "Frequenze di selezione alla lambda di riferimento",
+    "text": "Frequenze di selezione alla lambda di riferimento\n\n\n\n\nTabella 1: Frequenza di selezione dei 25 esami alla lambda di riferimento, con 1000 e 200 sottocampioni. In grassetto gli esami sopra la soglia di 0.6 con B = 1000.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPosto\nEsame\nFrequenza (B = 1000)\nFrequenza (B = 200)\nLambda stabile (B = 1000)\nFrequenza massima (B = 1000)\n\n\n\n\n1\nPiastrine\n1.000\n1.000\n0.17400\n1.000\n\n\n2\nGGT\n0.941\n0.945\n0.10600\n0.999\n\n\n3\nGlobuli bianchi\n0.634\n0.635\n0.07810\n0.912\n\n\n4\nGammaglobuline\n0.628\n0.600\n0.07060\n0.908\n\n\n5\nColesterolo totale\n0.588\n0.640\n0.06390\n0.950\n\n\n6\nPT\n0.540\n0.535\n0.05230\n0.894\n\n\n7\nAlbumina\n0.452\n0.425\n0.04280\n0.901\n\n\n8\nALP\n0.371\n0.320\n0.03160\n0.895\n\n\n9\nBilirubina\n0.368\n0.415\n0.04280\n0.937\n\n\n10\nEmoglobina\n0.275\n0.290\n0.00859\n0.839\n\n\n11\nSodio\n0.185\n0.205\n0.03160\n0.932\n\n\n12\nALT\n0.159\n0.115\n0.03500\n0.987\n\n\n13\nLDL\n0.111\n0.130\n0.00575\n0.752\n\n\n14\nGlobuli rossi\n0.101\n0.110\n0.00575\n0.721\n\n\n15\nINR\n0.057\n0.070\n0.01050\n0.876\n\n\n16\nAST\n0.054\n0.045\n0.01570\n0.938\n\n\n17\nGlicemia\n0.043\n0.035\n0.01570\n0.905\n\n\n18\nLinfociti\n0.021\n0.015\n0.00950\n0.831\n\n\n19\nPotassio\n0.009\n0.010\n0.01420\n0.877\n\n\n20\nHDL\n0.009\n0.005\n0.01280\n0.912\n\n\n21\nNeutrofili\n0.002\n0.005\n0.00950\n0.834\n\n\n22\nCreatinina\n0.002\n0.000\n0.01160\n0.876\n\n\n23\nTrigliceridi\n0.001\n0.000\n0.01050\n0.866\n\n\n24\nMCV\n0.000\n0.000\n0.02340\n0.925\n\n\n25\nProteine totali\n0.000\n0.000\n0.01050\n0.853\n\n\n\n\n\n\n\n\nCon B = 1000 superano la soglia piastrine, GGT, globuli bianchi e gammaglobuline: gli stessi quattro esami del modello attuale. Il colesterolo totale è appena sotto la soglia (0.588); con B = 200 la supera (0.640), segno che la sua posizione dipende dalla variabilità dei sottocampioni. I quattro esami restano stabili in entrambe le configurazioni.",
+    "crumbs": [
+      "Selezione LASSO-Cox",
+      "Estrazione 25 novembre 2026"
+    ]
+  },
+  {
+    "objectID": "modelli/selezione-lasso/2026-11-25.html#percorso-di-stabilità",
+    "href": "modelli/selezione-lasso/2026-11-25.html#percorso-di-stabilità",
+    "title": "Estrazione 25 novembre 2026",
+    "section": "Percorso di stabilità",
+    "text": "Percorso di stabilità\n\n\n\n\n\n\n\n\nFigura 1: Frequenza di selezione in funzione della penalità (B = 1000). Penalità più forte a sinistra. Linee tratteggiate: lambda di riferimento (verticale) e soglia di 0.6 (orizzontale). In colore i cinque esami più frequenti alla lambda di riferimento.",
+    "crumbs": [
+      "Selezione LASSO-Cox",
+      "Estrazione 25 novembre 2026"
+    ]
+  },
+  {
+    "objectID": "modelli/selezione-lasso/2026-11-25.html#note-per-linterpretazione",
+    "href": "modelli/selezione-lasso/2026-11-25.html#note-per-linterpretazione",
+    "title": "Estrazione 25 novembre 2026",
+    "section": "Note per l’interpretazione",
+    "text": "Note per l’interpretazione\n\nQuesta selezione usa l’esito con varici. L’esito principale (con o senza varici) è ancora da decidere: se cambia, la selezione va rifatta sulla stessa coorte e con lo stesso esito usati per i modelli.\nLa stability selection indica quali esami entrano con regolarità nel modello penalizzato; non dà stime d’effetto. I p-value di un Cox rifatto sulle variabili selezionate non sono confermativi.",
+    "crumbs": [
+      "Selezione LASSO-Cox",
+      "Estrazione 25 novembre 2026"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Modelli predittivi in epatologia",
+    "section": "",
+    "text": "Risultati preliminari\n\n\n\nLe analisi di questo sito sono in corso e non ancora sottoposte a revisione.",
+    "crumbs": [
+      "Modelli predittivi in epatologia"
+    ]
+  },
+  {
+    "objectID": "index.html#domanda",
+    "href": "index.html#domanda",
+    "title": "Modelli predittivi in epatologia",
+    "section": "Domanda",
+    "text": "Domanda\nQuali esami di laboratorio di routine, misurati alla prima visita, predicono la prima complicanza epatica in pazienti con epatopatia cronica compensata (coorte mista, prevalentemente HCV; circa il 30% cirrotici)?\nIl modello attuale (Random Survival Forest) usa quattro esami: piastrine, globuli bianchi, gammaglobuline e GGT.",
+    "crumbs": [
+      "Modelli predittivi in epatologia"
+    ]
+  },
+  {
+    "objectID": "index.html#organizzazione-del-sito",
+    "href": "index.html#organizzazione-del-sito",
+    "title": "Modelli predittivi in epatologia",
+    "section": "Organizzazione del sito",
+    "text": "Organizzazione del sito\n\nEstrazioni e coorti: le versioni del database usate e le coorti costruite da ciascuna.\nNel menù a sinistra, una sezione per modello o analisi; dentro ogni sezione, una pagina per estrazione del database.\n\nI codici paziente cambiano tra un’estrazione e l’altra: le estrazioni sono analizzate separatamente e non vengono mai collegate tra loro. Le pagine mostrano solo risultati aggregati; nessun dato per paziente è incluso nel sito.",
+    "crumbs": [
+      "Modelli predittivi in epatologia"
+    ]
+  },
+  {
+    "objectID": "modelli/estrazioni.html",
+    "href": "modelli/estrazioni.html",
+    "title": "Estrazioni e coorti",
+    "section": "",
+    "text": "Estrazione\nPazienti nel database\nVisite\nCoorte\nPazienti\nEventi\nEsito\n\n\n\n\n2026-11-25\n451\n1508\ncoorte355\n355\n92\ncon varici",
+    "crumbs": [
+      "Estrazioni e coorti"
+    ]
+  },
+  {
+    "objectID": "modelli/estrazioni.html#criteri-comuni",
+    "href": "modelli/estrazioni.html#criteri-comuni",
+    "title": "Estrazioni e coorti",
+    "section": "Criteri comuni",
+    "text": "Criteri comuni\n\nBaseline: per ogni paziente, primo valore non vuoto di ogni campo.\nEsito: prima visita di follow-up con una complicanza epatica (ascite, encefalopatia, sanguinamento gastrointestinale, HCC; varici a seconda della definizione dell’esito).\nTempo: anni tra la prima visita e la visita dell’evento, o l’ultima visita.",
+    "crumbs": [
+      "Estrazioni e coorti"
+    ]
+  },
+  {
+    "objectID": "modelli/estrazioni.html#coorti",
+    "href": "modelli/estrazioni.html#coorti",
+    "title": "Estrazioni e coorti",
+    "section": "Coorti",
+    "text": "Coorti\n\nEstrazione del 25 novembre 2026\n\ncoorte355: Criteri ed esito dell’analisi preliminare, senza i pazienti con una sola visita. Esclusi al baseline: ascite, encefalopatia, sanguinamento GI o HCC (47), varici (43), scompenso in atto (4); una sola visita (2).",
+    "crumbs": [
+      "Estrazioni e coorti"
+    ]
+  }
+]

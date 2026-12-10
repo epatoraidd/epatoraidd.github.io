@@ -1,0 +1,32 @@
+---
+title: "Estrazioni e coorti"
+---
+
+```{r}
+estrazioni <- lapply(sort(list.files("estrazioni", "\\.yml$", full.names = TRUE)), yaml::read_yaml)
+righe <- do.call(rbind, lapply(estrazioni, function(e) do.call(rbind, lapply(names(e$coorti), function(k) {
+  c <- e$coorti[[k]]
+  data.frame(Estrazione = e$id, `Pazienti nel database` = e$pazienti, Visite = e$visite,
+             Coorte = k, Pazienti = c$pazienti, Eventi = c$eventi,
+             Esito = gsub("_", " ", c$esito), check.names = FALSE)
+}))))
+knitr::kable(righe, row.names = FALSE)
+```
+
+## Criteri comuni
+
+- Baseline: per ogni paziente, primo valore non vuoto di ogni campo.
+- Esito: prima visita di follow-up con una complicanza epatica (ascite, encefalopatia,
+  sanguinamento gastrointestinale, HCC; varici a seconda della definizione dell'esito).
+- Tempo: anni tra la prima visita e la visita dell'evento, o l'ultima visita.
+
+## Coorti
+
+```{r}
+#| results: asis
+for (e in estrazioni) {
+  cat(sprintf("### %s\n\n", e$descrizione))
+  for (k in names(e$coorti)) cat(sprintf("- **%s**: %s\n", k, e$coorti[[k]]$descrizione))
+  cat("\n")
+}
+```

@@ -1,0 +1,67 @@
+=====================================================================
+ANALISI:    2026-11-25_coorte355_tempo-date_B200 
+Dataset:    Estrazione del 25 novembre 2026 (database_epato_25.11.26_xlsx_copia.xlsx)
+Coorte:     coorte355, 355 pazienti, 92 eventi, esito con_varici (file data/2026-11-25/coorte355_con_followup.csv)
+Tempo:      tempo dalle date (corretto) (colonna tempo_date_anni)
+Metodo:     LASSO-Cox (glmnet 5.2, Breslow), 200 sottocampioni da 177 pazienti, soglia 0.6
+Lambda di riferimento (la piu' forte con almeno 4 esami stabili): 0.0706
+Data dell'esecuzione: 2026-12-10 12:46
+=====================================================================
+
+ posto           esame frequenza_lambda_rif sopra_soglia lambda_stabile
+     1             plt                1.000           si       0.174200
+     2             ggt                0.945           si       0.105500
+     3 colesterolo_tot                0.640           si       0.070620
+     4              gb                0.635           si       0.078070
+     5  gammaglobuline                0.600           si       0.070620
+     6              pt                0.535                    0.052270
+     7        albumina                0.425                    0.038680
+     8      bilirubina                0.415                    0.052270
+     9             alp                0.320                    0.025900
+    10              hb                0.290                    0.008592
+    11           sodio                0.205                    0.031650
+    12             ldl                0.130                    0.005752
+    13             alt                0.115                    0.034990
+    14              gr                0.110                    0.005752
+    15             inr                0.070                    0.011610
+    16             ast                0.045                    0.015680
+    17        glicemia                0.035                    0.017340
+    18       linfociti                0.015                    0.010500
+    19        potassio                0.010                    0.015680
+    20             hdl                0.005                    0.014190
+    21      neutrofili                0.005                    0.010500
+    22             mcv                0.000                    0.019170
+    23      creatinina                0.000                    0.011610
+    24 proteine_totali                0.000                    0.009498
+    25    trigliceridi                0.000                    0.008592
+ frequenza_massima lambda_frequenza_massima
+             1.000                 0.086300
+             1.000                 0.005203
+             0.960                 0.004706
+             0.925                 0.004257
+             0.900                 0.003851
+             0.880                 0.003851
+             0.915                 0.003851
+             0.920                 0.003851
+             0.890                 0.003851
+             0.825                 0.003851
+             0.950                 0.003851
+             0.755                 0.003851
+             0.995                 0.004706
+             0.710                 0.003851
+             0.895                 0.003851
+             0.960                 0.003851
+             0.925                 0.003851
+             0.840                 0.003851
+             0.865                 0.003851
+             0.940                 0.003851
+             0.865                 0.003851
+             0.895                 0.003851
+             0.890                 0.003851
+             0.880                 0.003851
+             0.805                 0.003851
+
+File scritti:
+  results/2026-11-25/lasso/coorte355_tempo-date_B200_frequenze_25_esami.csv 
+  results/2026-11-25/lasso/coorte355_tempo-date_B200_percorso_frequenze.csv 
+  results/2026-11-25/lasso/coorte355_tempo-date_B200_riepilogo.txt 

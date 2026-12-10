@@ -1,0 +1,21 @@
+# Dati per paziente: mai su git
+data/
+*.xlsx
+*.xls
+*.csv.gz
+
+# Contesto locale per Claude Code (decisioni interne, risultati non pubblicati)
+CLAUDE.local.md
+
+# Quarto
+/.quarto/
+/_site/
+
+# R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
+
+# Python
+__pycache__/
+.ipynb_checkpoints/

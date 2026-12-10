@@ -1,0 +1,42 @@
+project:
+  type: website
+  execute-dir: project
+  output-dir: _site
+  render:
+    - index.qmd
+    - modelli/**/*.qmd
+
+lang: it
+
+execute:
+  freeze: auto
+  echo: false
+  warning: false
+  message: false
+
+website:
+  title: "epatoraidd"
+  site-url: "https://epatoraidd.github.io"
+  page-navigation: true
+  sidebar:
+    style: docked
+    search: true
+    contents:
+      - index.qmd
+      - modelli/estrazioni.qmd
+      - section: "Selezione LASSO-Cox"
+        contents: modelli/selezione-lasso/*.qmd
+      # Nuove sezioni (aggiungere quando esiste almeno una pagina):
+      # - section: "Cox"
+      #   contents: modelli/cox/*.qmd
+      # - section: "Random Survival Forest"
+      #   contents: modelli/rsf/*.qmd
+      # - section: "Confronto in validazione incrociata"
+      #   contents: modelli/confronto-cv/*.qmd
+  page-footer:
+    center: "Gruppo ML4H (Joint Group), Università di Messina"
+
+format:
+  html:
+    theme: cosmo
+    toc: true

@@ -1,0 +1,29 @@
+---
+title: "Modelli predittivi in epatologia"
+subtitle: "Gruppo ML4H (Joint Group), Università di Messina"
+---
+
+::: {.callout-warning}
+## Risultati preliminari
+Le analisi di questo sito sono in corso e non ancora sottoposte a revisione.
+:::
+
+## Domanda
+
+Quali esami di laboratorio di routine, misurati alla prima visita, predicono la **prima complicanza
+epatica** in pazienti con epatopatia cronica compensata (coorte mista, prevalentemente HCV; circa il
+30% cirrotici)?
+
+Il modello attuale (Random Survival Forest) usa quattro esami: piastrine, globuli bianchi,
+gammaglobuline e GGT.
+
+## Organizzazione del sito
+
+- **[Estrazioni e coorti](modelli/estrazioni.qmd)**: le versioni del database usate e le coorti
+  costruite da ciascuna.
+- Nel menù a sinistra, una sezione per modello o analisi; dentro ogni sezione, una pagina per
+  estrazione del database.
+
+I codici paziente cambiano tra un'estrazione e l'altra: le estrazioni sono analizzate separatamente
+e non vengono mai collegate tra loro. Le pagine mostrano solo risultati aggregati; nessun dato per
+paziente è incluso nel sito.

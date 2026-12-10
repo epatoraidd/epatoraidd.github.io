@@ -103,3 +103,21 @@ tabella_descrittiva <- function(estrazione, variante = "pulita") {
   names(out)[names(out) %in% c("a", "b", "c")] <- c("Media ± DS", "Mediana [Q1–Q3]", "Shapiro-Wilk p")
   kable(out, row.names = FALSE, align = "llrrrrrrr")
 }
+
+# La stessa tabella in un file Word (pagina orizzontale), con pandoc di Quarto.
+# Si chiama da R/descrittiva_esami.R; il file va in results/ accanto al CSV.
+word_descrittiva <- function(estrazione, variante = "pulita") {
+  t <- leggi_descrittiva(estrazione, variante)
+  radice <- file.path("results", estrazione, "descrittiva",
+                      sprintf("esami_27_tutte-le-visite_%s", variante))
+  md <- c(sprintf("**Esami ematochimici su tutte le visite (%d) dell'estrazione %s**", t$validi[1] + t$mancanti[1], estrazione),
+          "", as.character(tabella_descrittiva(estrazione, variante)), "",
+          paste0("In grassetto il riassunto da riportare: media ± DS se |asimmetria| ≤ 1, altrimenti mediana [Q1–Q3]. ",
+                 if (variante == "pulita") "Valori fuori dai limiti di plausibilità trattati come mancanti. " else "",
+                 "† Esame non incluso nella selezione LASSO-Cox."))
+  f_md <- tempfile(fileext = ".md"); writeLines(md, f_md, useBytes = TRUE)
+  esito <- system2("quarto", c("pandoc", f_md, "-o", paste0(radice, ".docx"),
+                               "--reference-doc=_includes/word_orizzontale.docx"))
+  if (esito != 0) stop("pandoc non e' riuscito a scrivere ", radice, ".docx")
+  paste0(radice, ".docx")
+}

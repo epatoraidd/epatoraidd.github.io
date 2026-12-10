@@ -17,6 +17,8 @@ t <- leggi_descrittiva(ESTRAZIONE)
 tabella_descrittiva(ESTRAZIONE)
 ```
 
+[Scarica la tabella in Word](../../results/2026-11-25/descrittiva/esami_27_tutte-le-visite_pulita.docx){.btn .btn-outline-primary .btn-sm download=""}
+
 ## Note
 <!--
 - Con questa numerosità il test di Shapiro-Wilk rifiuta la normalità per quasi tutti gli esami

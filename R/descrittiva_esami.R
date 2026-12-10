@@ -12,7 +12,7 @@
 # pulisci = 1: valori fuori dai limiti di plausibilita' del LASSO -> mancanti (es. LDL = 0)
 # pulisci = 0: valori grezzi, come nell'Excel
 # Scrive in results/<estrazione>/descrittiva/:
-#   esami_27_tutte-le-visite_<pulita|grezza>.csv   e   .tex (tabella LaTeX ruotata)
+#   esami_27_tutte-le-visite_<pulita|grezza>.csv, .tex (tabella LaTeX ruotata), .docx (Word)
 # Richiede: readxl. La tabella LaTeX richiede rotating, booktabs, threeparttable.
 # =====================================================================================
 
@@ -145,4 +145,7 @@ tex <- c(tex, "\\bottomrule", "\\end{tabular}", "\\begin{tablenotes}\\footnotesi
          "\\item MCV, mean corpuscular volume; INR, international normalised ratio; AST, aspartate aminotransferase; ALT, alanine aminotransferase; GGT, gamma-glutamyl transferase; ALP, alkaline phosphatase; HbA1c, glycated haemoglobin.",
          "\\end{tablenotes}", "\\end{threeparttable}", "\\end{sidewaystable}")
 writeLines(tex, paste0(radice, ".tex"), useBytes = TRUE)
-cat("\nTabelle salvate:", paste0(radice, c(".csv", ".tex")), "\n")
+# ---- Tabella Word (la stessa del sito) ----
+source("R/funzioni/pagine.R")
+f_docx <- word_descrittiva(arg$estrazione, VARIANTE)
+cat("\nTabelle salvate:", paste0(radice, c(".csv", ".tex")), f_docx, "\n")

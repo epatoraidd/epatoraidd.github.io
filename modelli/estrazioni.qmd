@@ -4,7 +4,7 @@ title: "Estrazioni e coorti"
 
 ```{r}
 # Link alle pagine di analisi esistenti per un'estrazione: modelli/<area>/<id>.qmd
-NOMI_AREE <- c("selezione-lasso" = "LASSO-Cox", cox = "Cox", rsf = "RSF", "confronto-cv" = "Confronto CV")
+NOMI_AREE <- c(descrittiva = "Descrittiva", "selezione-lasso" = "LASSO-Cox", cox = "Cox", rsf = "RSF", "confronto-cv" = "Confronto CV")
 link_analisi <- function(id) {
   f <- list.files("modelli", pattern = paste0("^", id, "\\.qmd$"), recursive = TRUE)
   if (!length(f)) return("")

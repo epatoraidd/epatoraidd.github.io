@@ -30,6 +30,10 @@ website:
     contents:
       - index.qmd
       - modelli/estrazioni.qmd
+      - section: "Descrittiva degli esami"
+        href: modelli/descrittiva/index.qmd
+        contents:   # una riga per estrazione, la piu' recente in alto
+          - modelli/descrittiva/2026-11-25.qmd
       - section: "Selezione LASSO-Cox"
         href: modelli/selezione-lasso/index.qmd
         contents:   # una riga per estrazione, la piu' recente in alto

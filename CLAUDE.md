@@ -66,6 +66,14 @@ _freeze/                  output congelati di Quarto: si committa
 - Coorte senza varici (405 pazienti; 376 con le 4 feature complete, 77 eventi): costruita dallo script Python
   non ancora importato.
 
+## Descrittiva degli esami (R/descrittiva_esami.R)
+
+27 esami ematochimici numerici (i 25 del LASSO + azotemia e HbA1c) su tutte le visite dell'Excel
+(`data/raw/database_25-11-26.xlsx`), senza selezione di pazienti. Statistiche come in JASP e come in
+`../ERRE/scripts/descrittiva.R` (asimmetria G1, Shapiro-Wilk; media ± DS se |asimmetria| <= 1, altrimenti
+mediana [Q1-Q3]). `pulisci=1` (default): limiti di plausibilità del LASSO; `pulisci=0`: valori grezzi.
+Output: `results/<id>/descrittiva/esami_27_tutte-le-visite_<pulita|grezza>.{csv,tex}`; pagina `modelli/descrittiva/`.
+
 ## Metodo LASSO (R/lasso_cox.R)
 
 Valori implausibili -> mancanti (limiti fissi); log se |asimmetria| > 1; mediana per i mancanti; standardizzazione.
@@ -98,7 +106,7 @@ Possibile anche l'analisi di luglio 2026 in `../lasso_cox_luglio2026`.
   Pubblico anche il codice e i risultati aggregati; i dati per paziente restano fuori (`.gitignore`).
 - GitHub Pages legge il ramo `gh-pages` (root). Il workflow `.github/workflows/publish.yml` ripubblica il sito a
   ogni push su `main` senza rieseguire R: dopo ogni analisi fare `quarto render` in locale e committare `_freeze/`.
-- Per ora è pubblicata solo la selezione LASSO-Cox (estrazione 2026-11-25). Cox, RSF e validazione incrociata
+- Pubblicate: descrittiva degli esami e selezione LASSO-Cox (estrazione 2026-11-25). Cox, RSF e validazione incrociata
   non sono ancora pubblicati.
 - Chiedere conferma prima di ogni push che aggiunge analisi o risultati nuovi.
 

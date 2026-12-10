@@ -7,8 +7,8 @@ NOMI_ESAMI <- c(
   plt = "Piastrine", gr = "Globuli rossi", gb = "Globuli bianchi", neutrofili = "Neutrofili",
   linfociti = "Linfociti", hb = "Emoglobina", mcv = "MCV", proteine_totali = "Proteine totali",
   albumina = "Albumina", gammaglobuline = "Gammaglobuline", inr = "INR", pt = "PT",
-  bilirubina = "Bilirubina", creatinina = "Creatinina", sodio = "Sodio", potassio = "Potassio",
-  glicemia = "Glicemia", colesterolo_tot = "Colesterolo totale", hdl = "HDL", ldl = "LDL",
+  bilirubina = "Bilirubina", creatinina = "Creatinina", azotemia = "Azotemia", sodio = "Sodio", potassio = "Potassio",
+  glicemia = "Glicemia", hba1c = "HbA1c", colesterolo_tot = "Colesterolo totale", hdl = "HDL", ldl = "LDL",
   trigliceridi = "Trigliceridi", ast = "AST", alt = "ALT", ggt = "GGT", alp = "ALP")
 nome_esame <- function(x) unname(ifelse(x %in% names(NOMI_ESAMI), NOMI_ESAMI[x], x))
 
@@ -64,4 +64,42 @@ grafico_percorso <- function(estrazione, coorte, B = 1000, soglia = 0.6, n = 5, 
     scale_colour_manual(values = colori, breaks = levels(d$gruppo), name = NULL) +
     labs(x = "Penalità lambda", y = "Frequenza di selezione") +
     theme_minimal(base_size = 12)
+}
+
+# ---- descrittiva degli esami (R/descrittiva_esami.R) --------------------------------
+GRUPPI_ESAMI <- list("Emocromo" = c("plt", "gr", "hb", "mcv", "gb", "neutrofili", "linfociti"),
+                     "Sintesi epatica e proteine" = c("albumina", "proteine_totali", "gammaglobuline", "inr", "pt", "bilirubina"),
+                     "Enzimi epatici" = c("ast", "alt", "ggt", "alp"),
+                     "Funzione renale ed elettroliti" = c("creatinina", "azotemia", "sodio", "potassio"),
+                     "Metabolismo" = c("glicemia", "hba1c", "colesterolo_tot", "hdl", "ldl", "trigliceridi"))
+
+leggi_descrittiva <- function(estrazione, variante = "pulita")
+  read.csv(file.path("results", estrazione, "descrittiva",
+                     sprintf("esami_27_tutte-le-visite_%s.csv", variante)), stringsAsFactors = FALSE)
+
+# Tabella come in JASP, con in grassetto il riassunto scelto (media ± DS se |asimmetria| <= 1)
+tabella_descrittiva <- function(estrazione, variante = "pulita") {
+  t <- leggi_descrittiva(estrazione, variante)
+  f <- function(x, k) mapply(function(a, b) formatC(a, format = "f", digits = b), x, k)
+  righe <- lapply(names(GRUPPI_ESAMI), function(g) {
+    r <- t[match(GRUPPI_ESAMI[[g]], t$variabile), ]
+    k <- r$decimali; tot <- r$validi + r$mancanti
+    ms <- paste0(f(r$media, k), " ± ", f(r$ds, k))
+    mq <- paste0(f(r$mediana, k), " [", f(r$q1, k), "–", f(r$q3, k), "]")
+    ms <- ifelse(r$parametrica, paste0("**", ms, "**"), ms)
+    mq <- ifelse(r$parametrica, mq, paste0("**", mq, "**"))
+    rbind(data.frame(Esame = paste0("*", g, "*"), Unità = "", Validi = "", Mancanti = "",
+                     a = "", b = "", Intervallo = "", Asimmetria = "", c = ""),
+          data.frame(Esame = paste0(nome_esame(r$variabile), ifelse(r$nel_lasso, "", " †")),
+                     Unità = gsub("uL", "µL", gsub("x10\\^(\\d)", "×10^\\1^", r$unita)),
+                     Validi = r$validi,
+                     Mancanti = sprintf("%d (%.1f%%)", r$mancanti, 100 * r$mancanti / tot),
+                     a = ms, b = mq,
+                     Intervallo = paste0(f(r$min, k), "–", f(r$max, k)),
+                     Asimmetria = f(r$asimmetria, 2),
+                     c = ifelse(r$shapiro_p < 0.001, "< 0.001", sprintf("%.3f", r$shapiro_p))))
+  })
+  out <- do.call(rbind, righe)
+  names(out)[names(out) %in% c("a", "b", "c")] <- c("Media ± DS", "Mediana [Q1–Q3]", "Shapiro-Wilk p")
+  kable(out, row.names = FALSE, align = "llrrrrrrr")
 }

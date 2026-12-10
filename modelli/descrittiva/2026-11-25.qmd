@@ -1,0 +1,39 @@
+---
+title: "Estrazione 25 novembre 2026"
+subtitle: "27 esami ematochimici, tutte le visite (1508 visite, 451 pazienti)"
+---
+
+```{r}
+source("R/funzioni/pagine.R")
+ESTRAZIONE <- "2026-11-25"
+t <- leggi_descrittiva(ESTRAZIONE)
+```
+
+## Metodo
+
+- Tutte le righe del database (una per visita), senza selezione di pazienti né coorti: lo stesso
+  paziente contribuisce con più visite.
+- 27 esami ematochimici numerici: i 25 usati nella selezione LASSO-Cox, più azotemia e HbA1c (†),
+  che nel LASSO non sono entrati.
+- Valori fuori dai limiti di plausibilità usati nel LASSO trattati come mancanti
+  (`r sum(t$fuori_limiti)` valori, di cui `r t$fuori_limiti[t$variabile == "ldl"]` di LDL, quasi tutti uguali a 0);
+  valori non numerici (refusi) trattati come mancanti (`r sum(t$non_numerici)`).
+- Asimmetria come in JASP (G1 corretto). In grassetto il riassunto da riportare nel testo:
+  media ± DS se |asimmetria| ≤ 1, altrimenti mediana [Q1–Q3].
+
+## Tabella
+
+```{r}
+#| label: tbl-descrittiva
+#| tbl-cap: "Esami ematochimici su tutte le visite dell'estrazione del 25 novembre 2026. † Esame non incluso nella selezione LASSO-Cox."
+tabella_descrittiva(ESTRAZIONE)
+```
+
+## Note
+
+- Con questa numerosità il test di Shapiro-Wilk rifiuta la normalità per quasi tutti gli esami
+  anche quando la distribuzione è simmetrica: per scegliere il riassunto si usa l'asimmetria.
+- Alcuni massimi sembrano errori di inserimento in esami senza limiti di plausibilità:
+  gammaglobuline 23.3 g/dL, HbA1c 120% (forse in mmol/mol), bilirubina 67.6 mg/dL.
+  Sono da verificare con la clinica; le gammaglobuline sono tra gli esami selezionati dal LASSO.
+- Azotemia e HbA1c mancano in circa un terzo e un quarto delle visite.

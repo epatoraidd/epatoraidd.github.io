@@ -19,3 +19,6 @@ CLAUDE.local.md
 # Python
 __pycache__/
 .ipynb_checkpoints/
+
+# Password del sito cifrato: solo in locale
+.password_sito

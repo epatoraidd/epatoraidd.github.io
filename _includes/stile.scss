@@ -61,3 +61,6 @@ a.orcid::before {
 // Riquadro EPV nella selezione delle feature
 .epv { border: 1px solid $primary; border-radius: 6px; padding: .9rem 1.2rem .4rem; margin: .5rem 0 1.5rem; background: #fcf8f9; }
 .epv table { margin-bottom: .6rem; }
+
+/* Ultimo aggiornamento, in piccolo in cima alla pagina (filtro _includes/aggiornamento.lua) */
+.aggiornamento p { font-size: 0.8rem; color: #6c757d; margin: 0 0 1rem 0; }

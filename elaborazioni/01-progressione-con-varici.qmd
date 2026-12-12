@@ -1,6 +1,6 @@
 ---
 # Il titolo è il nome dell'elaborazione nel menù a sinistra: si cambia qui.
-title: "Progressione malattia epatica (con varici)"
+title: "RSF per progressione malattia epatica, con varici"
 # Scheda dell'elaborazione (compare nell'elenco delle elaborazioni e nella sezione 1)
 dataset: "2026-11-25"
 coorte: "coorte355"

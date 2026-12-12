@@ -249,6 +249,10 @@ Possibile anche l'analisi di luglio 2026 in `../lasso_cox_luglio2026`.
 
 ## Render
 
+- In cima a ogni pagina "Ultimo aggiornamento: data, ore" (filtro `_includes/aggiornamento.lua`): la più recente tra
+  il .qmd e il suo `_freeze/.../html.json`; data dell'ultimo commit, o data del file se ha modifiche non committate.
+  Per questo il workflow fa il checkout con `fetch-depth: 0`.
+
 - `quarto render` di tutto il sito NON riesegue una pagina se cambia solo `R/funzioni/pagine.R` (freeze): dopo modifiche
   alle funzioni rendere la pagina da sola, es. `LC_ALL=C.UTF-8 quarto render elaborazioni/01-progressione-con-varici.qmd`.
 
@@ -258,8 +262,9 @@ Possibile anche l'analisi di luglio 2026 in `../lasso_cox_luglio2026`.
   Pubblico anche il codice e i risultati aggregati; i dati per paziente restano fuori (`.gitignore`).
 - GitHub Pages legge il ramo `gh-pages` (root). Il workflow `.github/workflows/publish.yml` ripubblica il sito a
   ogni push su `main` senza rieseguire R: dopo ogni analisi fare `quarto render` in locale e committare `_freeze/`.
-- Sul sito: dataset 2026-11-25 (descrittiva degli esami) ed elaborazione 01 "Progressione malattia epatica
-  (con varici)" (selezione coorte, descrittiva, LASSO-Cox). Cox, RSF e validazione incrociata non sono ancora pubblicati.
+- Sul sito: dataset 2026-11-25 (descrittiva degli esami) ed elaborazione 01 "RSF per progressione malattia epatica,
+  con varici" (titolo deciso dall'utente il 2026-12-12; prima "Progressione malattia epatica (con varici)") (selezione coorte, descrittiva, LASSO-Cox, RSF variante oblique e Cox in validazione incrociata, terzili,
+  calibrazione): pubblicata il 2026-12-12 (commit 046a525).
 - Chiedere conferma prima di ogni push che aggiunge analisi o risultati nuovi.
 
 ## Convenzioni

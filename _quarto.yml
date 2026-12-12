@@ -13,6 +13,9 @@ project:
 
 lang: it
 
+filters:
+  - _includes/aggiornamento.lua   # "Ultimo aggiornamento" in cima a ogni pagina
+
 execute:
   freeze: auto
   echo: false

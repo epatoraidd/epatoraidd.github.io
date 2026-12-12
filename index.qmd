@@ -46,5 +46,5 @@ Nessuna pubblicazione ancora.
   pipeline di lavoro: descrizione (dataset, outcome, modello), selezione della coorte, descrittiva della
   coorte, selezione delle feature, modello e iperparametri, risultati.
 
-Ogni tabella si può scaricare in Word e in LaTeX dal link sotto la tabella.
+Le elaborazioni sono realizzate principalmente in R (eventualmente in Python) e sono presentate utilizzando il framework Quarto. Ogni tabella si può scaricare in Word e in LaTeX dal link sotto la tabella.
 

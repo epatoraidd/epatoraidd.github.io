@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Estrazione 25 novembre 2026 – epatoraidd</title>
+<title>Elaborazioni – Modelli predittivi per l’epatologia</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -29,27 +29,29 @@ ul.task-list li input[type="checkbox"] {
 </style>
 
 
-<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
-<script src="../../site_libs/clipboard/clipboard.min.js"></script>
-<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="../../site_libs/quarto-search/fuse.min.js"></script>
-<script src="../../site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="../../">
-<link href="../../modelli/selezione-lasso/index.html" rel="next">
-<link href="../../modelli/descrittiva/index.html" rel="prev">
-<link href="../../immagini/favicon.svg" rel="icon" type="image/svg+xml">
-<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
-<script src="../../site_libs/quarto-html/popper.min.js"></script>
-<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../../site_libs/quarto-html/anchor.min.js"></script>
-<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-07f90891bb2190f12d6422c7e2d0d0ca.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../elaborazioni/01-progressione-con-varici.html" rel="next">
+<link href="../sorgenti/2026-11-25.html" rel="prev">
+<link href="../immagini/favicon.svg" rel="icon" type="image/svg+xml">
+<script src="../site_libs/quarto-listing/list.min.js"></script>
+<script src="../site_libs/quarto-listing/quarto-listing.js"></script>
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-96ff907c90a4d575bed7ecdbce55f102.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -77,6 +79,29 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Ricerca"
   }
 }</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-sorgente','listing-outcome','listing-modello','listing-stato',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-title-sort'] }],
+      
+      searchColumns: ["listing-title","listing-author"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  </script>
 <!-- Schermata con password (generata da strumenti/imposta_password.sh: non modificare password.html a mano).
      Protezione leggera: tiene lontani i curiosi ma non protegge davvero i contenuti (il repository e' pubblico). -->
 <style>
@@ -149,6 +174,35 @@ ul.task-list li input[type="checkbox"] {
 })();
 </script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -161,7 +215,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Attiva/disattiva la barra laterale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Percorso"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../modelli/descrittiva/index.html">Descrittiva degli esami</a></li><li class="breadcrumb-item"><a href="../../modelli/descrittiva/2026-11-25.html">Estrazione 25 novembre 2026</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Percorso"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../elaborazioni/index.html">Elaborazioni</a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Ricerca" onclick="window.quartoOpenSearch();">
@@ -175,9 +229,9 @@ ul.task-list li input[type="checkbox"] {
 <!-- sidebar -->
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Sito web">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
-      <a href="../../index.html" class="sidebar-logo-link">
-      <img src="../../immagini/logo.svg" alt="rAIdD Epato" class="sidebar-logo light-content py-0 d-lg-inline d-none">
-      <img src="../../immagini/logo.svg" alt="rAIdD Epato" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      <a href="../index.html" class="sidebar-logo-link">
+      <img src="../immagini/logo.svg" alt="rAIdD Epato" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../immagini/logo.svg" alt="rAIdD Epato" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
       </a>
       </div>
         <div class="mt-2 flex-shrink-0 align-items-center">
@@ -189,46 +243,40 @@ ul.task-list li input[type="checkbox"] {
     <ul class="list-unstyled mt-1">
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Modelli predittivi in epatologia</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../modelli/estrazioni.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Estrazioni e coorti</span></a>
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Modelli predittivi per l’epatologia</span></a>
   </div>
 </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a href="../../modelli/descrittiva/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text" id="quarto-sidebar-section-1-label">Descrittiva degli esami</span></a>
-            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true" aria-label="Attiva/disattiva sezione: Descrittiva degli esami">
+            <a href="../sorgenti/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Dataset</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true" aria-label="Attiva/disattiva sezione: Dataset">
               <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
             </button> 
       </div>
       <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../modelli/descrittiva/2026-11-25.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Estrazione 25 novembre 2026</span></a>
+  <a href="../sorgenti/2026-11-25.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Dataset 25 novembre 2026</span></a>
   </div>
 </li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a href="../../modelli/selezione-lasso/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text" id="quarto-sidebar-section-2-label">Selezione LASSO-Cox</span></a>
-            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true" aria-label="Attiva/disattiva sezione: Selezione LASSO-Cox">
+            <a href="../elaborazioni/index.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Elaborazioni</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true" aria-label="Attiva/disattiva sezione: Elaborazioni">
               <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
             </button> 
       </div>
       <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../modelli/selezione-lasso/2026-11-25.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Estrazione 25 novembre 2026</span></a>
+  <a href="../elaborazioni/01-progressione-con-varici.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Progressione malattia epatica (con varici)</span></a>
   </div>
 </li>
       </ul>
@@ -244,10 +292,10 @@ ul.task-list li input[type="checkbox"] {
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Percorso"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../modelli/descrittiva/index.html">Descrittiva degli esami</a></li><li class="breadcrumb-item"><a href="../../modelli/descrittiva/2026-11-25.html">Estrazione 25 novembre 2026</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Estrazione 25 novembre 2026</h1>
-<p class="subtitle lead">27 esami ematochimici, tutte le visite (1508 visite, 451 pazienti)</p>
+<h1 class="title">Elaborazioni</h1>
+<p class="subtitle lead">Ogni elaborazione è una pipeline completa: dati, coorte, feature, modello, risultati</p>
 </div>
 
 
@@ -264,418 +312,63 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="tabella" class="level2">
-<h2 class="anchored" data-anchor-id="tabella">Tabella</h2>
-<div class="cell">
-<div id="tbl-descrittiva" class="cell quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-descrittiva-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabella&nbsp;1: Esami ematochimici su tutte le visite dell’estrazione del 25 novembre 2026. † Esame non incluso nella selezione LASSO-Cox.
-</figcaption>
-<div aria-describedby="tbl-descrittiva-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<div class="cell-output-display">
-<table class="cell caption-top table table-sm table-striped small">
-<colgroup>
-<col style="width: 23%">
-<col style="width: 7%">
-<col style="width: 5%">
-<col style="width: 8%">
-<col style="width: 11%">
-<col style="width: 15%">
-<col style="width: 8%">
-<col style="width: 7%">
-<col style="width: 10%">
-</colgroup>
+<p>Ogni pagina descrive un’elaborazione dall’inizio alla fine: da quale dataset parte, come è selezionata la coorte, come sono scelte le feature, quale modello è usato e con quali risultati.</p>
+
+
+
+
+<div class="quarto-listing quarto-listing-container-table" id="listing-listing">
+<table class="quarto-listing-table table">
 <thead>
-<tr class="header">
-<th style="text-align: left;">Esame</th>
-<th style="text-align: left;">Unità</th>
-<th style="text-align: right;">Validi</th>
-<th style="text-align: right;">Mancanti</th>
-<th style="text-align: right;">Media ± DS</th>
-<th style="text-align: right;">Mediana [Q1–Q3]</th>
-<th style="text-align: right;">Intervallo</th>
-<th style="text-align: right;">Asimmetria</th>
-<th style="text-align: right;">Shapiro-Wilk p</th>
+<tr>
+
+<th>
+Elaborazione
+</th>
+
+<th>
+Dataset
+</th>
+
+<th>
+Outcome
+</th>
+
+<th>
+Modello
+</th>
+
+<th>
+Stato
+</th>
+
 </tr>
 </thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><em>Emocromo</em></td>
-<td style="text-align: left;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
+<tbody class="list">
+
+<tr data-index="0" data-listing-file-modified-sort="1797096070258" data-listing-reading-time-sort="13" data-listing-word-count-sort="2521" data-listing-title-sort="Progressione malattia epatica (con varici)" data-listing-filename-sort="01-progressione-con-varici.qmd">
+<td>
+<a href="../elaborazioni/01-progressione-con-varici.html" class="title listing-title">Progressione malattia epatica (con varici)</a>
+</td>
+<td>
+<span class="listing-sorgente">Dataset del 25 novembre 2026</span>
+</td>
+<td>
+<span class="listing-outcome">Prima complicanza epatica: ascite, encefalopatia, sanguinamento GI, HCC o varici</span>
+</td>
+<td>
+<span class="listing-modello">Random Survival Forest (variante oblique) e Cox</span>
+</td>
+<td>
+<span class="listing-stato">Completa (risultati preliminari)</span>
+</td>
+
 </tr>
-<tr class="even">
-<td style="text-align: left;">Piastrine</td>
-<td style="text-align: left;">×10<sup>3</sup>/µL</td>
-<td style="text-align: right;">1489</td>
-<td style="text-align: right;">19 (1.3%)</td>
-<td style="text-align: right;"><strong>170 ± 82</strong></td>
-<td style="text-align: right;">162 [103–226]</td>
-<td style="text-align: right;">12–465</td>
-<td style="text-align: right;">0.55</td>
-<td style="text-align: right;">&lt; 0.001</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Globuli rossi</td>
-<td style="text-align: left;">×10<sup>6</sup>/µL</td>
-<td style="text-align: right;">1451</td>
-<td style="text-align: right;">57 (3.8%)</td>
-<td style="text-align: right;"><strong>4.60 ± 0.67</strong></td>
-<td style="text-align: right;">4.60 [4.21–4.98]</td>
-<td style="text-align: right;">1.81–7.85</td>
-<td style="text-align: right;">-0.01</td>
-<td style="text-align: right;">&lt; 0.001</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Emoglobina</td>
-<td style="text-align: left;">g/dL</td>
-<td style="text-align: right;">1480</td>
-<td style="text-align: right;">28 (1.9%)</td>
-<td style="text-align: right;"><strong>13.3 ± 2.0</strong></td>
-<td style="text-align: right;">13.5 [12.2–14.7]</td>
-<td style="text-align: right;">6.7–22.9</td>
-<td style="text-align: right;">-0.51</td>
-<td style="text-align: right;">&lt; 0.001</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">MCV</td>
-<td style="text-align: left;">fL</td>
-<td style="text-align: right;">1441</td>
-<td style="text-align: right;">67 (4.4%)</td>
-<td style="text-align: right;"><strong>87.0 ± 8.3</strong></td>
-<td style="text-align: right;">88.0 [83.4–92.0]</td>
-<td style="text-align: right;">53.0–118.0</td>
-<td style="text-align: right;">-0.83</td>
-<td style="text-align: right;">&lt; 0.001</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Globuli bianchi</td>
-<td style="text-align: left;">×10<sup>3</sup>/µL</td>
-<td style="text-align: right;">1460</td>
-<td style="text-align: right;">48 (3.2%)</td>
-<td style="text-align: right;"><strong>6.15 ± 2.08</strong></td>
-<td style="text-align: right;">5.96 [4.71–7.44]</td>
-<td style="text-align: right;">1.30–14.73</td>
-<td style="text-align: right;">0.49</td>
-<td style="text-align: right;">&lt; 0.001</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Neutrofili</td>
-<td style="text-align: left;">%</td>
-<td style="text-align: right;">1439</td>
-<td style="text-align: right;">69 (4.6%)</td>
-<td style="text-align: right;"><strong>58.7 ± 9.4</strong></td>
-<td style="text-align: right;">59.0 [52.0–65.0]</td>
-<td style="text-align: right;">3.7–87.5</td>
-<td style="text-align: right;">-0.21</td>
-<td style="text-align: right;">&lt; 0.001</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Linfociti</td>
-<td style="text-align: left;">%</td>
-<td style="text-align: right;">1436</td>
-<td style="text-align: right;">72 (4.8%)</td>
-<td style="text-align: right;"><strong>30.1 ± 8.7</strong></td>
-<td style="text-align: right;">30.0 [24.0–36.0]</td>
-<td style="text-align: right;">3.7–64.0</td>
-<td style="text-align: right;">0.06</td>
-<td style="text-align: right;">0.354</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><em>Sintesi epatica e proteine</em></td>
-<td style="text-align: left;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Albumina</td>
-<td style="text-align: left;">g/dL</td>
-<td style="text-align: right;">1443</td>
-<td style="text-align: right;">65 (4.3%)</td>
-<td style="text-align: right;"><strong>3.99 ± 0.54</strong></td>
-<td style="text-align: right;">4.07 [3.70–4.37]</td>
-<td style="text-align: right;">1.40–5.47</td>
-<td style="text-align: right;">-0.74</td>
-<td style="text-align: right;">&lt; 0.001</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Proteine totali</td>
-<td style="text-align: left;">g/dL</td>
-<td style="text-align: right;">1434</td>
-<td style="text-align: right;">74 (4.9%)</td>
-<td style="text-align: right;"><strong>7.13 ± 0.60</strong></td>
-<td style="text-align: right;">7.19 [6.80–7.50]</td>
-<td style="text-align: right;">4.20–9.00</td>
-<td style="text-align: right;">-0.26</td>
-<td style="text-align: right;">&lt; 0.001</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Gammaglobuline</td>
-<td style="text-align: left;">g/dL</td>
-<td style="text-align: right;">1414</td>
-<td style="text-align: right;">94 (6.2%)</td>
-<td style="text-align: right;">1.27 ± 0.80</td>
-<td style="text-align: right;"><strong>1.17 [0.94–1.43]</strong></td>
-<td style="text-align: right;">0.17–23.30</td>
-<td style="text-align: right;">16.40</td>
-<td style="text-align: right;">&lt; 0.001</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">INR</td>
-<td style="text-align: left;"></td>
-<td style="text-align: right;">1420</td>
-<td style="text-align: right;">88 (5.8%)</td>
-<td style="text-align: right;">1.16 ± 0.27</td>
-<td style="text-align: right;"><strong>1.10 [1.00–1.21]</strong></td>
-<td style="text-align: right;">0.80–3.62</td>
-<td style="text-align: right;">3.92</td>
-<td style="text-align: right;">&lt; 0.001</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">PT</td>
-<td style="text-align: left;">%</td>
-<td style="text-align: right;">1380</td>
-<td style="text-align: right;">128 (8.5%)</td>
-<td style="text-align: right;"><strong>84.2 ± 19.4</strong></td>
-<td style="text-align: right;">85.0 [72.0–98.0]</td>
-<td style="text-align: right;">20.5–147.0</td>
-<td style="text-align: right;">-0.23</td>
-<td style="text-align: right;">&lt; 0.001</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Bilirubina</td>
-<td style="text-align: left;">mg/dL</td>
-<td style="text-align: right;">1471</td>
-<td style="text-align: right;">37 (2.5%)</td>
-<td style="text-align: right;">1.06 ± 1.95</td>
-<td style="text-align: right;"><strong>0.80 [0.54–1.20]</strong></td>
-<td style="text-align: right;">0.00–67.60</td>
-<td style="text-align: right;">27.56</td>
-<td style="text-align: right;">&lt; 0.001</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><em>Enzimi epatici</em></td>
-<td style="text-align: left;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">AST</td>
-<td style="text-align: left;">U/L</td>
-<td style="text-align: right;">1493</td>
-<td style="text-align: right;">15 (1.0%)</td>
-<td style="text-align: right;">36.5 ± 34.9</td>
-<td style="text-align: right;"><strong>30.0 [22.0–41.0]</strong></td>
-<td style="text-align: right;">9.0–807.0</td>
-<td style="text-align: right;">11.09</td>
-<td style="text-align: right;">&lt; 0.001</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">ALT</td>
-<td style="text-align: left;">U/L</td>
-<td style="text-align: right;">1495</td>
-<td style="text-align: right;">13 (0.9%)</td>
-<td style="text-align: right;">38.2 ± 49.1</td>
-<td style="text-align: right;"><strong>28.0 [19.0–44.0]</strong></td>
-<td style="text-align: right;">5.0–1208.0</td>
-<td style="text-align: right;">14.17</td>
-<td style="text-align: right;">&lt; 0.001</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">GGT</td>
-<td style="text-align: left;">U/L</td>
-<td style="text-align: right;">1485</td>
-<td style="text-align: right;">23 (1.5%)</td>
-<td style="text-align: right;">78.6 ± 97.4</td>
-<td style="text-align: right;"><strong>46.0 [26.0–94.0]</strong></td>
-<td style="text-align: right;">8.0–1122.0</td>
-<td style="text-align: right;">4.13</td>
-<td style="text-align: right;">&lt; 0.001</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">ALP</td>
-<td style="text-align: left;">U/L</td>
-<td style="text-align: right;">1437</td>
-<td style="text-align: right;">71 (4.7%)</td>
-<td style="text-align: right;">114.0 ± 77.3</td>
-<td style="text-align: right;"><strong>92.0 [69.0–133.0]</strong></td>
-<td style="text-align: right;">15.0–1341.1</td>
-<td style="text-align: right;">4.37</td>
-<td style="text-align: right;">&lt; 0.001</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><em>Funzione renale ed elettroliti</em></td>
-<td style="text-align: left;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Creatinina</td>
-<td style="text-align: left;">mg/dL</td>
-<td style="text-align: right;">1473</td>
-<td style="text-align: right;">35 (2.3%)</td>
-<td style="text-align: right;">0.95 ± 0.44</td>
-<td style="text-align: right;"><strong>0.89 [0.74–1.06]</strong></td>
-<td style="text-align: right;">0.30–9.80</td>
-<td style="text-align: right;">8.93</td>
-<td style="text-align: right;">&lt; 0.001</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Azotemia †</td>
-<td style="text-align: left;">mg/dL</td>
-<td style="text-align: right;">1000</td>
-<td style="text-align: right;">508 (33.7%)</td>
-<td style="text-align: right;">40.0 ± 17.7</td>
-<td style="text-align: right;"><strong>37.0 [29.0–46.0]</strong></td>
-<td style="text-align: right;">7.6–196.0</td>
-<td style="text-align: right;">2.83</td>
-<td style="text-align: right;">&lt; 0.001</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Sodio</td>
-<td style="text-align: left;">mmol/L</td>
-<td style="text-align: right;">1477</td>
-<td style="text-align: right;">31 (2.1%)</td>
-<td style="text-align: right;"><strong>140 ± 3</strong></td>
-<td style="text-align: right;">140 [138–142]</td>
-<td style="text-align: right;">121–156</td>
-<td style="text-align: right;">-0.30</td>
-<td style="text-align: right;">&lt; 0.001</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Potassio</td>
-<td style="text-align: left;">mmol/L</td>
-<td style="text-align: right;">1462</td>
-<td style="text-align: right;">46 (3.1%)</td>
-<td style="text-align: right;"><strong>4.44 ± 0.47</strong></td>
-<td style="text-align: right;">4.42 [4.10–4.70]</td>
-<td style="text-align: right;">2.70–6.48</td>
-<td style="text-align: right;">0.02</td>
-<td style="text-align: right;">&lt; 0.001</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><em>Metabolismo</em></td>
-<td style="text-align: left;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Glicemia</td>
-<td style="text-align: left;">mg/dL</td>
-<td style="text-align: right;">1412</td>
-<td style="text-align: right;">96 (6.4%)</td>
-<td style="text-align: right;">121 ± 38</td>
-<td style="text-align: right;"><strong>111 [96–135]</strong></td>
-<td style="text-align: right;">58–400</td>
-<td style="text-align: right;">2.11</td>
-<td style="text-align: right;">&lt; 0.001</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">HbA1c †</td>
-<td style="text-align: left;">%</td>
-<td style="text-align: right;">1114</td>
-<td style="text-align: right;">394 (26.1%)</td>
-<td style="text-align: right;">6.63 ± 4.89</td>
-<td style="text-align: right;"><strong>6.20 [5.60–7.00]</strong></td>
-<td style="text-align: right;">3.40–120.00</td>
-<td style="text-align: right;">21.11</td>
-<td style="text-align: right;">&lt; 0.001</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Colesterolo totale</td>
-<td style="text-align: left;">mg/dL</td>
-<td style="text-align: right;">1369</td>
-<td style="text-align: right;">139 (9.2%)</td>
-<td style="text-align: right;"><strong>159 ± 39</strong></td>
-<td style="text-align: right;">156 [131–183]</td>
-<td style="text-align: right;">47–344</td>
-<td style="text-align: right;">0.62</td>
-<td style="text-align: right;">&lt; 0.001</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">HDL</td>
-<td style="text-align: left;">mg/dL</td>
-<td style="text-align: right;">1371</td>
-<td style="text-align: right;">137 (9.1%)</td>
-<td style="text-align: right;"><strong>49.1 ± 14.0</strong></td>
-<td style="text-align: right;">47.0 [40.0–57.0]</td>
-<td style="text-align: right;">6.0–123.0</td>
-<td style="text-align: right;">0.85</td>
-<td style="text-align: right;">&lt; 0.001</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">LDL</td>
-<td style="text-align: left;">mg/dL</td>
-<td style="text-align: right;">1341</td>
-<td style="text-align: right;">167 (11.1%)</td>
-<td style="text-align: right;"><strong>86.4 ± 34.3</strong></td>
-<td style="text-align: right;">82.3 [61.8–108.6]</td>
-<td style="text-align: right;">4.8–233.8</td>
-<td style="text-align: right;">0.54</td>
-<td style="text-align: right;">&lt; 0.001</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Trigliceridi</td>
-<td style="text-align: left;">mg/dL</td>
-<td style="text-align: right;">1361</td>
-<td style="text-align: right;">147 (9.7%)</td>
-<td style="text-align: right;">118 ± 63</td>
-<td style="text-align: right;"><strong>101 [75–144]</strong></td>
-<td style="text-align: right;">34–866</td>
-<td style="text-align: right;">2.82</td>
-<td style="text-align: right;">&lt; 0.001</td>
-</tr>
+
 </tbody>
 </table>
-</div>
-</div>
-</figure>
-</div>
-</div>
-<p><a href="../../results/2026-11-25/descrittiva/esami_27_tutte-le-visite_pulita.docx" class="btn btn-outline-primary btn-sm" download="">Scarica la tabella in Word</a></p>
-</section>
-<section id="note" class="level2">
-<h2 class="anchored" data-anchor-id="note">Note</h2>
-<!--
-- Con questa numerosità il test di Shapiro-Wilk rifiuta la normalità per quasi tutti gli esami
-  anche quando la distribuzione è simmetrica: per scegliere il riassunto si usa l'asimmetria.
-- Alcuni massimi sembrano errori di inserimento in esami senza limiti di plausibilità:
-  gammaglobuline 23.3 g/dL, HbA1c 120% (forse in mmol/mol), bilirubina 67.6 mg/dL.
-  Sono da verificare con la clinica; le gammaglobuline sono tra gli esami selezionati dal LASSO.
-- Azotemia e HbA1c mancano in circa un terzo e un quarto delle visite.
--->
-
-
-</section>
-
-</main> <!-- /main -->
+<div class="listing-no-matching d-none">Nessun risultato</div>
+</div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -1154,13 +847,13 @@ Tabella&nbsp;1: Esami ematochimici su tutte le visite dell’estrazione del 25 n
   </script>
 <nav class="page-navigation" aria-label="Pagina">
   <div class="nav-page nav-page-previous">
-      <a href="../../modelli/descrittiva/index.html" class="pagination-link" aria-label="Descrittiva degli esami">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Descrittiva degli esami</span>
+      <a href="../sorgenti/2026-11-25.html" class="pagination-link" aria-label="Dataset 25 novembre 2026">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Dataset 25 novembre 2026</span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../../modelli/selezione-lasso/index.html" class="pagination-link" aria-label="Selezione LASSO-Cox">
-        <span class="nav-page-text">Selezione LASSO-Cox</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../elaborazioni/01-progressione-con-varici.html" class="pagination-link" aria-label="Progressione malattia epatica (con varici)">
+        <span class="nav-page-text">Progressione malattia epatica (con varici)</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
@@ -1171,7 +864,10 @@ Tabella&nbsp;1: Esami ematochimici su tutte le visite dell’estrazione del 25 n
       &nbsp;
     </div>   
     <div class="nav-footer-center">
-<p>Gruppo ML4H (Joint Group), Università di Messina</p>
+<div class="loghi-footer">
+<img src="../immagini/LOGO-DIMED-nero.png" alt="DIMED"><img src="../immagini/logo-dip-mift-nero.png" alt="MIFT">
+</div>
+<p>Dipartimento di Medicina Clinica e Sperimentale (DIMED – Hepatology Unit)<br> Dipartimento di Matematica, Informatica, Fisica e Scienze della Terra (MIFT – FCRLab)<br> Università degli Studi di Messina<br> <span class="copyleft">Copyleft <span class="simbolo">©</span> Roberto Marino (<a href="mailto:roberto.marino@unime.it">roberto.marino@unime.it</a>)</span></p>
 </div>
     <div class="nav-footer-right">
       &nbsp;

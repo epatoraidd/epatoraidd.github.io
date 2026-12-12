@@ -1,0 +1,16 @@
+% Richiede \usepackage{booktabs}
+\begin{table}[htbp]
+\centering
+\small
+\caption{Sensibilità e specificità a 4 anni per terzili di rischio (validazione incrociata 5 fold $\times$ 10 ripetizioni)}
+\begin{tabular}{lrrrr}
+\toprule
+Modello & Alto: sensibilità & Alto: specificità & Medio o alto: sensibilità & Medio o alto: specificità \\
+\midrule
+RSF (variante oblique), 4 esami & 0.731 $\pm$ 0.149 & 0.731 $\pm$ 0.063 & 0.923 $\pm$ 0.075 & 0.352 $\pm$ 0.071 \\
+Cox, 4 esami & 0.751 $\pm$ 0.149 & 0.728 $\pm$ 0.056 & 0.950 $\pm$ 0.054 & 0.370 $\pm$ 0.073 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize Media $\pm$ DS tra i 50 fold. Alto: positivi i pazienti nel terzile di rischio più alto. Medio o alto: positivi i pazienti nel secondo o terzo terzile.}
+\end{table}

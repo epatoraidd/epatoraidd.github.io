@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Descrittiva degli esami – epatoraidd</title>
+<title>Dataset – Modelli predittivi per l’epatologia</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -29,29 +29,27 @@ ul.task-list li input[type="checkbox"] {
 </style>
 
 
-<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
-<script src="../../site_libs/clipboard/clipboard.min.js"></script>
-<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="../../site_libs/quarto-search/fuse.min.js"></script>
-<script src="../../site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="../../">
-<link href="../../modelli/descrittiva/2026-11-25.html" rel="next">
-<link href="../../modelli/estrazioni.html" rel="prev">
-<link href="../../immagini/favicon.svg" rel="icon" type="image/svg+xml">
-<script src="../../site_libs/quarto-listing/list.min.js"></script>
-<script src="../../site_libs/quarto-listing/quarto-listing.js"></script>
-<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
-<script src="../../site_libs/quarto-html/popper.min.js"></script>
-<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../../site_libs/quarto-html/anchor.min.js"></script>
-<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-07f90891bb2190f12d6422c7e2d0d0ca.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../sorgenti/2026-11-25.html" rel="next">
+<link href="../index.html" rel="prev">
+<link href="../immagini/favicon.svg" rel="icon" type="image/svg+xml">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-96ff907c90a4d575bed7ecdbce55f102.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -79,29 +77,6 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Ricerca"
   }
 }</script>
-<script>
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-listing .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-title','listing-subtitle',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-title-sort'] }],
-      
-      searchColumns: ["listing-title","listing-author"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-  </script>
 <!-- Schermata con password (generata da strumenti/imposta_password.sh: non modificare password.html a mano).
      Protezione leggera: tiene lontani i curiosi ma non protegge davvero i contenuti (il repository e' pubblico). -->
 <style>
@@ -174,35 +149,6 @@ ul.task-list li input[type="checkbox"] {
 })();
 </script>
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 </head>
 
@@ -215,7 +161,7 @@ window.Quarto = {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Attiva/disattiva la barra laterale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Percorso"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../modelli/descrittiva/index.html">Descrittiva degli esami</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Percorso"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../sorgenti/index.html">Dataset</a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Ricerca" onclick="window.quartoOpenSearch();">
@@ -229,9 +175,9 @@ window.Quarto = {
 <!-- sidebar -->
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Sito web">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
-      <a href="../../index.html" class="sidebar-logo-link">
-      <img src="../../immagini/logo.svg" alt="rAIdD Epato" class="sidebar-logo light-content py-0 d-lg-inline d-none">
-      <img src="../../immagini/logo.svg" alt="rAIdD Epato" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      <a href="../index.html" class="sidebar-logo-link">
+      <img src="../immagini/logo.svg" alt="rAIdD Epato" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../immagini/logo.svg" alt="rAIdD Epato" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
       </a>
       </div>
         <div class="mt-2 flex-shrink-0 align-items-center">
@@ -243,46 +189,40 @@ window.Quarto = {
     <ul class="list-unstyled mt-1">
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Modelli predittivi in epatologia</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../modelli/estrazioni.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Estrazioni e coorti</span></a>
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Modelli predittivi per l’epatologia</span></a>
   </div>
 </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a href="../../modelli/descrittiva/index.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text" id="quarto-sidebar-section-1-label">Descrittiva degli esami</span></a>
-            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true" aria-label="Attiva/disattiva sezione: Descrittiva degli esami">
+            <a href="../sorgenti/index.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Dataset</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true" aria-label="Attiva/disattiva sezione: Dataset">
               <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
             </button> 
       </div>
       <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../modelli/descrittiva/2026-11-25.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Estrazione 25 novembre 2026</span></a>
+  <a href="../sorgenti/2026-11-25.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Dataset 25 novembre 2026</span></a>
   </div>
 </li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a href="../../modelli/selezione-lasso/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text" id="quarto-sidebar-section-2-label">Selezione LASSO-Cox</span></a>
-            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true" aria-label="Attiva/disattiva sezione: Selezione LASSO-Cox">
+            <a href="../elaborazioni/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Elaborazioni</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true" aria-label="Attiva/disattiva sezione: Elaborazioni">
               <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
             </button> 
       </div>
       <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../modelli/selezione-lasso/2026-11-25.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Estrazione 25 novembre 2026</span></a>
+  <a href="../elaborazioni/01-progressione-con-varici.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Progressione malattia epatica (con varici)</span></a>
   </div>
 </li>
       </ul>
@@ -300,8 +240,8 @@ window.Quarto = {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Descrittiva degli esami</h1>
-<p class="subtitle lead">I 27 esami ematochimici su tutte le visite, una pagina per estrazione del database</p>
+<h1 class="title">Dataset</h1>
+<p class="subtitle lead">I dataset del database epatologico e le coorti costruite da ciascuno</p>
 </div>
 
 
@@ -318,42 +258,53 @@ window.Quarto = {
 </header>
 
 
-<p>Per ogni estrazione: distribuzione dei 27 esami ematochimici numerici su tutte le visite del database, senza selezione di pazienti.</p>
-
-
-
-
-<div class="quarto-listing quarto-listing-container-table" id="listing-listing">
-<table class="quarto-listing-table table">
+<div class="cell">
+<div class="cell-output-display">
+<p><strong>Dataset e coorti</strong></p>
+<table class="caption-top table table-sm table-striped small">
 <thead>
-<tr>
-
-<th>
-Estrazione
-</th>
-
-<th>
-Dati descritti
-</th>
-
+<tr class="header">
+<th style="text-align: left;">Dataset</th>
+<th style="text-align: right;">Pazienti nel database</th>
+<th style="text-align: right;">Visite</th>
+<th style="text-align: left;">Coorte</th>
+<th style="text-align: right;">Pazienti</th>
+<th style="text-align: right;">Eventi</th>
+<th style="text-align: left;">Outcome</th>
+<th style="text-align: left;">Elaborazioni</th>
 </tr>
 </thead>
-<tbody class="list">
-
-<tr data-index="0" data-listing-file-modified-sort="1796938573114" data-listing-reading-time-sort="1" data-listing-word-count-sort="116" data-listing-title-sort="Estrazione 25 novembre 2026" data-listing-filename-sort="2026-11-25.qmd">
-<td>
-<a href="../../modelli/descrittiva/2026-11-25.html" class="title listing-title">Estrazione 25 novembre 2026</a>
-</td>
-<td>
-<span class="listing-subtitle">27 esami ematochimici, tutte le visite (1508 visite, 451 pazienti)</span>
-</td>
-
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><a href="../sorgenti/2026-11-25.html">2026-11-25</a></td>
+<td style="text-align: right;">451</td>
+<td style="text-align: right;">1508</td>
+<td style="text-align: left;">coorte355</td>
+<td style="text-align: right;">355</td>
+<td style="text-align: right;">92</td>
+<td style="text-align: left;">con varici</td>
+<td style="text-align: left;"><a href="../elaborazioni/01-progressione-con-varici.html">Progressione malattia epatica (con varici)</a></td>
 </tr>
-
 </tbody>
 </table>
-<div class="listing-no-matching d-none">Nessun risultato</div>
-</div></main> <!-- /main -->
+<div class="scarica">
+Scarica la tabella: <a href="../results/tabelle/dataset-e-coorti.docx" download="">Word</a> · <a href="../results/tabelle/dataset-e-coorti.tex" download="">LaTeX</a>
+</div>
+</div>
+</div>
+<section id="criteri-comuni-a-tutte-le-coorti" class="level2">
+<h2 class="anchored" data-anchor-id="criteri-comuni-a-tutte-le-coorti">Criteri comuni a tutte le coorti</h2>
+<ul>
+<li>Baseline: per ogni paziente, primo valore non vuoto di ogni campo.</li>
+<li>Outcome: prima visita di follow-up con una complicanza epatica (ascite, encefalopatia, sanguinamento gastrointestinale, HCC; varici a seconda della definizione dell’outcome).</li>
+<li>Tempo: anni tra la prima visita e la visita dell’evento, o l’ultima visita.</li>
+</ul>
+<p>I codici paziente cambiano tra un dataset e l’altro: ogni dataset si analizza da solo e non viene mai collegata alle altre. Nel sito ci sono solo risultati aggregati.</p>
+
+
+</section>
+
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -832,13 +783,13 @@ Dati descritti
   </script>
 <nav class="page-navigation" aria-label="Pagina">
   <div class="nav-page nav-page-previous">
-      <a href="../../modelli/estrazioni.html" class="pagination-link" aria-label="Estrazioni e coorti">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Estrazioni e coorti</span>
+      <a href="../index.html" class="pagination-link" aria-label="Modelli predittivi per l'epatologia">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Modelli predittivi per l’epatologia</span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../../modelli/descrittiva/2026-11-25.html" class="pagination-link" aria-label="Estrazione 25 novembre 2026">
-        <span class="nav-page-text">Estrazione 25 novembre 2026</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../sorgenti/2026-11-25.html" class="pagination-link" aria-label="Dataset 25 novembre 2026">
+        <span class="nav-page-text">Dataset 25 novembre 2026</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
@@ -849,7 +800,10 @@ Dati descritti
       &nbsp;
     </div>   
     <div class="nav-footer-center">
-<p>Gruppo ML4H (Joint Group), Università di Messina</p>
+<div class="loghi-footer">
+<img src="../immagini/LOGO-DIMED-nero.png" alt="DIMED"><img src="../immagini/logo-dip-mift-nero.png" alt="MIFT">
+</div>
+<p>Dipartimento di Medicina Clinica e Sperimentale (DIMED – Hepatology Unit)<br> Dipartimento di Matematica, Informatica, Fisica e Scienze della Terra (MIFT – FCRLab)<br> Università degli Studi di Messina<br> <span class="copyleft">Copyleft <span class="simbolo">©</span> Roberto Marino (<a href="mailto:roberto.marino@unime.it">roberto.marino@unime.it</a>)</span></p>
 </div>
     <div class="nav-footer-right">
       &nbsp;

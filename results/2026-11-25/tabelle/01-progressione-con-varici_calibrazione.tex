@@ -1,0 +1,16 @@
+% Richiede \usepackage{booktabs}
+\begin{table}[htbp]
+\centering
+\small
+\caption{Calibrazione a 4 anni in validazione incrociata}
+\begin{tabular}{lrrrrrr}
+\toprule
+Modello & Rischio medio previsto & Incidenza osservata & O/E & Pendenza & ICI & E90 \\
+\midrule
+RSF (variante oblique), 4 esami & 15.9\% & 15.0\% & 0.95 & 0.77 & 0.033 & 0.091 \\
+Cox, 4 esami & 15.2\% & 15.0\% & 0.99 & 0.92 & 0.017 & 0.034 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize O/E: incidenza osservata / rischio medio previsto (ideale 1). Pendenza: ideale 1; minore di 1 vuol dire rischi previsti troppo estremi. ICI ed E90: differenza assoluta media e 90° percentile tra rischio previsto e osservato (ideale 0).}
+\end{table}

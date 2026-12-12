@@ -1,0 +1,2285 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="it" xml:lang="it"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Progressione malattia epatica (con varici) – Modelli predittivi per l’epatologia</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../elaborazioni/index.html" rel="prev">
+<link href="../immagini/favicon.svg" rel="icon" type="image/svg+xml">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-96ff907c90a4d575bed7ecdbce55f102.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Nessun risultato",
+    "search-matching-documents-text": "documenti trovati",
+    "search-copy-link-title": "Copiare il link nella ricerca",
+    "search-hide-matches-text": "Nascondere i risultati aggiuntivi",
+    "search-more-match-text": "ci sono altri risultati in questo documento",
+    "search-more-matches-text": "ulteriori risultati in questo documento",
+    "search-clear-button-title": "Pulire",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancellare",
+    "search-submit-button-title": "Inviare",
+    "search-label": "Ricerca"
+  }
+}</script>
+<!-- Schermata con password (generata da strumenti/imposta_password.sh: non modificare password.html a mano).
+     Protezione leggera: tiene lontani i curiosi ma non protegge davvero i contenuti (il repository e' pubblico). -->
+<style>
+  html.bloccato body > *:not(#porta-accesso) { display: none !important; }
+  #porta-accesso { position: fixed; inset: 0; z-index: 99999; display: flex; align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #6A1424 0%, #3a1a1f 55%, #2B1A1C 100%); font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  #porta-accesso form { background: #fff; padding: 2.5rem 2.5rem 2rem; border-radius: 12px; width: 320px;
+    box-shadow: 0 12px 40px rgba(0,0,0,.35); text-align: center; }
+  #porta-accesso img { max-width: 160px; max-height: 120px; margin-bottom: 1rem; }
+  #porta-accesso h1 { font-size: 1.25rem; margin: 0 0 .25rem; color: #6A1424; }
+  #porta-accesso p { font-size: .9rem; color: #666; margin: 0 0 1.25rem; }
+  #porta-accesso input { width: 100%; padding: .6rem .75rem; font-size: 1rem; border: 1px solid #ccc;
+    border-radius: 6px; box-sizing: border-box; }
+  #porta-accesso button { width: 100%; margin-top: .75rem; padding: .6rem; font-size: 1rem; border: 0;
+    border-radius: 6px; background: #159A8C; color: #fff; cursor: pointer; font-weight: 600; }
+  #porta-accesso button:hover { background: #0f7a6f; }
+  #porta-accesso input:focus { outline: 2px solid #159A8C; outline-offset: 1px; border-color: #159A8C; }
+  #porta-accesso .errore { color: #c0392b; font-size: .85rem; min-height: 1.2em; margin: .6rem 0 0; }
+</style>
+<script>
+(function () {
+  var HASH = "6d5ea8ff7347167d35fec3781b4fd3a3e827a04806875569a45795b6ea2a6415";
+  var LOGO = "immagini/logo.svg";
+  var CHIAVE = "epatoraidd_accesso";
+  var html = document.documentElement;
+  // "Esci": l'indirizzo con ?esci fa dimenticare la password e ripropone la schermata
+  if (/[?&]esci\b/.test(location.search)) {
+    try { localStorage.removeItem(CHIAVE); } catch (e) {}
+    history.replaceState(null, "", location.pathname + location.hash);
+  }
+  try { if (localStorage.getItem(CHIAVE) === HASH) return; } catch (e) {}
+  html.classList.add("bloccato");
+
+  function sha256(testo) {
+    return crypto.subtle.digest("SHA-256", new TextEncoder().encode(testo)).then(function (b) {
+      return Array.from(new Uint8Array(b)).map(function (x) { return x.toString(16).padStart(2, "0"); }).join("");
+    });
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var radice = (document.querySelector('meta[name="quarto:offset"]') || {}).content || "./";
+    var porta = document.createElement("div");
+    porta.id = "porta-accesso";
+    porta.innerHTML =
+      '<form autocomplete="on">' +
+      (LOGO ? '<img src="' + radice + LOGO + '" alt="">' : "") +
+      "<h1>epatoraidd</h1><p>Area riservata: inserire la password</p>" +
+      '<input type="password" name="password" autocomplete="current-password" autofocus>' +
+      '<button type="submit">Entra</button><div class="errore"></div></form>';
+    document.body.appendChild(porta);
+    var form = porta.querySelector("form"), campo = form.querySelector("input"),
+        errore = form.querySelector(".errore");
+    campo.focus();
+    form.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      sha256(campo.value).then(function (h) {
+        if (h === HASH) {
+          try { localStorage.setItem(CHIAVE, HASH); } catch (e) {}
+          porta.remove();
+          html.classList.remove("bloccato");
+        } else {
+          errore.textContent = "Password errata";
+          campo.value = "";
+          campo.focus();
+        }
+      });
+    });
+  });
+})();
+</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Vai al contenuto principale</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Barra degli strumenti">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Attiva/disattiva la barra laterale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Percorso"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../elaborazioni/index.html">Elaborazioni</a></li><li class="breadcrumb-item"><a href="../elaborazioni/01-progressione-con-varici.html">Progressione malattia epatica (con varici)</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Ricerca" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Sito web">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+      <a href="../index.html" class="sidebar-logo-link">
+      <img src="../immagini/logo.svg" alt="rAIdD Epato" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../immagini/logo.svg" alt="rAIdD Epato" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Ricerca"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Modelli predittivi per l’epatologia</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../sorgenti/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Dataset</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true" aria-label="Attiva/disattiva sezione: Dataset">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sorgenti/2026-11-25.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Dataset 25 novembre 2026</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../elaborazioni/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Elaborazioni</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true" aria-label="Attiva/disattiva sezione: Elaborazioni">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../elaborazioni/01-progressione-con-varici.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Progressione malattia epatica (con varici)</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+<div class="quarto-sidebar-footer"><div class="sidebar-footer-item">
+<p><a href="?esci" class="esci">Esci</a></p>
+</div></div></nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Percorso"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../elaborazioni/index.html">Elaborazioni</a></li><li class="breadcrumb-item"><a href="../elaborazioni/01-progressione-con-varici.html">Progressione malattia epatica (con varici)</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">Progressione malattia epatica (con varici)</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="domanda" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="domanda">Domanda di ricerca</h2>
+<div class="domanda">
+<p>Con quali esami di laboratorio di routine, misurati alla prima visita, è possibile predire tramite un modello di sopravvivenza (<strong>Random Survival Forest</strong>, variante oblique, o <strong>Cox</strong>) la <strong>prima complicanza epatica</strong> (ascite, encefalopatia, sanguinamento gastrointestinale, HCC o varici) in pazienti con epatopatia cronica compensata?</p>
+</div>
+<div class="cell">
+<div class="cell-output-display">
+<div class="pipeline"><a class="passo" href="#descrizione"><span class="num">1</span>Dataset</a><span class="freccia">→</span><a class="passo" href="#selezione"><span class="num">2</span>Selezione della coorte</a><span class="freccia">→</span><a class="passo" href="#descrittiva"><span class="num">3</span>Descrittiva della coorte</a><span class="freccia">→</span><a class="passo" href="#feature"><span class="num">4</span>Selezione delle feature</a><span class="freccia">→</span><a class="passo" href="#modello"><span class="num">5</span>Modello</a><span class="freccia">→</span><a class="passo" href="#risultati"><span class="num">6</span>Risultati</a></div>
+</div>
+</div>
+</section>
+<section id="descrizione" class="level2">
+<h2 class="anchored" data-anchor-id="descrizione">1. Descrizione</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 75%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Dataset</strong></td>
+<td><a href="../sorgenti/2026-11-25.html">Dataset del 25 novembre 2026</a>, coorte355</td>
+</tr>
+<tr class="even">
+<td><strong>Outcome</strong></td>
+<td><p>Prima complicanza epatica: ascite, encefalopatia, sanguinamento GI, HCC o varici</p></td>
+</tr>
+<tr class="odd">
+<td><strong>Tempo</strong></td>
+<td>Giorni tra la data della prima visita e la data della visita dell’evento (o dell’ultima visita), espressi in anni (giorni / 365.25)</td>
+</tr>
+<tr class="even">
+<td><strong>Selezione delle feature</strong></td>
+<td><p>Numero di esami (4) fissato a priori tramite EPV, esami scelti con stability selection LASSO-Cox e verificati con RSF-VIMP</p></td>
+</tr>
+<tr class="odd">
+<td><strong>Modello</strong></td>
+<td><p>Random Survival Forest (variante oblique) e Cox</p></td>
+</tr>
+<tr class="even">
+<td><strong>Stato</strong></td>
+<td><p>Completa (risultati preliminari)</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="selezione" class="level2">
+<h2 class="anchored" data-anchor-id="selezione">2. Selezione della coorte</h2>
+<div class="cell">
+<div class="cell-output-display">
+<div class="flusso"><div class="box"><b>Database</b><br>451 pazienti, 1508 visite</div><div class="riga"><div class="giu">↓</div><div class="box escl">Esclusi: ascite, encefalopatia, sanguinamento GI o HCC al baseline (47)</div></div><div class="box">404 pazienti</div><div class="riga"><div class="giu">↓</div><div class="box escl">Esclusi: varici al baseline (43)</div></div><div class="box">361 pazienti</div><div class="riga"><div class="giu">↓</div><div class="box escl">Esclusi: scompenso in atto al baseline (4)</div></div><div class="box">357 pazienti</div><div class="riga"><div class="giu">↓</div><div class="box escl">Esclusi: una sola visita (nessun follow-up) (2)</div></div><div class="box finale">355 pazienti, 92 eventi<br><b>Coorte coorte355</b></div></div>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output-display">
+<p><strong>Selezione della coorte 355 dal dataset del 25/11/2026</strong></p>
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 80%">
+<col style="width: 9%">
+<col style="width: 9%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Passaggio</th>
+<th style="text-align: right;">Esclusi</th>
+<th style="text-align: right;">Restano</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Database</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">451</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Esclusi: ascite, encefalopatia, sanguinamento GI o HCC al baseline</td>
+<td style="text-align: right;">47</td>
+<td style="text-align: right;">404</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Esclusi: varici al baseline</td>
+<td style="text-align: right;">43</td>
+<td style="text-align: right;">361</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Esclusi: scompenso in atto al baseline</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">357</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Esclusi: una sola visita (nessun follow-up)</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">355</td>
+</tr>
+</tbody>
+</table>
+<div class="scarica">
+Scarica la tabella: <a href="../results/2026-11-25/tabelle/01-progressione-con-varici_selezione-coorte.docx" download="">Word</a> · <a href="../results/2026-11-25/tabelle/01-progressione-con-varici_selezione-coorte.tex" download="">LaTeX</a>
+</div>
+</div>
+</div>
+</section>
+<section id="descrittiva" class="level2">
+<h2 class="anchored" data-anchor-id="descrittiva">3. Descrittiva della coorte</h2>
+<div class="cell">
+<div class="cell-output-display">
+<p><strong>Esami alla prima visita (baseline) dei 355 pazienti della coorte, un valore per paziente</strong></p>
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 27%">
+<col style="width: 8%">
+<col style="width: 5%">
+<col style="width: 7%">
+<col style="width: 13%">
+<col style="width: 18%">
+<col style="width: 10%">
+<col style="width: 7%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Variabile</th>
+<th style="text-align: left;">Unità</th>
+<th style="text-align: right;">Validi</th>
+<th style="text-align: right;">Mancanti</th>
+<th style="text-align: right;">Media ± DS</th>
+<th style="text-align: right;">Mediana [Q1–Q3]</th>
+<th style="text-align: right;">Intervallo</th>
+<th style="text-align: right;">Skewness</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Follow-up</td>
+<td style="text-align: left;">anni</td>
+<td style="text-align: right;">355</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">5.61 ± 2.99</td>
+<td style="text-align: right;"><strong>4.95 [4.20–5.70]</strong></td>
+<td style="text-align: right;">0.41–21.48</td>
+<td style="text-align: right;">2.34</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>Emocromo</em></td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Piastrine</td>
+<td style="text-align: left;">×10<sup>3</sup>/µL</td>
+<td style="text-align: right;">355</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;"><strong>182 ± 82</strong></td>
+<td style="text-align: right;">180 [112–242]</td>
+<td style="text-align: right;">12–455</td>
+<td style="text-align: right;">0.47</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Globuli rossi</td>
+<td style="text-align: left;">×10<sup>6</sup>/µL</td>
+<td style="text-align: right;">355</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;"><strong>4.71 ± 0.56</strong></td>
+<td style="text-align: right;">4.68 [4.38–5.00]</td>
+<td style="text-align: right;">3.06–7.85</td>
+<td style="text-align: right;">0.77</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Emoglobina</td>
+<td style="text-align: left;">g/dL</td>
+<td style="text-align: right;">355</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;"><strong>13.7 ± 1.6</strong></td>
+<td style="text-align: right;">13.8 [12.7–14.8]</td>
+<td style="text-align: right;">8.3–18.3</td>
+<td style="text-align: right;">-0.32</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">MCV</td>
+<td style="text-align: left;">fL</td>
+<td style="text-align: right;">355</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;"><strong>87.4 ± 7.6</strong></td>
+<td style="text-align: right;">88.0 [84.1–92.0]</td>
+<td style="text-align: right;">58.0–118.0</td>
+<td style="text-align: right;">-0.80</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Globuli bianchi</td>
+<td style="text-align: left;">×10<sup>3</sup>/µL</td>
+<td style="text-align: right;">354</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;"><strong>6.47 ± 2.03</strong></td>
+<td style="text-align: right;">6.30 [5.08–7.61]</td>
+<td style="text-align: right;">2.29–14.73</td>
+<td style="text-align: right;">0.55</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Neutrofili</td>
+<td style="text-align: left;">%</td>
+<td style="text-align: right;">354</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;"><strong>57.0 ± 8.9</strong></td>
+<td style="text-align: right;">57.7 [51.0–63.0]</td>
+<td style="text-align: right;">3.7–80.0</td>
+<td style="text-align: right;">-0.70</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Linfociti</td>
+<td style="text-align: left;">%</td>
+<td style="text-align: right;">354</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;"><strong>32.0 ± 7.9</strong></td>
+<td style="text-align: right;">32.0 [27.0–37.1]</td>
+<td style="text-align: right;">9.0–54.0</td>
+<td style="text-align: right;">0.04</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>Sintesi epatica e proteine</em></td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Albumina</td>
+<td style="text-align: left;">g/dL</td>
+<td style="text-align: right;">352</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;"><strong>4.10 ± 0.49</strong></td>
+<td style="text-align: right;">4.14 [3.87–4.40]</td>
+<td style="text-align: right;">1.44–5.40</td>
+<td style="text-align: right;">-0.90</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Proteine totali</td>
+<td style="text-align: left;">g/dL</td>
+<td style="text-align: right;">354</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;"><strong>7.22 ± 0.55</strong></td>
+<td style="text-align: right;">7.20 [6.80–7.56]</td>
+<td style="text-align: right;">4.20–8.80</td>
+<td style="text-align: right;">-0.26</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Gammaglobuline</td>
+<td style="text-align: left;">g/dL</td>
+<td style="text-align: right;">352</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1.24 ± 0.66</td>
+<td style="text-align: right;"><strong>1.16 [0.93–1.38]</strong></td>
+<td style="text-align: right;">0.48–7.96</td>
+<td style="text-align: right;">5.90</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">INR</td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;">352</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1.11 ± 0.16</td>
+<td style="text-align: right;"><strong>1.09 [1.00–1.19]</strong></td>
+<td style="text-align: right;">0.83–2.29</td>
+<td style="text-align: right;">2.35</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">PT</td>
+<td style="text-align: left;">%</td>
+<td style="text-align: right;">350</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;"><strong>86.8 ± 17.8</strong></td>
+<td style="text-align: right;">86.0 [75.0–99.0]</td>
+<td style="text-align: right;">28.1–147.0</td>
+<td style="text-align: right;">0.05</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Bilirubina</td>
+<td style="text-align: left;">mg/dL</td>
+<td style="text-align: right;">355</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0.82 ± 0.47</td>
+<td style="text-align: right;"><strong>0.70 [0.50–1.00]</strong></td>
+<td style="text-align: right;">0.00–2.97</td>
+<td style="text-align: right;">1.57</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>Enzimi epatici</em></td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">AST</td>
+<td style="text-align: left;">U/L</td>
+<td style="text-align: right;">355</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">41.6 ± 51.6</td>
+<td style="text-align: right;"><strong>32.0 [22.0–48.0]</strong></td>
+<td style="text-align: right;">9.0–807.0</td>
+<td style="text-align: right;">10.65</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">ALT</td>
+<td style="text-align: left;">U/L</td>
+<td style="text-align: right;">355</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">48.7 ± 60.2</td>
+<td style="text-align: right;"><strong>36.0 [22.6–55.5]</strong></td>
+<td style="text-align: right;">9.0–936.0</td>
+<td style="text-align: right;">9.74</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">GGT</td>
+<td style="text-align: left;">U/L</td>
+<td style="text-align: right;">355</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">93.8 ± 109.1</td>
+<td style="text-align: right;"><strong>59.0 [29.0–112.5]</strong></td>
+<td style="text-align: right;">9.0–780.0</td>
+<td style="text-align: right;">2.96</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">ALP</td>
+<td style="text-align: left;">U/L</td>
+<td style="text-align: right;">353</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">117.6 ± 96.5</td>
+<td style="text-align: right;"><strong>89.0 [66.0–144.0]</strong></td>
+<td style="text-align: right;">25.0–1341.1</td>
+<td style="text-align: right;">6.41</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>Funzione renale ed elettroliti</em></td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Creatinina</td>
+<td style="text-align: left;">mg/dL</td>
+<td style="text-align: right;">355</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0.91 ± 0.24</td>
+<td style="text-align: right;"><strong>0.88 [0.76–1.00]</strong></td>
+<td style="text-align: right;">0.40–2.47</td>
+<td style="text-align: right;">1.64</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sodio</td>
+<td style="text-align: left;">mmol/L</td>
+<td style="text-align: right;">353</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;"><strong>140 ± 3</strong></td>
+<td style="text-align: right;">140 [138–142]</td>
+<td style="text-align: right;">132–148</td>
+<td style="text-align: right;">-0.23</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Potassio</td>
+<td style="text-align: left;">mmol/L</td>
+<td style="text-align: right;">355</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;"><strong>4.47 ± 0.44</strong></td>
+<td style="text-align: right;">4.50 [4.20–4.80]</td>
+<td style="text-align: right;">2.90–6.00</td>
+<td style="text-align: right;">0.03</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>Metabolismo</em></td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Glicemia</td>
+<td style="text-align: left;">mg/dL</td>
+<td style="text-align: right;">352</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">120 ± 40</td>
+<td style="text-align: right;"><strong>108 [96–130]</strong></td>
+<td style="text-align: right;">70–323</td>
+<td style="text-align: right;">2.15</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Colesterolo totale</td>
+<td style="text-align: left;">mg/dL</td>
+<td style="text-align: right;">353</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;"><strong>172 ± 41</strong></td>
+<td style="text-align: right;">172 [145–193]</td>
+<td style="text-align: right;">81–342</td>
+<td style="text-align: right;">0.67</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">HDL</td>
+<td style="text-align: left;">mg/dL</td>
+<td style="text-align: right;">351</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">49.0 ± 13.9</td>
+<td style="text-align: right;"><strong>46.0 [40.0–57.0]</strong></td>
+<td style="text-align: right;">6.0–123.0</td>
+<td style="text-align: right;">1.10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">LDL</td>
+<td style="text-align: left;">mg/dL</td>
+<td style="text-align: right;">346</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;"><strong>98.0 ± 35.4</strong></td>
+<td style="text-align: right;">95.8 [72.6–119.5]</td>
+<td style="text-align: right;">19.2–233.8</td>
+<td style="text-align: right;">0.45</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Trigliceridi</td>
+<td style="text-align: left;">mg/dL</td>
+<td style="text-align: right;">354</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">126 ± 69</td>
+<td style="text-align: right;"><strong>109 [78–155]</strong></td>
+<td style="text-align: right;">34–493</td>
+<td style="text-align: right;">1.97</td>
+</tr>
+</tbody>
+</table>
+<div class="nota-tabella">
+Tutti i 355 pazienti della coorte. Esami: valore della prima visita; se l’esame manca alla prima visita, il primo valore disponibile nelle visite successive. Follow-up: anni dalla prima visita alla visita dell’evento o all’ultima visita (non è un esame). Validi: pazienti con il valore disponibile. Intervallo: minimo–massimo. Skewness: coefficiente G1 (come in JASP). In grassetto il riassunto da usare: media ± DS se |skewness| ≤ 1, altrimenti mediana [Q1–Q3] (distribuzione asimmetrica). Valori fuori dai limiti di plausibilità trattati come mancanti.
+</div>
+<div class="scarica">
+Scarica la tabella: <a href="../results/2026-11-25/tabelle/01-progressione-con-varici_descrittiva-coorte-completa.docx" download="">Word</a> · <a href="../results/2026-11-25/tabelle/01-progressione-con-varici_descrittiva-coorte-completa.tex" download="">LaTeX</a>
+</div>
+</div>
+</div>
+</section>
+<section id="feature" class="level2">
+<h2 class="anchored" data-anchor-id="feature">4. Selezione delle feature</h2>
+<div class="epv">
+<p><strong>Numero di esami: eventi per variabile (EPV)</strong></p>
+<p><span class="math display">\[\text{EPV} = \frac{\text{numero di eventi}}{\text{numero di variabili}}
+\quad\Longrightarrow\quad
+\text{numero massimo di variabili} = \frac{\text{numero di eventi}}{\text{EPV}}\]</span></p>
+<p>Harrell, Lee e Mark <span class="citation" data-cites="harrell1996">(<a href="#ref-harrell1996" role="doc-biblioref">1996</a>)</span> raccomandano da 10 a 20 eventi per variabile. Con la soglia prudente di 20 e i 92 eventi della coorte:</p>
+<p><span class="math display">\[\frac{92}{20} = 4.6 \;\Longrightarrow\; 4 \text{ esami}\]</span></p>
+<p>arrotondato per difetto (con 5 esami l’EPV sarebbe 92/5 = 18.4, sotto 20). Il modello ha quindi 4 esami (EPV = 92/4 = 23). Quali 4, tra i 25 candidati, lo decide la stability selection con LASSO-Cox, metodo penalizzato <span class="citation" data-cites="tibshirani1997">(<a href="#ref-tibshirani1997" role="doc-biblioref">Tibshirani 1997</a>)</span>.</p>
+</div>
+<p><strong>Metodo di selezione: stability selection con LASSO-Cox.</strong> È un metodo <em>embedded</em> (la selezione avviene dentro la stima di un modello, non con test sui singoli esami), multivariato (i 25 esami entrano insieme, quindi un esame ridondante rispetto a un altro tende a non essere scelto) e supervisionato (usa outcome e tempo all’evento). Due componenti:</p>
+<ol type="1">
+<li><strong>LASSO-Cox</strong> <span class="citation" data-cites="tibshirani1997">(<a href="#ref-tibshirani1997" role="doc-biblioref">Tibshirani 1997</a>)</span>: regressione di Cox con penalità L1, che porta esattamente a zero i coefficienti degli esami meno utili; più forte la penalità (lambda), meno esami restano nel modello.</li>
+<li><strong>Stability selection</strong> <span class="citation" data-cites="meinshausen2010">(<a href="#ref-meinshausen2010" role="doc-biblioref">Meinshausen e Bühlmann 2010</a>)</span>: il LASSO-Cox viene ripetuto su 1000 sottocampioni casuali di metà dei pazienti, e per ogni esame si conta in quale frazione dei sottocampioni è selezionato (frequenza di selezione). Si tengono gli esami scelti in modo stabile, non quelli scelti per caso in un singolo campione.</li>
+</ol>
+<p>Non si usano p-value né selezione per passi (stepwise). La selezione è fatta sulla coorte 355 (355 pazienti, 92 eventi), con lo stesso outcome del modello.</p>
+<ul>
+<li>25 esami al baseline. Valori implausibili trattati come mancanti (limiti fissi); trasformazione logaritmica se |asimmetria| &gt; 1; mancanti sostituiti con la mediana; standardizzazione.</li>
+<li>glmnet, famiglia Cox, alpha = 1 (LASSO puro), 40 valori di penalità (lambda minima = 2% della massima), gestione dei tempi coincidenti di Breslow.</li>
+<li>Soglia di stabilità: frequenza di selezione ≥ 0.6. Lambda di riferimento: la penalità più forte con almeno 4 esami stabili (qui 0.0706).</li>
+<li>Lambda stabile: la penalità più forte alla quale l’esame supera la soglia (più alta = più robusto).</li>
+</ul>
+<div class="cell">
+<div class="cell-output-display">
+<p><strong>Frequenza di selezione dei 25 esami alla lambda di riferimento (1000 sottocampioni)</strong></p>
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 8%">
+<col style="width: 27%">
+<col style="width: 43%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Posto</th>
+<th style="text-align: left;">Esame</th>
+<th style="text-align: right;">Frequenza alla λ di riferimento</th>
+<th style="text-align: right;">Lambda stabile</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td style="text-align: left;"><strong>Piastrine</strong></td>
+<td style="text-align: right;">1.000</td>
+<td style="text-align: right;">0.174</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">2</td>
+<td style="text-align: left;"><strong>GGT</strong></td>
+<td style="text-align: right;">0.941</td>
+<td style="text-align: right;">0.106</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td style="text-align: left;"><strong>Globuli bianchi</strong></td>
+<td style="text-align: right;">0.634</td>
+<td style="text-align: right;">0.0781</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">4</td>
+<td style="text-align: left;"><strong>Gammaglobuline</strong></td>
+<td style="text-align: right;">0.628</td>
+<td style="text-align: right;">0.0706</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">5</td>
+<td style="text-align: left;">Colesterolo totale</td>
+<td style="text-align: right;">0.588</td>
+<td style="text-align: right;">0.0639</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">6</td>
+<td style="text-align: left;">PT</td>
+<td style="text-align: right;">0.540</td>
+<td style="text-align: right;">0.0523</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">7</td>
+<td style="text-align: left;">Albumina</td>
+<td style="text-align: right;">0.452</td>
+<td style="text-align: right;">0.0428</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">8</td>
+<td style="text-align: left;">ALP</td>
+<td style="text-align: right;">0.371</td>
+<td style="text-align: right;">0.0316</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">9</td>
+<td style="text-align: left;">Bilirubina</td>
+<td style="text-align: right;">0.368</td>
+<td style="text-align: right;">0.0428</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">10</td>
+<td style="text-align: left;">Emoglobina</td>
+<td style="text-align: right;">0.275</td>
+<td style="text-align: right;">0.00859</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">11</td>
+<td style="text-align: left;">Sodio</td>
+<td style="text-align: right;">0.185</td>
+<td style="text-align: right;">0.0316</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">12</td>
+<td style="text-align: left;">ALT</td>
+<td style="text-align: right;">0.159</td>
+<td style="text-align: right;">0.035</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">13</td>
+<td style="text-align: left;">LDL</td>
+<td style="text-align: right;">0.111</td>
+<td style="text-align: right;">0.00575</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">14</td>
+<td style="text-align: left;">Globuli rossi</td>
+<td style="text-align: right;">0.101</td>
+<td style="text-align: right;">0.00575</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">15</td>
+<td style="text-align: left;">INR</td>
+<td style="text-align: right;">0.057</td>
+<td style="text-align: right;">0.0105</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">16</td>
+<td style="text-align: left;">AST</td>
+<td style="text-align: right;">0.054</td>
+<td style="text-align: right;">0.0157</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">17</td>
+<td style="text-align: left;">Glicemia</td>
+<td style="text-align: right;">0.043</td>
+<td style="text-align: right;">0.0157</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">18</td>
+<td style="text-align: left;">Linfociti</td>
+<td style="text-align: right;">0.021</td>
+<td style="text-align: right;">0.0095</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">19</td>
+<td style="text-align: left;">Potassio</td>
+<td style="text-align: right;">0.009</td>
+<td style="text-align: right;">0.0142</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">20</td>
+<td style="text-align: left;">HDL</td>
+<td style="text-align: right;">0.009</td>
+<td style="text-align: right;">0.0128</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">21</td>
+<td style="text-align: left;">Creatinina</td>
+<td style="text-align: right;">0.002</td>
+<td style="text-align: right;">0.0116</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">22</td>
+<td style="text-align: left;">Neutrofili</td>
+<td style="text-align: right;">0.002</td>
+<td style="text-align: right;">0.0095</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">23</td>
+<td style="text-align: left;">Trigliceridi</td>
+<td style="text-align: right;">0.001</td>
+<td style="text-align: right;">0.0105</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">24</td>
+<td style="text-align: left;">MCV</td>
+<td style="text-align: right;">0.000</td>
+<td style="text-align: right;">0.0234</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">25</td>
+<td style="text-align: left;">Proteine totali</td>
+<td style="text-align: right;">0.000</td>
+<td style="text-align: right;">0.0105</td>
+</tr>
+</tbody>
+</table>
+<div class="nota-tabella">
+In grassetto gli esami selezionati (frequenza ≥ 0.6).
+</div>
+<div class="scarica">
+Scarica la tabella: <a href="../results/2026-11-25/tabelle/01-progressione-con-varici_frequenze-lasso.docx" download="">Word</a> · <a href="../results/2026-11-25/tabelle/01-progressione-con-varici_frequenze-lasso.tex" download="">LaTeX</a>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-percorso" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-percorso-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="01-progressione-con-varici_files/figure-html/fig-percorso-1.png" class="img-fluid figure-img" width="768">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-percorso-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;1: Frequenza di selezione in funzione della penalità (B = 1000). Penalità più forte a sinistra. Linee tratteggiate: lambda di riferimento (verticale) e soglia di 0.6 (orizzontale). In colore i cinque esami più frequenti alla lambda di riferimento.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p><strong>Esami selezionati: piastrine, GGT, globuli bianchi, gammaglobuline.</strong> Globuli bianchi (0.634) e gammaglobuline (0.628) superano la soglia di poco; il colesterolo totale resta appena sotto (0.588).</p>
+<section id="importanza-degli-esami-nella-rsf-variante-oblique-con-tutti-i-25-esami" class="level3">
+<h3 class="anchored" data-anchor-id="importanza-degli-esami-nella-rsf-variante-oblique-con-tutti-i-25-esami">Importanza degli esami nella RSF (variante oblique) con tutti i 25 esami</h3>
+<div class="cell">
+<div class="cell-output-display">
+<p><strong>Importanza per permutazione dei 25 esami nella RSF (variante oblique) stimata su tutta la coorte</strong></p>
+<table class="caption-top table table-sm table-striped small">
+<thead>
+<tr class="header">
+<th style="text-align: right;">Posto</th>
+<th style="text-align: left;">Esame</th>
+<th style="text-align: right;">Importanza (VIMP)</th>
+<th style="text-align: right;">IC 95%</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td style="text-align: left;"><strong>Piastrine</strong></td>
+<td style="text-align: right;">0.0328</td>
+<td style="text-align: right;">0.0159 – 0.0496</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">2</td>
+<td style="text-align: left;"><strong>GGT</strong></td>
+<td style="text-align: right;">0.0173</td>
+<td style="text-align: right;">0.0029 – 0.0317</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td style="text-align: left;"><strong>Globuli bianchi</strong></td>
+<td style="text-align: right;">0.0118</td>
+<td style="text-align: right;">0.0030 – 0.0206</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">4</td>
+<td style="text-align: left;"><strong>Gammaglobuline</strong></td>
+<td style="text-align: right;">0.0109</td>
+<td style="text-align: right;">0.0002 – 0.0216</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">5</td>
+<td style="text-align: left;"><strong>PT</strong></td>
+<td style="text-align: right;">0.0103</td>
+<td style="text-align: right;">0.0023 – 0.0183</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">6</td>
+<td style="text-align: left;"><strong>Colesterolo totale</strong></td>
+<td style="text-align: right;">0.0067</td>
+<td style="text-align: right;">0.0003 – 0.0132</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">7</td>
+<td style="text-align: left;">Bilirubina</td>
+<td style="text-align: right;">0.0051</td>
+<td style="text-align: right;">-0.0055 – 0.0156</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">8</td>
+<td style="text-align: left;">INR</td>
+<td style="text-align: right;">0.0047</td>
+<td style="text-align: right;">-0.0025 – 0.0118</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">9</td>
+<td style="text-align: left;">AST</td>
+<td style="text-align: right;">0.0043</td>
+<td style="text-align: right;">-0.0024 – 0.0109</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">10</td>
+<td style="text-align: left;">Sodio</td>
+<td style="text-align: right;">0.0035</td>
+<td style="text-align: right;">-0.0024 – 0.0095</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">11</td>
+<td style="text-align: left;">ALP</td>
+<td style="text-align: right;">0.0032</td>
+<td style="text-align: right;">-0.0034 – 0.0099</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">12</td>
+<td style="text-align: left;">Emoglobina</td>
+<td style="text-align: right;">0.0031</td>
+<td style="text-align: right;">-0.0015 – 0.0076</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">13</td>
+<td style="text-align: left;">Albumina</td>
+<td style="text-align: right;">0.0020</td>
+<td style="text-align: right;">-0.0054 – 0.0094</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">14</td>
+<td style="text-align: left;">LDL</td>
+<td style="text-align: right;">0.0019</td>
+<td style="text-align: right;">-0.0035 – 0.0073</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">15</td>
+<td style="text-align: left;">Glicemia</td>
+<td style="text-align: right;">0.0015</td>
+<td style="text-align: right;">-0.0017 – 0.0048</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">16</td>
+<td style="text-align: left;">Globuli rossi</td>
+<td style="text-align: right;">0.0015</td>
+<td style="text-align: right;">-0.0042 – 0.0072</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">17</td>
+<td style="text-align: left;">Neutrofili</td>
+<td style="text-align: right;">0.0015</td>
+<td style="text-align: right;">-0.0019 – 0.0048</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">18</td>
+<td style="text-align: left;">HDL</td>
+<td style="text-align: right;">0.0015</td>
+<td style="text-align: right;">-0.0025 – 0.0054</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">19</td>
+<td style="text-align: left;">ALT</td>
+<td style="text-align: right;">0.0014</td>
+<td style="text-align: right;">-0.0015 – 0.0044</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">20</td>
+<td style="text-align: left;">Trigliceridi</td>
+<td style="text-align: right;">0.0002</td>
+<td style="text-align: right;">-0.0024 – 0.0028</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">21</td>
+<td style="text-align: left;">MCV</td>
+<td style="text-align: right;">0.0002</td>
+<td style="text-align: right;">-0.0023 – 0.0027</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">22</td>
+<td style="text-align: left;">Proteine totali</td>
+<td style="text-align: right;">-0.0002</td>
+<td style="text-align: right;">-0.0035 – 0.0030</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">23</td>
+<td style="text-align: left;">Potassio</td>
+<td style="text-align: right;">-0.0004</td>
+<td style="text-align: right;">-0.0031 – 0.0024</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">24</td>
+<td style="text-align: left;">Linfociti</td>
+<td style="text-align: right;">-0.0005</td>
+<td style="text-align: right;">-0.0031 – 0.0022</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">25</td>
+<td style="text-align: left;">Creatinina</td>
+<td style="text-align: right;">-0.0007</td>
+<td style="text-align: right;">-0.0034 – 0.0020</td>
+</tr>
+</tbody>
+</table>
+<div class="nota-tabella">
+RSF, variante oblique (aorsf, 1000 alberi, parametri predefiniti). VIMP: di quanto cala il C-index fuori dal campione (out-of-bag) quando i valori dell’esame vengono mescolati a caso tra i pazienti. Misura quanto il modello usa l’esame, non la direzione né la causalità dell’effetto. IC 95%: 100 sottocampioni con varianza jackknife (Ishwaran e Lu 2019), calcolato da noi perché aorsf non lo fornisce. In grassetto gli esami con IC tutto sopra zero.
+</div>
+<div class="scarica">
+Scarica la tabella: <a href="../results/2026-11-25/tabelle/01-progressione-con-varici_importanza-orsf-25-esami.docx" download="">Word</a> · <a href="../results/2026-11-25/tabelle/01-progressione-con-varici_importanza-orsf-25-esami.tex" download="">LaTeX</a>
+</div>
+</div>
+</div>
+<p>Con la RSF nella variante oblique <span class="citation" data-cites="jaeger2019">(<a href="#ref-jaeger2019" role="doc-biblioref">Jaeger et al. 2019</a>)</span>, che divide i pazienti su combinazioni di esami, i primi quattro esami per importanza sono gli stessi scelti dal LASSO-Cox, e il loro intervallo di confidenza <span class="citation" data-cites="ishwaran2019">(<a href="#ref-ishwaran2019" role="doc-biblioref">Ishwaran e Lu 2019</a>)</span> è sopra zero (per le gammaglobuline di poco).</p>
+</section>
+</section>
+<section id="auc-al-crescere-del-numero-di-esami" class="level2">
+<h2 class="anchored" data-anchor-id="auc-al-crescere-del-numero-di-esami">AUC al crescere del numero di esami</h2>
+<p>RSF (variante oblique) con i primi k esami, nell’ordine del LASSO-Cox (lambda stabile, dalla più alta); AUC a 4 anni negli stessi 50 fold delle prestazioni (sezione 6).</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-curva" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-curva-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="01-progressione-con-varici_files/figure-html/fig-curva-1.png" class="img-fluid figure-img" width="864">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-curva-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;2: AUC a 4 anni al crescere del numero di esami, RSF (variante oblique) (media ± errore standard sui 50 fold, con la correzione di Nadeau e Bengio <span class="citation" data-cites="nadeau2003">(<a href="#ref-nadeau2003" role="doc-biblioref">2003</a>)</span>).
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output-display">
+<p><strong>AUC a 4 anni della RSF (variante oblique) con i primi k esami (validazione incrociata 5 fold × 10 ripetizioni)</strong></p>
+<table class="caption-top table table-sm table-striped small">
+<thead>
+<tr class="header">
+<th style="text-align: right;">Numero di esami</th>
+<th style="text-align: left;">Esame aggiunto</th>
+<th style="text-align: right;">AUC a 4 anni</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td style="text-align: left;">Piastrine</td>
+<td style="text-align: right;">0.775 ± 0.072</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">2</td>
+<td style="text-align: left;">GGT</td>
+<td style="text-align: right;">0.792 ± 0.072</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td style="text-align: left;">Globuli bianchi</td>
+<td style="text-align: right;">0.800 ± 0.071</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">4</td>
+<td style="text-align: left;">Gammaglobuline</td>
+<td style="text-align: right;">0.806 ± 0.071</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">5</td>
+<td style="text-align: left;">Colesterolo totale</td>
+<td style="text-align: right;">0.797 ± 0.079</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">6</td>
+<td style="text-align: left;">PT</td>
+<td style="text-align: right;">0.802 ± 0.075</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">7</td>
+<td style="text-align: left;">Bilirubina</td>
+<td style="text-align: right;">0.805 ± 0.076</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">8</td>
+<td style="text-align: left;">Albumina</td>
+<td style="text-align: right;">0.804 ± 0.078</td>
+</tr>
+</tbody>
+</table>
+<div class="nota-tabella">
+Media ± DS tra i 50 fold.
+</div>
+<div class="scarica">
+Scarica la tabella: <a href="../results/2026-11-25/tabelle/01-progressione-con-varici_curva-numero-esami.docx" download="">Word</a> · <a href="../results/2026-11-25/tabelle/01-progressione-con-varici_curva-numero-esami.tex" download="">LaTeX</a>
+</div>
+</div>
+</div>
+<p>Con le sole piastrine l’AUC è 0.775; con i primi quattro esami 0.806.</p>
+</section>
+<section id="modello" class="level2">
+<h2 class="anchored" data-anchor-id="modello">5. Modello e iperparametri</h2>
+<p>Due modelli confrontati alla pari, con gli stessi esami (piastrine, GGT, globuli bianchi, gammaglobuline) e la stessa coorte: <strong>Random Survival Forest nella variante oblique</strong> <span class="citation" data-cites="jaeger2019">(<a href="#ref-jaeger2019" role="doc-biblioref">Jaeger et al. 2019</a>)</span>, che divide i pazienti su combinazioni lineari degli esami, e <strong>modello di Cox</strong>. Nessun iperparametro è stato ottimizzato: per la RSF si usano i valori predefiniti del pacchetto <code>aorsf</code>, tranne il numero di alberi (1000).</p>
+<div class="cell">
+<div class="cell-output-display">
+<p><strong>Iperparametri dei due modelli</strong></p>
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 19%">
+<col style="width: 51%">
+<col style="width: 30%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Parametro</th>
+<th style="text-align: left;">RSF (variante oblique)</th>
+<th style="text-align: left;">Cox</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Esami</td>
+<td style="text-align: left;">Piastrine, GGT, Globuli bianchi, Gammaglobuline</td>
+<td style="text-align: left;">Piastrine, GGT, Globuli bianchi, Gammaglobuline</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Alberi</td>
+<td style="text-align: left;">1000</td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Esami provati a ogni divisione (mtry)</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Divisione dei nodi</td>
+<td style="text-align: left;">combinazione lineare degli esami, coefficienti da regressione di Cox (1 iterazione di Newton-Raphson)</td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Scelta del punto di divisione</td>
+<td style="text-align: left;">log-rank su 5 punti a caso; fino a 3 tentativi; statistica minima 3.84</td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Dimensione dei nodi</td>
+<td style="text-align: left;">per dividere: almeno 10 pazienti e 5 eventi; nodo terminale: almeno 5 pazienti e 1 evento</td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Campionamento per albero</td>
+<td style="text-align: left;">bootstrap, frazione 0.632</td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Trasformazioni</td>
+<td style="text-align: left;">nessuna</td>
+<td style="text-align: left;">log degli esami con |asimmetria| &gt; 1 nel training</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Legami tra tempi di evento</td>
+<td style="text-align: left;">efron</td>
+<td style="text-align: left;">efron</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Penalizzazione</td>
+<td style="text-align: left;">nessuna</td>
+<td style="text-align: left;">nessuna (massima verosimiglianza)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Mancanti</td>
+<td style="text-align: left;">mediana del training</td>
+<td style="text-align: left;">mediana del training</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Pazienti / eventi</td>
+<td style="text-align: left;">355 / 92</td>
+<td style="text-align: left;">355 / 92</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Tempo</td>
+<td style="text-align: left;">anni dalla prima visita (dalle date)</td>
+<td style="text-align: left;">anni dalla prima visita (dalle date)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Pacchetto R</td>
+<td style="text-align: left;">aorsf 0.1.6</td>
+<td style="text-align: left;">survival 3.8.13</td>
+</tr>
+</tbody>
+</table>
+<div class="nota-tabella">
+RSF (variante oblique): valori predefiniti di aorsf tranne il numero di alberi. Mancanti e trasformazioni stimati nel training di ogni fold.
+</div>
+<div class="scarica">
+Scarica la tabella: <a href="../results/2026-11-25/tabelle/01-progressione-con-varici_iperparametri.docx" download="">Word</a> · <a href="../results/2026-11-25/tabelle/01-progressione-con-varici_iperparametri.tex" download="">LaTeX</a>
+</div>
+</div>
+</div>
+<section id="rsf-con-iperparametri-ottimizzati-analisi-di-sensibilità" class="level3">
+<h3 class="anchored" data-anchor-id="rsf-con-iperparametri-ottimizzati-analisi-di-sensibilità">RSF con iperparametri ottimizzati (analisi di sensibilità)</h3>
+<p>Nel training di ogni fold si provano 16 combinazioni (pazienti minimi nel nodo terminale 5, 10, 20 o 40; esami provati a ogni divisione da 1 a 4; il resto invariato) e si sceglie quella con il Brier a 4 anni più basso sulle previsioni out-of-bag del training. Il modello scelto è valutato sui pazienti di test degli stessi 50 fold. Il Cox non ha iperparametri da ottimizzare.</p>
+<div class="cell">
+<div class="cell-output-display">
+<p><strong>RSF (variante oblique): combinazioni di iperparametri provate nel training dei 50 fold</strong></p>
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 20%">
+<col style="width: 26%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Pazienti minimi nel nodo terminale</th>
+<th style="text-align: right;">Esami provati (mtry)</th>
+<th style="text-align: right;">Brier out-of-bag (training)</th>
+<th style="text-align: right;">Fold in cui è scelta</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0.1025</td>
+<td style="text-align: right;">46%</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0.1029</td>
+<td style="text-align: right;">16%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0.1031</td>
+<td style="text-align: right;">14%</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0.1032</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0.1036</td>
+<td style="text-align: right;">6%</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0.1035</td>
+<td style="text-align: right;">4%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0.1061</td>
+<td style="text-align: right;">2%</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0.1041</td>
+<td style="text-align: right;">0%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0.1045</td>
+<td style="text-align: right;">0%</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0.1049</td>
+<td style="text-align: right;">0%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0.1054</td>
+<td style="text-align: right;">0%</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0.1054</td>
+<td style="text-align: right;">0%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0.1055</td>
+<td style="text-align: right;">0%</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0.1061</td>
+<td style="text-align: right;">0%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0.1071</td>
+<td style="text-align: right;">0%</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0.1083</td>
+<td style="text-align: right;">0%</td>
+</tr>
+</tbody>
+</table>
+<div class="nota-tabella">
+Brier out-of-bag: media tra i fold (più basso è meglio). Fold in cui è scelta: frazione dei 50 fold in cui la combinazione ha il Brier più basso. Valori predefiniti di aorsf: 5 pazienti, mtry 2.
+</div>
+<div class="scarica">
+Scarica la tabella: <a href="../results/2026-11-25/tabelle/01-progressione-con-varici_ottimizzazione-orsf.docx" download="">Word</a> · <a href="../results/2026-11-25/tabelle/01-progressione-con-varici_ottimizzazione-orsf.tex" download="">LaTeX</a>
+</div>
+</div>
+</div>
+<p>Con gli iperparametri ottimizzati la RSF ha AUC a 4 anni 0.810 (valori predefiniti 0.806), Brier 0.105 (0.106) e pendenza di calibrazione 0.80 (0.77): miglioramento piccolo, il Cox resta davanti. Nella sezione 6 si riportano i valori predefiniti.</p>
+</section>
+</section>
+<section id="risultati" class="level2">
+<h2 class="anchored" data-anchor-id="risultati">6. Risultati</h2>
+<p>Validazione incrociata a 5 fold ripetuta 10 volte (fold stratificati per evento, gli stessi per tutti i modelli); metriche sui pazienti lasciati fuori, all’orizzonte di 4 anni. Nel training di ogni fold si stimano mediane, modello e soglia di rischio (incidenza cumulativa a 4 anni, circa 15%). Accuratezza, sensibilità, specificità e Brier pesano i pazienti per l’inverso della probabilità di non essere censurati (IPCW). I due modelli usano i 4 esami scelti su tutta la coorte, compresi i pazienti di test.</p>
+<div class="cell">
+<div class="cell-output-display">
+<p><strong>Prestazioni a 4 anni in validazione incrociata (5 fold × 10 ripetizioni)</strong></p>
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 27%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 12%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Modello</th>
+<th style="text-align: right;">Accuratezza</th>
+<th style="text-align: right;">Sensibilità</th>
+<th style="text-align: right;">Specificità</th>
+<th style="text-align: right;">AUC a 4 anni</th>
+<th style="text-align: right;">C-index</th>
+<th style="text-align: right;">Brier a 4 anni</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">RSF (variante oblique), 4 esami</td>
+<td style="text-align: right;">0.740 ± 0.045</td>
+<td style="text-align: right;">0.710 ± 0.154</td>
+<td style="text-align: right;">0.745 ± 0.059</td>
+<td style="text-align: right;">0.806 ± 0.071</td>
+<td style="text-align: right;">0.767 ± 0.057</td>
+<td style="text-align: right;">0.106 ± 0.017</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Cox, 4 esami</td>
+<td style="text-align: right;">0.734 ± 0.046</td>
+<td style="text-align: right;">0.752 ± 0.151</td>
+<td style="text-align: right;">0.731 ± 0.054</td>
+<td style="text-align: right;">0.823 ± 0.070</td>
+<td style="text-align: right;">0.777 ± 0.058</td>
+<td style="text-align: right;">0.099 ± 0.015</td>
+</tr>
+</tbody>
+</table>
+<div class="nota-tabella">
+Media ± DS tra i 50 fold. Brier: più basso è meglio.
+</div>
+<div class="scarica">
+Scarica la tabella: <a href="../results/2026-11-25/tabelle/01-progressione-con-varici_metriche-cv.docx" download="">Word</a> · <a href="../results/2026-11-25/tabelle/01-progressione-con-varici_metriche-cv.tex" download="">LaTeX</a>
+</div>
+</div>
+</div>
+<ul>
+<li>Con piastrine, GGT, globuli bianchi, gammaglobuline la RSF ha AUC a 4 anni 0.806 e il Cox 0.823. Sensibilità e specificità alla soglia del 15%: RSF 0.710 e 0.745, Cox 0.752 e 0.731.</li>
+<li>Stima onesta: rifacendo il LASSO-Cox (stessa regola) nel training di ogni fold, l’AUC scende a 0.780 (RSF) e 0.798 (Cox).</li>
+<li>Le differenze tra i due modelli sono minori della variabilità tra i fold.</li>
+</ul>
+<section id="terzili-di-rischio-a-4-anni" class="level3">
+<h3 class="anchored" data-anchor-id="terzili-di-rischio-a-4-anni">Terzili di rischio a 4 anni</h3>
+<p>In ogni fold i pazienti di test sono divisi in tre gruppi di rischio previsto (basso, medio, alto) con i limiti stimati nel training: 33° e 67° percentile del rischio previsto (per il Cox sul training stesso, per la RSF fuori dal campione bootstrap di ogni albero). Sensibilità e specificità (IPCW) per due regole: positivo = rischio alto; positivo = rischio medio o alto.</p>
+<div class="cell">
+<div class="cell-output-display">
+<p><strong>Sensibilità e specificità a 4 anni per terzili di rischio (validazione incrociata 5 fold × 10 ripetizioni)</strong></p>
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 26%">
+<col style="width: 15%">
+<col style="width: 15%">
+<col style="width: 21%">
+<col style="width: 21%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Modello</th>
+<th style="text-align: right;">Alto: sensibilità</th>
+<th style="text-align: right;">Alto: specificità</th>
+<th style="text-align: right;">Medio o alto: sensibilità</th>
+<th style="text-align: right;">Medio o alto: specificità</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">RSF (variante oblique), 4 esami</td>
+<td style="text-align: right;">0.731 ± 0.149</td>
+<td style="text-align: right;">0.731 ± 0.063</td>
+<td style="text-align: right;">0.923 ± 0.075</td>
+<td style="text-align: right;">0.352 ± 0.071</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Cox, 4 esami</td>
+<td style="text-align: right;">0.751 ± 0.149</td>
+<td style="text-align: right;">0.728 ± 0.056</td>
+<td style="text-align: right;">0.950 ± 0.054</td>
+<td style="text-align: right;">0.370 ± 0.073</td>
+</tr>
+</tbody>
+</table>
+<div class="nota-tabella">
+Media ± DS tra i 50 fold. Alto: positivi i pazienti nel terzile di rischio più alto. Medio o alto: positivi i pazienti nel secondo o terzo terzile.
+</div>
+<div class="scarica">
+Scarica la tabella: <a href="../results/2026-11-25/tabelle/01-progressione-con-varici_terzili-sensibilita.docx" download="">Word</a> · <a href="../results/2026-11-25/tabelle/01-progressione-con-varici_terzili-sensibilita.tex" download="">LaTeX</a>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output-display">
+<p><strong>Pazienti, eventi e incidenza osservata a 4 anni per terzile di rischio previsto</strong></p>
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 28%">
+<col style="width: 15%">
+<col style="width: 7%">
+<col style="width: 6%">
+<col style="width: 20%">
+<col style="width: 21%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Modello</th>
+<th style="text-align: left;">Terzile</th>
+<th style="text-align: right;">Pazienti</th>
+<th style="text-align: right;">Eventi</th>
+<th style="text-align: right;">Rischio medio previsto</th>
+<th style="text-align: right;">Incidenza osservata (KM)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">RSF (variante oblique), 4 esami</td>
+<td style="text-align: left;">basso (&lt; 5.1%)</td>
+<td style="text-align: right;">116</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">3.0%</td>
+<td style="text-align: right;">3.6%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">medio (5.1–13.9%)</td>
+<td style="text-align: right;">122</td>
+<td style="text-align: right;">21</td>
+<td style="text-align: right;">8.7%</td>
+<td style="text-align: right;">8.2%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">alto (≥ 13.9%)</td>
+<td style="text-align: right;">116</td>
+<td style="text-align: right;">61</td>
+<td style="text-align: right;">36.3%</td>
+<td style="text-align: right;">33.5%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Cox, 4 esami</td>
+<td style="text-align: left;">basso (&lt; 5.6%)</td>
+<td style="text-align: right;">120</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">3.3%</td>
+<td style="text-align: right;">2.3%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">medio (5.6–15.1%)</td>
+<td style="text-align: right;">116</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">9.2%</td>
+<td style="text-align: right;">9.0%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">alto (≥ 15.1%)</td>
+<td style="text-align: right;">118</td>
+<td style="text-align: right;">63</td>
+<td style="text-align: right;">33.1%</td>
+<td style="text-align: right;">33.8%</td>
+</tr>
+</tbody>
+</table>
+<div class="nota-tabella">
+Limiti dei terzili: media tra i fold. Pazienti di test riuniti per ripetizione (ognuno una volta), poi media sulle 10 ripetizioni. Incidenza osservata: Kaplan-Meier a 4 anni.
+</div>
+<div class="scarica">
+Scarica la tabella: <a href="../results/2026-11-25/tabelle/01-progressione-con-varici_terzili-gruppi.docx" download="">Word</a> · <a href="../results/2026-11-25/tabelle/01-progressione-con-varici_terzili-gruppi.tex" download="">LaTeX</a>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-km-terzili" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-km-terzili-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="01-progressione-con-varici_files/figure-html/fig-km-terzili-1.png" class="img-fluid figure-img" width="1152">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-km-terzili-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;3: Incidenza cumulativa della prima complicanza (1 − Kaplan-Meier) per terzile di rischio previsto a 4 anni, in validazione incrociata: verde rischio basso, giallo medio, rosso alto. Media sulle 10 ripetizioni delle curve dei pazienti di test; bande: IC 95%. Linea tratteggiata: orizzonte di 4 anni. Sotto le curve, i pazienti ancora a rischio.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<ul>
+<li>Rischio alto: sensibilità 0.73 e specificità 0.73 con la RSF, 0.75 e 0.73 con il Cox.</li>
+<li>Rischio medio o alto: sensibilità 0.92 (RSF) e 0.95 (Cox), con specificità 0.35 e 0.37.</li>
+<li>Incidenza osservata a 4 anni dal terzile basso all’alto: 4%, 8%, 33% (RSF); 2%, 9%, 34% (Cox).</li>
+</ul>
+</section>
+<section id="calibrazione-a-4-anni" class="level3">
+<h3 class="anchored" data-anchor-id="calibrazione-a-4-anni">Calibrazione a 4 anni</h3>
+<p>Previsioni fuori dal fold, mediate sulle 10 ripetizioni (una per paziente). Punti: quintili di rischio previsto, con incidenza osservata (Kaplan-Meier) e intervallo di confidenza al 95%. Linea: curva di calibrazione liscia <span class="citation" data-cites="austin2020">(<a href="#ref-austin2020" role="doc-biblioref"><span class="nocase">Austin et al.</span> 2020</a>)</span>. Diagonale: calibrazione perfetta.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-calibrazione" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-calibrazione-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="01-progressione-con-varici_files/figure-html/fig-calibrazione-1.png" class="img-fluid figure-img" width="864">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-calibrazione-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;4: Calibrazione a 4 anni in validazione incrociata.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output-display">
+<p><strong>Calibrazione a 4 anni in validazione incrociata</strong></p>
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 31%">
+<col style="width: 22%">
+<col style="width: 19%">
+<col style="width: 4%">
+<col style="width: 8%">
+<col style="width: 5%">
+<col style="width: 5%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Modello</th>
+<th style="text-align: right;">Rischio medio previsto</th>
+<th style="text-align: right;">Incidenza osservata</th>
+<th style="text-align: right;">O/E</th>
+<th style="text-align: right;">Pendenza</th>
+<th style="text-align: right;">ICI</th>
+<th style="text-align: right;">E90</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">RSF (variante oblique), 4 esami</td>
+<td style="text-align: right;">15.9%</td>
+<td style="text-align: right;">15.0%</td>
+<td style="text-align: right;">0.95</td>
+<td style="text-align: right;">0.77</td>
+<td style="text-align: right;">0.033</td>
+<td style="text-align: right;">0.091</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Cox, 4 esami</td>
+<td style="text-align: right;">15.2%</td>
+<td style="text-align: right;">15.0%</td>
+<td style="text-align: right;">0.99</td>
+<td style="text-align: right;">0.92</td>
+<td style="text-align: right;">0.017</td>
+<td style="text-align: right;">0.034</td>
+</tr>
+</tbody>
+</table>
+<div class="nota-tabella">
+O/E: incidenza osservata / rischio medio previsto (ideale 1). Pendenza: ideale 1; minore di 1 vuol dire rischi previsti troppo estremi. ICI ed E90: differenza assoluta media e 90° percentile tra rischio previsto e osservato (ideale 0).
+</div>
+<div class="scarica">
+Scarica la tabella: <a href="../results/2026-11-25/tabelle/01-progressione-con-varici_calibrazione.docx" download="">Word</a> · <a href="../results/2026-11-25/tabelle/01-progressione-con-varici_calibrazione.tex" download="">LaTeX</a>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="bibliografia" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="bibliografia">Bibliografia</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-austin2020" class="csl-entry" role="listitem">
+<span class="nocase">Austin, Peter C., Frank E. Harrell, e David van Klaveren</span>. 2020. <span>«Graphical calibration curves and the integrated calibration index (<span>ICI</span>) for survival models»</span>. <em>Statistics in Medicine</em> 39 (21): 2714–42. <a href="https://doi.org/10.1002/sim.8570">https://doi.org/10.1002/sim.8570</a>.
+</div>
+<div id="ref-harrell1996" class="csl-entry" role="listitem">
+Harrell, Frank E., Kerry L. Lee, e Daniel B. Mark. 1996. <span>«Multivariable prognostic models: issues in developing models, evaluating assumptions and adequacy, and measuring and reducing errors»</span>. <em>Statistics in Medicine</em> 15 (4): 361–87. <a href="https://doi.org/10.1002/(SICI)1097-0258(19960229)15:4%3C361::AID-SIM168%3E3.0.CO;2-4">https://doi.org/10.1002/(SICI)1097-0258(19960229)15:4%3C361::AID-SIM168%3E3.0.CO;2-4</a>.
+</div>
+<div id="ref-ishwaran2019" class="csl-entry" role="listitem">
+Ishwaran, Hemant, e Min Lu. 2019. <span>«Standard errors and confidence intervals for variable importance in random forest regression, classification, and survival»</span>. <em>Statistics in Medicine</em> 38 (4): 558–82. <a href="https://doi.org/10.1002/sim.7803">https://doi.org/10.1002/sim.7803</a>.
+</div>
+<div id="ref-jaeger2019" class="csl-entry" role="listitem">
+Jaeger, Byron C., D. Leann Long, Dustin M. Long, et al. 2019. <span>«Oblique random survival forests»</span>. <em>The Annals of Applied Statistics</em> 13 (3): 1847–83. <a href="https://doi.org/10.1214/19-AOAS1261">https://doi.org/10.1214/19-AOAS1261</a>.
+</div>
+<div id="ref-meinshausen2010" class="csl-entry" role="listitem">
+Meinshausen, Nicolai, e Peter Bühlmann. 2010. <span>«Stability selection»</span>. <em>Journal of the Royal Statistical Society: Series B (Statistical Methodology)</em> 72 (4): 417–73. <a href="https://doi.org/10.1111/j.1467-9868.2010.00740.x">https://doi.org/10.1111/j.1467-9868.2010.00740.x</a>.
+</div>
+<div id="ref-nadeau2003" class="csl-entry" role="listitem">
+Nadeau, Claude, e Yoshua Bengio. 2003. <span>«Inference for the generalization error»</span>. <em>Machine Learning</em> 52 (3): 239–81. <a href="https://doi.org/10.1023/A:1024068626366">https://doi.org/10.1023/A:1024068626366</a>.
+</div>
+<div id="ref-tibshirani1997" class="csl-entry" role="listitem">
+Tibshirani, Robert. 1997. <span>«The lasso method for variable selection in the <span>C</span>ox model»</span>. <em>Statistics in Medicine</em> 16 (4): 385–95. <a href="https://doi.org/10.1002/(SICI)1097-0258(19970228)16:4%3C385::AID-SIM380%3E3.0.CO;2-3">https://doi.org/10.1002/(SICI)1097-0258(19970228)16:4%3C385::AID-SIM380%3E3.0.CO;2-3</a>.
+</div>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiato!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiato!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/epatoraidd\.github\.io");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Codice scorrevole","output":"Uscita scorrevole"};
+  </script>
+<nav class="page-navigation" aria-label="Pagina">
+  <div class="nav-page nav-page-previous">
+      <a href="../elaborazioni/index.html" class="pagination-link" aria-label="Elaborazioni">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Elaborazioni</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<div class="loghi-footer">
+<img src="../immagini/LOGO-DIMED-nero.png" alt="DIMED"><img src="../immagini/logo-dip-mift-nero.png" alt="MIFT">
+</div>
+<p>Dipartimento di Medicina Clinica e Sperimentale (DIMED – Hepatology Unit)<br> Dipartimento di Matematica, Informatica, Fisica e Scienze della Terra (MIFT – FCRLab)<br> Università degli Studi di Messina<br> <span class="copyleft">Copyleft <span class="simbolo">©</span> Roberto Marino (<a href="mailto:roberto.marino@unime.it">roberto.marino@unime.it</a>)</span></p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

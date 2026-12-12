@@ -1,0 +1,50 @@
+% Richiede \usepackage{booktabs}
+\begin{table}[htbp]
+\centering
+\small
+\caption{Esami alla prima visita (baseline) dei 355 pazienti della coorte, un valore per paziente}
+\begin{tabular}{llrrrrrr}
+\toprule
+Variabile & Unità & Validi & Mancanti & Media $\pm$ DS & Mediana [Q1--Q3] & Intervallo & Skewness \\
+\midrule
+Follow-up & anni & 355 & 0 & 5.61 $\pm$ 2.99 & \textbf{4.95 [4.20--5.70]} & 0.41--21.48 & 2.34 \\
+\addlinespace[3pt]
+\multicolumn{8}{l}{\textit{Emocromo}} \\
+Piastrine & $\times$10$^{3}$/\textmu{}L & 355 & 0 & \textbf{182 $\pm$ 82} & 180 [112--242] & 12--455 & 0.47 \\
+Globuli rossi & $\times$10$^{6}$/\textmu{}L & 355 & 0 & \textbf{4.71 $\pm$ 0.56} & 4.68 [4.38--5.00] & 3.06--7.85 & 0.77 \\
+Emoglobina & g/dL & 355 & 0 & \textbf{13.7 $\pm$ 1.6} & 13.8 [12.7--14.8] & 8.3--18.3 & -0.32 \\
+MCV & fL & 355 & 0 & \textbf{87.4 $\pm$ 7.6} & 88.0 [84.1--92.0] & 58.0--118.0 & -0.80 \\
+Globuli bianchi & $\times$10$^{3}$/\textmu{}L & 354 & 1 & \textbf{6.47 $\pm$ 2.03} & 6.30 [5.08--7.61] & 2.29--14.73 & 0.55 \\
+Neutrofili & \% & 354 & 1 & \textbf{57.0 $\pm$ 8.9} & 57.7 [51.0--63.0] & 3.7--80.0 & -0.70 \\
+Linfociti & \% & 354 & 1 & \textbf{32.0 $\pm$ 7.9} & 32.0 [27.0--37.1] & 9.0--54.0 & 0.04 \\
+\addlinespace[3pt]
+\multicolumn{8}{l}{\textit{Sintesi epatica e proteine}} \\
+Albumina & g/dL & 352 & 3 & \textbf{4.10 $\pm$ 0.49} & 4.14 [3.87--4.40] & 1.44--5.40 & -0.90 \\
+Proteine totali & g/dL & 354 & 1 & \textbf{7.22 $\pm$ 0.55} & 7.20 [6.80--7.56] & 4.20--8.80 & -0.26 \\
+Gammaglobuline & g/dL & 352 & 3 & 1.24 $\pm$ 0.66 & \textbf{1.16 [0.93--1.38]} & 0.48--7.96 & 5.90 \\
+INR &  & 352 & 3 & 1.11 $\pm$ 0.16 & \textbf{1.09 [1.00--1.19]} & 0.83--2.29 & 2.35 \\
+PT & \% & 350 & 5 & \textbf{86.8 $\pm$ 17.8} & 86.0 [75.0--99.0] & 28.1--147.0 & 0.05 \\
+Bilirubina & mg/dL & 355 & 0 & 0.82 $\pm$ 0.47 & \textbf{0.70 [0.50--1.00]} & 0.00--2.97 & 1.57 \\
+\addlinespace[3pt]
+\multicolumn{8}{l}{\textit{Enzimi epatici}} \\
+AST & U/L & 355 & 0 & 41.6 $\pm$ 51.6 & \textbf{32.0 [22.0--48.0]} & 9.0--807.0 & 10.65 \\
+ALT & U/L & 355 & 0 & 48.7 $\pm$ 60.2 & \textbf{36.0 [22.6--55.5]} & 9.0--936.0 & 9.74 \\
+GGT & U/L & 355 & 0 & 93.8 $\pm$ 109.1 & \textbf{59.0 [29.0--112.5]} & 9.0--780.0 & 2.96 \\
+ALP & U/L & 353 & 2 & 117.6 $\pm$ 96.5 & \textbf{89.0 [66.0--144.0]} & 25.0--1341.1 & 6.41 \\
+\addlinespace[3pt]
+\multicolumn{8}{l}{\textit{Funzione renale ed elettroliti}} \\
+Creatinina & mg/dL & 355 & 0 & 0.91 $\pm$ 0.24 & \textbf{0.88 [0.76--1.00]} & 0.40--2.47 & 1.64 \\
+Sodio & mmol/L & 353 & 2 & \textbf{140 $\pm$ 3} & 140 [138--142] & 132--148 & -0.23 \\
+Potassio & mmol/L & 355 & 0 & \textbf{4.47 $\pm$ 0.44} & 4.50 [4.20--4.80] & 2.90--6.00 & 0.03 \\
+\addlinespace[3pt]
+\multicolumn{8}{l}{\textit{Metabolismo}} \\
+Glicemia & mg/dL & 352 & 3 & 120 $\pm$ 40 & \textbf{108 [96--130]} & 70--323 & 2.15 \\
+Colesterolo totale & mg/dL & 353 & 2 & \textbf{172 $\pm$ 41} & 172 [145--193] & 81--342 & 0.67 \\
+HDL & mg/dL & 351 & 4 & 49.0 $\pm$ 13.9 & \textbf{46.0 [40.0--57.0]} & 6.0--123.0 & 1.10 \\
+LDL & mg/dL & 346 & 9 & \textbf{98.0 $\pm$ 35.4} & 95.8 [72.6--119.5] & 19.2--233.8 & 0.45 \\
+Trigliceridi & mg/dL & 354 & 1 & 126 $\pm$ 69 & \textbf{109 [78--155]} & 34--493 & 1.97 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize Tutti i 355 pazienti della coorte. Esami: valore della prima visita; se l'esame manca alla prima visita, il primo valore disponibile nelle visite successive. Follow-up: anni dalla prima visita alla visita dell'evento o all'ultima visita (non è un esame). Validi: pazienti con il valore disponibile. Intervallo: minimo--massimo. Skewness: coefficiente G1 (come in JASP). In grassetto il riassunto da usare: media $\pm$ DS se |skewness| $\leq$ 1, altrimenti mediana [Q1--Q3] (distribuzione asimmetrica). Valori fuori dai limiti di plausibilità trattati come mancanti.}
+\end{table}

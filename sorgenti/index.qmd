@@ -1,0 +1,42 @@
+---
+title: "Dataset"
+subtitle: "I dataset del database epatologico e le coorti costruite da ciascuno"
+---
+
+```{r}
+source("R/funzioni/pagine.R")
+# Elaborazioni che usano ciascun dataset: campo "dataset" nel front matter di elaborazioni/*.qmd
+elaborazioni <- do.call(rbind, lapply(list.files("elaborazioni", "\\.qmd$", full.names = TRUE), function(f) {
+  m <- rmarkdown::yaml_front_matter(f)
+  if (is.null(m$dataset)) return(NULL)
+  data.frame(dataset = m$dataset, coorte = m$coorte %||% "", titolo = m$title,
+             link = sub("\\.qmd$", ".html", file.path("..", f)))
+}))
+link_elab <- function(id, k) {
+  e <- elaborazioni[elaborazioni$dataset == id & elaborazioni$coorte == k, ]
+  if (is.null(e) || !nrow(e)) return("")
+  paste(sprintf("[%s](%s)", e$titolo, e$link), collapse = ", ")
+}
+datasets <- lapply(sort(list.files("sorgenti", "\\.yml$", full.names = TRUE), decreasing = TRUE), yaml::read_yaml)
+righe <- do.call(rbind, lapply(datasets, function(e) do.call(rbind, lapply(names(e$coorti), function(k) {
+  c <- e$coorti[[k]]
+  data.frame(Dataset = sprintf("[%s](%s.qmd)", e$id, e$id), `Pazienti nel database` = e$pazienti,
+             Visite = e$visite, Coorte = k, Pazienti = c$pazienti, Eventi = c$eventi,
+             Outcome = gsub("_", " ", c$outcome), Elaborazioni = link_elab(e$id, k), check.names = FALSE)
+}))))
+```
+
+```{r}
+tabella(righe, "results/tabelle/dataset-e-coorti", "Dataset e coorti",
+        align = "lrrlrrll")
+```
+
+## Criteri comuni a tutte le coorti
+
+- Baseline: per ogni paziente, primo valore non vuoto di ogni campo.
+- Outcome: prima visita di follow-up con una complicanza epatica (ascite, encefalopatia,
+  sanguinamento gastrointestinale, HCC; varici a seconda della definizione dell'outcome).
+- Tempo: anni tra la prima visita e la visita dell'evento, o l'ultima visita.
+
+I codici paziente cambiano tra un dataset e l'altro: ogni dataset si analizza da solo e
+non viene mai collegata alle altre. Nel sito ci sono solo risultati aggregati.

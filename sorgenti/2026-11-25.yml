@@ -1,0 +1,29 @@
+# Dataset (estratto dal database epatologico) del 25 novembre 2026
+id: "2026-11-25"
+descrizione: "Dataset del 25 novembre 2026"
+file_excel: "database_epato_25.11.26_xlsx_copia.xlsx"   # in data/raw/2026-11-25/, mai su git
+pazienti: 451
+visite: 1508
+
+coorti:
+  coorte355:
+    descrizione: >-
+      Criteri e outcome dell'analisi preliminare, senza i pazienti con una sola visita.
+      Esclusi al baseline: ascite, encefalopatia, sanguinamento GI o HCC (47), varici (43),
+      scompenso in atto (4); una sola visita (2).
+    file: "coorte355_con_followup.csv"
+    pazienti: 355
+    eventi: 92
+    outcome: "con_varici"   # ascite, encefalopatia, sanguinamento GI, HCC o varici
+    selezione:            # passaggi in ordine, dal database alla coorte (diagramma nel sito)
+      - motivo: "ascite, encefalopatia, sanguinamento GI o HCC al baseline"
+        esclusi: 47
+      - motivo: "varici al baseline"
+        esclusi: 43
+      - motivo: "scompenso in atto al baseline"
+        esclusi: 4
+      - motivo: "una sola visita (nessun follow-up)"
+        esclusi: 2
+    sottocampioni:
+      "200": "coorte355_sottocampioni_B200.csv"
+      "1000": "coorte355_sottocampioni_B1000.csv"

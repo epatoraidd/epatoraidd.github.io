@@ -1,0 +1,25 @@
+=====================================================================
+ANALISI:    2026-11-25_coorte355_tempo-date_h4_cv5x10 
+Coorte:     coorte355, 355 pazienti, 92 eventi
+Curva:      oblique RSF (aorsf, n_tree 1000, altri parametri predefiniti) e Cox con i primi k esami (k = 1..8),
+            ordine del LASSO-Cox (lambda stabile, soglia 0.6); AUC a 4 anni, CV 5 x 10, seme 42
+Data dell'esecuzione: 2026-12-12 09:11
+=====================================================================
+
+ modello k  esame_aggiunto auc_media     ds     es
+     cox 1             plt     0.793 0.0716 0.0372
+     cox 2             ggt     0.812 0.0694 0.0361
+     cox 3              gb     0.822 0.0687 0.0357
+     cox 4  gammaglobuline     0.823 0.0700 0.0364
+     cox 5 colesterolo_tot     0.817 0.0744 0.0387
+     cox 6              pt     0.820 0.0730 0.0379
+     cox 7      bilirubina     0.819 0.0725 0.0377
+     cox 8        albumina     0.817 0.0764 0.0397
+    orsf 1             plt     0.775 0.0723 0.0376
+    orsf 2             ggt     0.792 0.0719 0.0374
+    orsf 3              gb     0.800 0.0708 0.0368
+    orsf 4  gammaglobuline     0.806 0.0711 0.0369
+    orsf 5 colesterolo_tot     0.797 0.0788 0.0409
+    orsf 6              pt     0.802 0.0750 0.0390
+    orsf 7      bilirubina     0.805 0.0761 0.0395
+    orsf 8        albumina     0.804 0.0781 0.0406

@@ -1,0 +1,39 @@
+% Richiede \usepackage{booktabs}
+\begin{table}[htbp]
+\centering
+\small
+\caption{Importanza per permutazione dei 25 esami nella RSF (variante oblique) stimata su tutta la coorte}
+\begin{tabular}{rlrr}
+\toprule
+Posto & Esame & Importanza (VIMP) & IC 95\% \\
+\midrule
+ 1 & \textbf{Piastrine} & 0.0328 & 0.0159 -- 0.0496 \\
+ 2 & \textbf{GGT} & 0.0173 & 0.0029 -- 0.0317 \\
+ 3 & \textbf{Globuli bianchi} & 0.0118 & 0.0030 -- 0.0206 \\
+ 4 & \textbf{Gammaglobuline} & 0.0109 & 0.0002 -- 0.0216 \\
+ 5 & \textbf{PT} & 0.0103 & 0.0023 -- 0.0183 \\
+ 6 & \textbf{Colesterolo totale} & 0.0067 & 0.0003 -- 0.0132 \\
+ 7 & Bilirubina & 0.0051 & -0.0055 -- 0.0156 \\
+ 8 & INR & 0.0047 & -0.0025 -- 0.0118 \\
+ 9 & AST & 0.0043 & -0.0024 -- 0.0109 \\
+10 & Sodio & 0.0035 & -0.0024 -- 0.0095 \\
+11 & ALP & 0.0032 & -0.0034 -- 0.0099 \\
+12 & Emoglobina & 0.0031 & -0.0015 -- 0.0076 \\
+13 & Albumina & 0.0020 & -0.0054 -- 0.0094 \\
+14 & LDL & 0.0019 & -0.0035 -- 0.0073 \\
+15 & Glicemia & 0.0015 & -0.0017 -- 0.0048 \\
+16 & Globuli rossi & 0.0015 & -0.0042 -- 0.0072 \\
+17 & Neutrofili & 0.0015 & -0.0019 -- 0.0048 \\
+18 & HDL & 0.0015 & -0.0025 -- 0.0054 \\
+19 & ALT & 0.0014 & -0.0015 -- 0.0044 \\
+20 & Trigliceridi & 0.0002 & -0.0024 -- 0.0028 \\
+21 & MCV & 0.0002 & -0.0023 -- 0.0027 \\
+22 & Proteine totali & -0.0002 & -0.0035 -- 0.0030 \\
+23 & Potassio & -0.0004 & -0.0031 -- 0.0024 \\
+24 & Linfociti & -0.0005 & -0.0031 -- 0.0022 \\
+25 & Creatinina & -0.0007 & -0.0034 -- 0.0020 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize RSF, variante oblique (aorsf, 1000 alberi, parametri predefiniti). VIMP: di quanto cala il C-index fuori dal campione (out-of-bag) quando i valori dell'esame vengono mescolati a caso tra i pazienti. Misura quanto il modello usa l'esame, non la direzione né la causalità dell'effetto. IC 95\%: 100 sottocampioni con varianza jackknife (Ishwaran e Lu 2019), calcolato da noi perché aorsf non lo fornisce. In grassetto gli esami con IC tutto sopra zero.}
+\end{table}

@@ -1,0 +1,15 @@
+{
+  "hash": "283c4e14640c3467f26c950c92dc6cab",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Dataset\"\nsubtitle: \"I dataset del database epatologico e le coorti costruite da ciascuno\"\n---\n\n::: {.cell}\n\n:::\n\n::: {.cell}\n::: {.cell-output-display}\n\n**Dataset e coorti**\n\n|Dataset    | Pazienti nel database| Visite|Coorte    | Pazienti| Eventi|Outcome    |Elaborazioni                               |\n|:----------|---------------------:|------:|:---------|--------:|------:|:----------|:------------------------------------------|\n|[2026-11-25](2026-11-25.qmd)|                   451|   1508|coorte355 |      355|     92|con varici |[Progressione malattia epatica (con varici)](../elaborazioni/01-progressione-con-varici.html)|\n\n<div class=\"scarica\">Scarica la tabella: <a href=\"../results/tabelle/dataset-e-coorti.docx\" download>Word</a> · <a href=\"../results/tabelle/dataset-e-coorti.tex\" download>LaTeX</a></div>\n\n:::\n:::\n\n\n\n\n## Criteri comuni a tutte le coorti\n\n- Baseline: per ogni paziente, primo valore non vuoto di ogni campo.\n- Outcome: prima visita di follow-up con una complicanza epatica (ascite, encefalopatia,\n  sanguinamento gastrointestinale, HCC; varici a seconda della definizione dell'outcome).\n- Tempo: anni tra la prima visita e la visita dell'evento, o l'ultima visita.\n\nI codici paziente cambiano tra un dataset e l'altro: ogni dataset si analizza da solo e\nnon viene mai collegata alle altre. Nel sito ci sono solo risultati aggregati.\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

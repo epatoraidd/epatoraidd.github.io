@@ -4,9 +4,12 @@ project:
   output-dir: _site
   render:
     - index.qmd
-    - modelli/**/*.qmd
+    - sorgenti/*.qmd
+    - elaborazioni/*.qmd
   resources:
     - immagini/
+    - results/**/*.docx
+    - results/**/*.tex
 
 lang: it
 
@@ -17,7 +20,7 @@ execute:
   message: false
 
 website:
-  title: "epatoraidd"
+  title: "Modelli predittivi per l'epatologia"
   site-url: "https://epatoraidd.github.io"
   favicon: immagini/favicon.svg
   page-navigation: true
@@ -29,24 +32,22 @@ website:
     search: true
     contents:
       - index.qmd
-      - modelli/estrazioni.qmd
-      - section: "Descrittiva degli esami"
-        href: modelli/descrittiva/index.qmd
-        contents:   # una riga per estrazione, la piu' recente in alto
-          - modelli/descrittiva/2026-11-25.qmd
-      - section: "Selezione LASSO-Cox"
-        href: modelli/selezione-lasso/index.qmd
-        contents:   # una riga per estrazione, la piu' recente in alto
-          - modelli/selezione-lasso/2026-11-25.qmd
-      # Nuove sezioni (aggiungere quando esiste almeno una pagina):
-      # - section: "Cox"
-      #   contents: modelli/cox/*.qmd
-      # - section: "Random Survival Forest"
-      #   contents: modelli/rsf/*.qmd
-      # - section: "Confronto in validazione incrociata"
-      #   contents: modelli/confronto-cv/*.qmd
+      - section: "Dataset"
+        href: sorgenti/index.qmd
+        contents:   # una riga per dataset, la piu' recente in alto
+          - sorgenti/2026-11-25.qmd
+      - section: "Elaborazioni"
+        href: elaborazioni/index.qmd
+        contents:   # una riga per elaborazione; il nome nel menu' e' il title della pagina
+          - elaborazioni/01-progressione-con-varici.qmd
   page-footer:
-    center: "Gruppo ML4H (Joint Group), Università di Messina"
+    center: |
+      <div class="loghi-footer"><img src="/immagini/LOGO-DIMED-nero.png" alt="DIMED"><img src="/immagini/logo-dip-mift-nero.png" alt="MIFT"></div>
+      Dipartimento di Medicina Clinica e Sperimentale (DIMED – Hepatology Unit)<br>
+      Dipartimento di Matematica, Informatica, Fisica e Scienze della Terra (MIFT – FCRLab)<br>
+      Università degli Studi di Messina<br>
+      <span class="copyleft">Copyleft <span class="simbolo">&copy;</span> Roberto Marino
+      (<a href="mailto:roberto.marino@unime.it">roberto.marino@unime.it</a>)</span>
 
 format:
   html:

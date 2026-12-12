@@ -1,0 +1,321 @@
+---
+# Il titolo è il nome dell'elaborazione nel menù a sinistra: si cambia qui.
+title: "Progressione malattia epatica (con varici)"
+# Scheda dell'elaborazione (compare nell'elenco delle elaborazioni e nella sezione 1)
+dataset: "2026-11-25"
+coorte: "coorte355"
+sorgente: "Dataset del 25 novembre 2026"
+outcome: "Prima complicanza epatica: ascite, encefalopatia, sanguinamento GI, HCC o varici"
+modello: "Random Survival Forest (variante oblique) e Cox"
+feature: "Numero di esami (4) fissato a priori tramite EPV, esami scelti con stability selection LASSO-Cox e verificati con RSF-VIMP"
+stato: "Completa (risultati preliminari)"
+bibliography: ../bibliografia.bib
+link-citations: true
+---
+
+```{r}
+source("R/funzioni/pagine.R")
+DATASET <- "2026-11-25"
+COORTE <- "coorte355"
+ELAB <- "01-progressione-con-varici"            # nome dei file delle tabelle scaricabili
+TAB <- function(nome) file.path("results", DATASET, "tabelle", paste0(ELAB, "_", nome))
+REG <- regola_lasso(DATASET, COORTE, suffisso = "_almeno4")      # analisi principale: 4 esami
+REG_MB <- regola_lasso(DATASET, COORTE)                            # sensibilita': Meinshausen e Buhlmann
+ESAMI_MODELLO <- elenco_esami(REG$selezionati)
+N_EVENTI <- 92; N_ESAMI <- 25; K <- 4
+CAL <- leggi_calibrazione(DATASET, COORTE, "indici")
+cal_v <- function(m, k) sprintf("%.2f", CAL$valore[CAL$modello == m & CAL$indice == k])
+```
+
+## Domanda di ricerca {#domanda .unnumbered}
+
+::: {.domanda}
+Con quali esami di laboratorio di routine, misurati alla prima visita, è possibile predire tramite
+un modello di sopravvivenza (**Random Survival Forest**, variante oblique, o **Cox**) la **prima complicanza epatica** (ascite, encefalopatia,
+sanguinamento gastrointestinale, HCC o varici) in pazienti con epatopatia cronica compensata?
+:::
+
+```{r}
+pipeline()
+```
+
+## 1. Descrizione {#descrizione}
+
+| | |
+|---|---|
+| **Dataset** | [{{< meta sorgente >}}](../sorgenti/2026-11-25.qmd), {{< meta coorte >}} |
+| **Outcome** | {{< meta outcome >}} |
+| **Tempo** | Giorni tra la data della prima visita e la data della visita dell'evento (o dell'ultima visita), espressi in anni (giorni / 365.25) |
+| **Selezione delle feature** | {{< meta feature >}} |
+| **Modello** | {{< meta modello >}} |
+| **Stato** | {{< meta stato >}} |
+
+: {tbl-colwidths="[25,75]"}
+
+## 2. Selezione della coorte {#selezione}
+
+```{r}
+diagramma_selezione(DATASET, COORTE)
+```
+
+```{r}
+tabella(tabella_selezione(DATASET, COORTE), TAB("selezione-coorte"),
+        "Selezione della coorte 355 dal dataset del 25/11/2026", align = "lrr")
+```
+
+## 3. Descrittiva della coorte {#descrittiva}
+
+```{r}
+tabella(tabella_descrittiva_coorte_completa(DATASET, COORTE), TAB("descrittiva-coorte-completa"),
+        "Esami alla prima visita (baseline) dei 355 pazienti della coorte, un valore per paziente",
+        align = "llrrrrrr",
+        nota = paste("Tutti i 355 pazienti della coorte. Esami: valore della prima visita; se l'esame manca",
+                     "alla prima visita, il primo valore disponibile nelle visite successive.",
+                     "Follow-up: anni dalla prima visita alla visita dell'evento o all'ultima visita (non è un esame).",
+                     "Validi: pazienti con il valore disponibile. Intervallo: minimo–massimo.",
+                     "Skewness: coefficiente G1 (come in JASP). In grassetto il riassunto da usare:",
+                     "media ± DS se |skewness| ≤ 1, altrimenti mediana [Q1–Q3] (distribuzione asimmetrica).",
+                     "Valori fuori dai limiti di plausibilità trattati come mancanti."))
+```
+
+
+
+
+## 4. Selezione delle feature {#feature}
+
+::: {.epv}
+**Numero di esami: eventi per variabile (EPV)**
+
+$$\text{EPV} = \frac{\text{numero di eventi}}{\text{numero di variabili}}
+\quad\Longrightarrow\quad
+\text{numero massimo di variabili} = \frac{\text{numero di eventi}}{\text{EPV}}$$
+
+Harrell, Lee e Mark [-@harrell1996] raccomandano da 10 a 20 eventi per variabile. Con la soglia
+prudente di 20 e i `r N_EVENTI` eventi della coorte:
+
+$$\frac{`r N_EVENTI`}{20} = `r sprintf("%.1f", N_EVENTI / 20)` \;\Longrightarrow\; `r floor(N_EVENTI / 20)` \text{ esami}$$
+
+arrotondato per difetto (con 5 esami l'EPV sarebbe `r N_EVENTI`/5 = `r sprintf("%.1f", N_EVENTI / 5)`, sotto 20).
+Il modello ha quindi `r K` esami (EPV = `r N_EVENTI`/`r K` = `r N_EVENTI / K`). Quali `r K`, tra i
+`r N_ESAMI` candidati, lo decide la stability selection con LASSO-Cox, metodo penalizzato [@tibshirani1997].
+:::
+
+**Metodo di selezione: stability selection con LASSO-Cox.** È un metodo *embedded* (la selezione avviene
+dentro la stima di un modello, non con test sui singoli esami), multivariato (i 25 esami entrano insieme, quindi
+un esame ridondante rispetto a un altro tende a non essere scelto) e supervisionato (usa outcome e tempo all'evento).
+Due componenti:
+
+1. **LASSO-Cox** [@tibshirani1997]: regressione di Cox con penalità L1, che porta esattamente a zero i coefficienti
+   degli esami meno utili; più forte la penalità (lambda), meno esami restano nel modello.
+2. **Stability selection** [@meinshausen2010]: il LASSO-Cox viene ripetuto su 1000 sottocampioni casuali di metà
+   dei pazienti, e per ogni esame si conta in quale frazione dei sottocampioni è selezionato (frequenza di
+   selezione). Si tengono gli esami scelti in modo stabile, non quelli scelti per caso in un singolo campione.
+
+Non si usano p-value né selezione per passi (stepwise). La selezione è fatta sulla coorte 355 (355 pazienti,
+92 eventi), con lo stesso outcome del modello.
+
+- 25 esami al baseline. Valori implausibili trattati come mancanti (limiti fissi); trasformazione
+  logaritmica se |asimmetria| > 1; mancanti sostituiti con la mediana; standardizzazione.
+- glmnet, famiglia Cox, alpha = 1 (LASSO puro), 40 valori di penalità (lambda minima = 2% della massima),
+  gestione dei tempi coincidenti di Breslow.
+- Soglia di stabilità: frequenza di selezione ≥ `r REG$soglia`. Lambda di riferimento: la penalità più
+  forte con almeno `r K` esami stabili (qui `r signif(REG$lambda_confine, 3)`).
+- Lambda stabile: la penalità più forte alla quale l'esame supera la soglia (più alta = più robusto).
+
+```{r}
+tabella(tabella_lasso(DATASET, COORTE, suffisso = "_almeno4"), TAB("frequenze-lasso"),
+        "Frequenza di selezione dei 25 esami alla lambda di riferimento (1000 sottocampioni)",
+        align = "rlrr",
+        nota = "In grassetto gli esami selezionati (frequenza ≥ 0.6).")
+```
+
+```{r}
+#| label: fig-percorso
+#| fig-cap: "Frequenza di selezione in funzione della penalità (B = 1000). Penalità più forte a sinistra. Linee tratteggiate: lambda di riferimento (verticale) e soglia di 0.6 (orizzontale). In colore i cinque esami più frequenti alla lambda di riferimento."
+#| fig-width: 8
+#| fig-height: 5
+grafico_percorso(DATASET, COORTE, B = 1000, soglia = REG$soglia, suffisso = "_almeno4")
+```
+
+**Esami selezionati: `r ESAMI_MODELLO`.** Globuli bianchi (0.634) e gammaglobuline (0.628) superano la
+soglia di poco; il colesterolo totale resta appena sotto (0.588).
+
+### Importanza degli esami nella RSF (variante oblique) con tutti i 25 esami
+
+```{r}
+tabella(tabella_importanza(DATASET, COORTE, "orsf_tutti"), TAB("importanza-orsf-25-esami"),
+        "Importanza per permutazione dei 25 esami nella RSF (variante oblique) stimata su tutta la coorte", align = "rlrr",
+        nota = paste("RSF, variante oblique (aorsf, 1000 alberi, parametri predefiniti). VIMP: di quanto cala il C-index fuori",
+                     "dal campione (out-of-bag) quando i valori dell'esame vengono mescolati a caso tra i pazienti.",
+                     "Misura quanto il modello usa l'esame, non la direzione né la causalità dell'effetto.",
+                     "IC 95%: 100 sottocampioni con varianza jackknife (Ishwaran e Lu 2019), calcolato da noi perché",
+                     "aorsf non lo fornisce. In grassetto gli esami con IC tutto sopra zero."))
+```
+
+Con la RSF nella variante oblique [@jaeger2019], che divide i pazienti su combinazioni di esami, i primi quattro esami per
+importanza sono gli stessi scelti dal LASSO-Cox, e il loro intervallo di confidenza [@ishwaran2019] è sopra
+zero (per le gammaglobuline di poco). 
+
+
+## AUC al crescere del numero di esami
+
+RSF (variante oblique) con i primi k esami, nell'ordine del LASSO-Cox (lambda stabile, dalla più alta); AUC a
+4 anni negli stessi 50 fold delle prestazioni (sezione 6).
+
+```{r}
+#| label: fig-curva
+#| fig-cap: "AUC a 4 anni al crescere del numero di esami, RSF (variante oblique) (media ± errore standard sui 50 fold, con la correzione di Nadeau e Bengio [-@nadeau2003])."
+#| fig-width: 9
+#| fig-height: 4.8
+grafico_curva(DATASET, COORTE, "orsf")
+```
+
+```{r}
+tabella(tabella_curva(DATASET, COORTE, "orsf"), TAB("curva-numero-esami"),
+        "AUC a 4 anni della RSF (variante oblique) con i primi k esami (validazione incrociata 5 fold × 10 ripetizioni)",
+        align = "rlr", nota = "Media ± DS tra i 50 fold.")
+```
+
+```{r}
+CU <- leggi_curva(DATASET, COORTE)
+cu_v <- function(m, k) sprintf("%.3f", CU$auc_media[CU$modello == m & CU$k == k])
+```
+
+Con le sole piastrine l'AUC è `r cu_v("orsf", 1)`; con i primi quattro esami `r cu_v("orsf", 4)`.
+
+
+## 5. Modello e iperparametri {#modello}
+
+Due modelli confrontati alla pari, con gli stessi esami (`r ESAMI_MODELLO`) e la stessa coorte:
+**Random Survival Forest nella variante oblique** [@jaeger2019], che divide i pazienti su combinazioni
+lineari degli esami, e **modello di Cox**. Nessun iperparametro è stato ottimizzato: per la RSF si usano i
+valori predefiniti del pacchetto `aorsf`, tranne il numero di alberi (1000).
+
+
+```{r}
+tabella(tabella_iperparametri(DATASET, COORTE), TAB("iperparametri"),
+        "Iperparametri dei due modelli", align = "lll",
+        nota = paste("RSF (variante oblique): valori predefiniti di aorsf tranne il numero di alberi.",
+                     "Mancanti e trasformazioni stimati nel training di ogni fold."))
+```
+
+### RSF con iperparametri ottimizzati (analisi di sensibilità)
+
+Nel training di ogni fold si provano 16 combinazioni
+(pazienti minimi nel nodo terminale 5, 10, 20 o 40; esami provati a ogni divisione da 1 a 4; il resto
+invariato) e si sceglie quella con il Brier a 4 anni più basso sulle previsioni out-of-bag del training.
+Il modello scelto è valutato sui pazienti di test degli stessi 50 fold. Il Cox non ha iperparametri da
+ottimizzare.
+
+```{r}
+tabella(tabella_ottimizzazione(DATASET, COORTE), TAB("ottimizzazione-orsf"),
+        "RSF (variante oblique): combinazioni di iperparametri provate nel training dei 50 fold", align = "rrrr",
+        nota = paste("Brier out-of-bag: media tra i fold (più basso è meglio). Fold in cui è scelta: frazione dei",
+                     "50 fold in cui la combinazione ha il Brier più basso. Valori predefiniti di aorsf: 5 pazienti, mtry 2."))
+```
+
+Con gli iperparametri ottimizzati la RSF ha AUC a 4 anni `r valore_rsf(DATASET, COORTE, "orsf_ottimizzata", "auc")`
+(valori predefiniti `r valore_rsf(DATASET, COORTE, "orsf_modello", "auc")`), Brier
+`r valore_rsf(DATASET, COORTE, "orsf_ottimizzata", "brier")` (`r valore_rsf(DATASET, COORTE, "orsf_modello", "brier")`)
+e pendenza di calibrazione `r cal_v("orsf_ottimizzata", "pendenza")` (`r cal_v("orsf_modello", "pendenza")`):
+miglioramento piccolo, il Cox resta davanti. Nella sezione 6 si riportano i valori predefiniti.
+
+## 6. Risultati {#risultati}
+
+Validazione incrociata a 5 fold ripetuta 10 volte (fold stratificati per evento, gli stessi per tutti i
+modelli); metriche sui pazienti lasciati fuori, all'orizzonte di 4 anni. Nel training di ogni fold si
+stimano mediane, modello e soglia di rischio (incidenza cumulativa a 4 anni, circa 15%).
+Accuratezza, sensibilità, specificità e Brier pesano i pazienti per l'inverso della probabilità di non
+essere censurati (IPCW). I due modelli usano i 4 esami scelti su tutta la coorte, compresi i pazienti
+di test.
+
+```{r}
+tabella(tabella_metriche(DATASET, COORTE), TAB("metriche-cv"),
+        "Prestazioni a 4 anni in validazione incrociata (5 fold × 10 ripetizioni)", align = "lrrrrrr",
+        nota = "Media ± DS tra i 50 fold. Brier: più basso è meglio.")
+```
+
+- Con `r ESAMI_MODELLO` la RSF ha AUC a 4 anni `r valore_rsf(DATASET, COORTE, "orsf_modello", "auc")`
+  e il Cox `r valore_rsf(DATASET, COORTE, "cox_modello", "auc")`. Sensibilità e specificità alla soglia
+  del 15%: RSF `r valore_rsf(DATASET, COORTE, "orsf_modello", "sensibilita")` e
+  `r valore_rsf(DATASET, COORTE, "orsf_modello", "specificita")`, Cox
+  `r valore_rsf(DATASET, COORTE, "cox_modello", "sensibilita")` e
+  `r valore_rsf(DATASET, COORTE, "cox_modello", "specificita")`.
+- Stima onesta: rifacendo il LASSO-Cox (stessa regola) nel training di ogni fold, l'AUC scende a
+  `r valore_rsf(DATASET, COORTE, "orsf_annidata", "auc")` (RSF) e
+  `r valore_rsf(DATASET, COORTE, "cox_annidata", "auc")` (Cox).
+- Le differenze tra i due modelli sono minori della variabilità tra i fold.
+
+### Terzili di rischio a 4 anni
+
+In ogni fold i pazienti di test sono divisi in tre gruppi di rischio previsto (basso, medio, alto) con i
+limiti stimati nel training: 33° e 67° percentile del rischio previsto (per il Cox sul training stesso,
+per la RSF fuori dal campione bootstrap di ogni albero). Sensibilità e specificità (IPCW) per
+due regole: positivo = rischio alto; positivo = rischio medio o alto.
+
+```{r}
+tabella(tabella_terzili(DATASET, COORTE), TAB("terzili-sensibilita"),
+        "Sensibilità e specificità a 4 anni per terzili di rischio (validazione incrociata 5 fold × 10 ripetizioni)",
+        align = "lrrrr",
+        nota = paste("Media ± DS tra i 50 fold. Alto: positivi i pazienti nel terzile di rischio più alto.",
+                     "Medio o alto: positivi i pazienti nel secondo o terzo terzile."))
+```
+
+```{r}
+tabella(tabella_terzili_gruppi(DATASET, COORTE), TAB("terzili-gruppi"),
+        "Pazienti, eventi e incidenza osservata a 4 anni per terzile di rischio previsto", align = "llrrrr",
+        nota = paste("Limiti dei terzili: media tra i fold. Pazienti di test riuniti per ripetizione (ognuno una volta),",
+                     "poi media sulle 10 ripetizioni. Incidenza osservata: Kaplan-Meier a 4 anni."))
+```
+
+```{r}
+#| label: fig-km-terzili
+#| fig-cap: "Incidenza cumulativa della prima complicanza (1 − Kaplan-Meier) per terzile di rischio previsto a 4 anni, in validazione incrociata: verde rischio basso, giallo medio, rosso alto. Media sulle 10 ripetizioni delle curve dei pazienti di test; bande: IC 95%. Linea tratteggiata: orizzonte di 4 anni. Sotto le curve, i pazienti ancora a rischio."
+#| fig-width: 12
+#| fig-height: 6
+grafico_km_terzili(DATASET, COORTE)
+```
+
+```{r}
+TM <- leggi_rsf(DATASET, COORTE, "terzili_metriche"); TG <- leggi_rsf(DATASET, COORTE, "terzili_gruppi")
+tm_v <- function(m, r, k) sprintf("%.2f", TM$media[TM$modello == m & TM$regola == r & TM$metrica == k])
+tg_v <- function(m, t) sprintf("%.0f%%", 100 * TG$incidenza_km[TG$modello == m & TG$terzile == t])
+```
+
+- Rischio alto: sensibilità `r tm_v("orsf_modello", "alto", "sensibilita")` e specificità
+  `r tm_v("orsf_modello", "alto", "specificita")` con la RSF, `r tm_v("cox_modello", "alto", "sensibilita")`
+  e `r tm_v("cox_modello", "alto", "specificita")` con il Cox.
+- Rischio medio o alto: sensibilità `r tm_v("orsf_modello", "medio_alto", "sensibilita")` (RSF) e
+  `r tm_v("cox_modello", "medio_alto", "sensibilita")` (Cox), con specificità
+  `r tm_v("orsf_modello", "medio_alto", "specificita")` e `r tm_v("cox_modello", "medio_alto", "specificita")`.
+- Incidenza osservata a 4 anni dal terzile basso all'alto: `r tg_v("orsf_modello", 1)`,
+  `r tg_v("orsf_modello", 2)`, `r tg_v("orsf_modello", 3)` (RSF); `r tg_v("cox_modello", 1)`,
+  `r tg_v("cox_modello", 2)`, `r tg_v("cox_modello", 3)` (Cox).
+
+### Calibrazione a 4 anni
+
+Previsioni fuori dal fold, mediate sulle 10 ripetizioni (una per paziente). Punti: quintili di rischio
+previsto, con incidenza osservata (Kaplan-Meier) e intervallo di confidenza al 95%. Linea: curva di
+calibrazione liscia [@austin2020]. Diagonale: calibrazione perfetta.
+
+```{r}
+#| label: fig-calibrazione
+#| fig-cap: "Calibrazione a 4 anni in validazione incrociata."
+#| fig-width: 9
+#| fig-height: 4.8
+grafico_calibrazione(DATASET, COORTE)
+```
+
+```{r}
+tabella(tabella_calibrazione(DATASET, COORTE), TAB("calibrazione"),
+        "Calibrazione a 4 anni in validazione incrociata", align = "lrrrrrr",
+        nota = paste("O/E: incidenza osservata / rischio medio previsto (ideale 1). Pendenza: ideale 1; minore di 1",
+                     "vuol dire rischi previsti troppo estremi. ICI ed E90: differenza assoluta media e 90° percentile",
+                     "tra rischio previsto e osservato (ideale 0)."))
+```
+
+
+## Bibliografia {#bibliografia .unnumbered}
+
+::: {#refs}
+:::

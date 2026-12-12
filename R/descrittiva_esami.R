@@ -11,19 +11,19 @@
 #
 # pulisci = 1: valori fuori dai limiti di plausibilita' del LASSO -> mancanti (es. LDL = 0)
 # pulisci = 0: valori grezzi, come nell'Excel
-# Scrive in results/<estrazione>/descrittiva/:
+# Scrive in results/<dataset>/descrittiva/:
 #   esami_27_tutte-le-visite_<pulita|grezza>.csv, .tex (tabella LaTeX ruotata), .docx (Word)
 # Richiede: readxl. La tabella LaTeX richiede rotating, booktabs, threeparttable.
 # =====================================================================================
 
 source("R/funzioni/comuni.R")
 
-arg <- leggi_argomenti(list(estrazione = "2026-11-25",
+arg <- leggi_argomenti(list(dataset = "2026-11-25",
                             file = "data/raw/database_25-11-26.xlsx",
                             pulisci = 1))
 if (!file.exists(arg$file)) stop("File non trovato: ", arg$file)
 VARIANTE <- if (arg$pulisci == 1) "pulita" else "grezza"
-ANALISI  <- sprintf("%s_tutte-le-visite_esami-27_%s", arg$estrazione, VARIANTE)
+ANALISI  <- sprintf("%s_tutte-le-visite_esami-27_%s", arg$dataset, VARIANTE)
 
 # Esami: nome nelle analisi, colonna dell'Excel, nome in inglese, unita' (testo e LaTeX),
 # fattore di scala per la visualizzazione
@@ -81,8 +81,8 @@ fuori_limiti <- sapply(esami$var, function(v) { lim <- LIMITI_PLAUSIBILI[[v]]
   if (is.null(lim)) 0L else sum(!is.na(dd[[v]]) & (dd[[v]] < lim[1] | dd[[v]] > lim[2])) })
 if (arg$pulisci == 1) dd <- pulisci_implausibili(dd)
 
-cat(sprintf("\n==== Estrazione %s: descrittiva dei 27 esami, tutte le visite (%d visite, %d pazienti), valori %s ====\n",
-            arg$estrazione, N, N_PAZ, if (arg$pulisci == 1) "implausibili come mancanti" else "grezzi"))
+cat(sprintf("\n==== Dataset %s: descrittiva dei 27 esami, tutte le visite (%d visite, %d pazienti), valori %s ====\n",
+            arg$dataset, N, N_PAZ, if (arg$pulisci == 1) "implausibili come mancanti" else "grezzi"))
 
 # ---- Funzioni (come ERRE/scripts/descrittiva.R) ----
 asimm <- function(x) { n <- length(x); m <- mean(x); s <- sd(x)               # come JASP (G1 corretto)
@@ -115,7 +115,7 @@ print(data.frame(variabile = tab$variabile, unita = tab$unita, lasso = tab$nel_l
                  asimmetria = round(tab$asimmetria, 3), SW_p = p_txt(tab$shapiro_p), riassunto = tab$riassunto),
       row.names = FALSE)
 
-dir_out <- cartella_risultati(list(id = arg$estrazione), "descrittiva")
+dir_out <- cartella_risultati(list(id = arg$dataset), "descrittiva")
 radice <- file.path(dir_out, paste0("esami_27_tutte-le-visite_", VARIANTE))
 write.csv(tab, paste0(radice, ".csv"), row.names = FALSE)
 
@@ -147,5 +147,5 @@ tex <- c(tex, "\\bottomrule", "\\end{tabular}", "\\begin{tablenotes}\\footnotesi
 writeLines(tex, paste0(radice, ".tex"), useBytes = TRUE)
 # ---- Tabella Word (la stessa del sito) ----
 source("R/funzioni/pagine.R")
-f_docx <- word_descrittiva(arg$estrazione, VARIANTE)
+f_docx <- word_descrittiva(arg$dataset, VARIANTE)
 cat("\nTabelle salvate:", paste0(radice, c(".csv", ".tex")), f_docx, "\n")

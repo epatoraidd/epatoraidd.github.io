@@ -1,0 +1,50 @@
+---
+title: "Dataset 25 novembre 2026"
+subtitle: "451 pazienti, 1508 visite"
+---
+
+```{r}
+source("R/funzioni/pagine.R")
+DATASET <- "2026-11-25"
+est <- yaml::read_yaml(file.path("sorgenti", paste0(DATASET, ".yml")))
+```
+
+## Il file
+
+- Dataset del `r format(as.Date(DATASET), "%d/%m/%Y")`: `r est$pazienti` pazienti,
+  `r est$visite` visite (una riga per visita).
+- Il file Excel originale contiene dati identificativi e resta fuori dal sito e dal repository.
+
+## Coorti costruite da questo dataset
+
+```{r}
+#| results: asis
+for (k in names(est$coorti)) cat(sprintf("- **%s** (%d pazienti, %d eventi): %s\n", k,
+                                         est$coorti[[k]]$pazienti, est$coorti[[k]]$eventi,
+                                         est$coorti[[k]]$descrizione))
+```
+
+## Esami ematochimici su tutte le visite
+
+Tutte le `r est$visite` visite, senza selezione di pazienti. Valori fuori dai limiti di
+plausibilità trattati come mancanti.
+
+```{r}
+# Word e LaTeX (versione in inglese per il paper) li scrive R/descrittiva_esami.R
+tabella(tabella_descrittiva(DATASET),
+        file.path("results", DATASET, "descrittiva", "esami_27_tutte-le-visite_pulita"),
+        sprintf("Esami ematochimici su tutte le visite del dataset del %s",
+                format(as.Date(DATASET), "%d/%m/%Y")),
+        align = "llrrrrrrr", scrivi = FALSE,
+        nota = paste("In grassetto il riassunto da riportare: media ± DS se |asimmetria| ≤ 1,",
+                     "altrimenti mediana [Q1–Q3]. † Esame non incluso nella selezione LASSO-Cox."))
+```
+
+<!--
+- Con questa numerosità il test di Shapiro-Wilk rifiuta la normalità per quasi tutti gli esami
+  anche quando la distribuzione è simmetrica: per scegliere il riassunto si usa l'asimmetria.
+- Alcuni massimi sembrano errori di inserimento in esami senza limiti di plausibilità:
+  gammaglobuline 23.3 g/dL, HbA1c 120% (forse in mmol/mol), bilirubina 67.6 mg/dL.
+  Sono da verificare con la clinica; le gammaglobuline sono tra gli esami selezionati dal LASSO.
+- Azotemia e HbA1c mancano in circa un terzo e un quarto delle visite.
+-->

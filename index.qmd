@@ -1,31 +1,50 @@
 ---
-title: "Modelli predittivi in epatologia"
-subtitle: "Gruppo ML4H (Joint Group), Università di Messina"
+title: "Modelli predittivi per l'epatologia"
+subtitle: |
+  Dipartimento di Medicina Clinica e Sperimentale (DIMED – Hepatology Unit)<br>
+  Dipartimento di Matematica, Informatica, Fisica e Scienze della Terra (MIFT – FCRLab)<br>
+  Università degli Studi di Messina
 ---
 
 ![](immagini/logo.svg){fig-align="center" width="420px" fig-alt="rAIdD Epato"}
+
+::: {.loghi}
+![](immagini/LOGO-DIMED-nero.png){fig-alt="DIMED – Dipartimento di Medicina Clinica e Sperimentale"}
+![](immagini/logo-dip-mift-nero.png){fig-alt="MIFT – Dipartimento di Scienze Matematiche e Informatiche, Scienze Fisiche e Scienze della Terra"}
+:::
 
 ::: {.callout-warning}
 ## Risultati preliminari
 Le analisi di questo sito sono in corso e non ancora sottoposte a revisione.
 :::
 
-## Domanda
+## L'iniziativa epato-rAIdD
 
-Quali esami di laboratorio di routine, misurati alla prima visita, predicono la **prima complicanza
-epatica** in pazienti con epatopatia cronica compensata (coorte mista, prevalentemente HCV; circa il
-30% cirrotici)?
+**epato-rAIdD** è un'iniziativa dedicata all'applicazione di tecniche di Machine Learning nel
+dominio epatologico, nata nel contesto del progetto **rAIdD – eHealth Network: AI and innovative ICT tools for
+Digital Diagnostics** (Grant No. J43C22000380001) finanziato dal Ministero della Salute.
 
-Il modello attuale (Random Survival Forest) usa quattro esami: piastrine, globuli bianchi,
-gammaglobuline e GGT.
+## Research Team
+
+| Nome | Ruolo | Dipartimento | ORCID |
+|---|---|---|---|
+| Irene Cacciola | Full Professor | DIMED – Hepatology Unit | [0000-0001-7721-6799](https://orcid.org/0000-0001-7721-6799){.orcid} |
+| Massimo Villari | Full Professor | MIFT – FCRLab | [0000-0001-9457-0677](https://orcid.org/0000-0001-9457-0677){.orcid} |
+| Clelia Asero | PhD Student | DIMED – Hepatology Unit | [0000-0003-0427-6963](https://orcid.org/0000-0003-0427-6963){.orcid} |
+| Miriam Schillaci | Research Fellow | MIFT – FCRLab | |
+| Roberto Marino | Research Fellow | MIFT – FCRLab | [0009-0008-4541-1678](https://orcid.org/0009-0008-4541-1678){.orcid} |
+
+## Publications
+
+Nessuna pubblicazione ancora.
 
 ## Organizzazione del sito
 
-- **[Estrazioni e coorti](modelli/estrazioni.qmd)**: le versioni del database usate e le coorti
-  costruite da ciascuna.
-- Nel menù a sinistra, una sezione per modello o analisi; dentro ogni sezione, una pagina per
-  estrazione del database.
+- **[Dataset](sorgenti/index.qmd)**: i dataset (estratti dal database clinico), una pagina per
+  dataset, con le coorti costruite da ciascuno e la descrittiva degli esami.
+- **[Elaborazioni](elaborazioni/index.qmd)**: una pagina per elaborazione, che segue tutta la
+  pipeline di lavoro: descrizione (dataset, outcome, modello), selezione della coorte, descrittiva della
+  coorte, selezione delle feature, modello e iperparametri, risultati.
 
-I codici paziente cambiano tra un'estrazione e l'altra: le estrazioni sono analizzate separatamente
-e non vengono mai collegate tra loro. Le pagine mostrano solo risultati aggregati; nessun dato per
-paziente è incluso nel sito.
+Ogni tabella si può scaricare in Word e in LaTeX dal link sotto la tabella.
+

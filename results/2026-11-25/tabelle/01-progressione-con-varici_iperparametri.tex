@@ -1,0 +1,28 @@
+% Richiede \usepackage{booktabs}
+\begin{table}[htbp]
+\centering
+\small
+\caption{Iperparametri dei due modelli}
+\begin{tabular}{lll}
+\toprule
+Parametro & RSF (variante oblique) & Cox \\
+\midrule
+Esami & Piastrine, GGT, Globuli bianchi, Gammaglobuline & Piastrine, GGT, Globuli bianchi, Gammaglobuline \\
+Alberi & 1000 & — \\
+Esami provati a ogni divisione (mtry) & 2 & — \\
+Divisione dei nodi & combinazione lineare degli esami, coefficienti da regressione di Cox (1 iterazione di Newton-Raphson) & — \\
+Scelta del punto di divisione & log-rank su 5 punti a caso; fino a 3 tentativi; statistica minima 3.84 & — \\
+Dimensione dei nodi & per dividere: almeno 10 pazienti e 5 eventi; nodo terminale: almeno 5 pazienti e 1 evento & — \\
+Campionamento per albero & bootstrap, frazione 0.632 & — \\
+Trasformazioni & nessuna & log degli esami con |asimmetria| $>$ 1 nel training \\
+Legami tra tempi di evento & efron & efron \\
+Penalizzazione & nessuna & nessuna (massima verosimiglianza) \\
+Mancanti & mediana del training & mediana del training \\
+Pazienti / eventi & 355 / 92 & 355 / 92 \\
+Tempo & anni dalla prima visita (dalle date) & anni dalla prima visita (dalle date) \\
+Pacchetto R & aorsf 0.1.6 & survival 3.8.13 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize RSF (variante oblique): valori predefiniti di aorsf tranne il numero di alberi. Mancanti e trasformazioni stimati nel training di ogni fold.}
+\end{table}

@@ -1,0 +1,57 @@
+=====================================================================
+ANALISI:    2026-11-25_coorte355_tempo-date_h4_selezione-predittiva 
+Coorte:     coorte355, 355 pazienti, 92 eventi
+Regola:     RSF con i primi k esami (k = 1..8), AUC a 4 anni, CV 5 x 10; k = il piu' piccolo entro 1 ES (Nadeau-Bengio) dal massimo
+Data dell'esecuzione: 2026-12-11 15:06
+=====================================================================
+
+ k  esame_aggiunto auc_media     ds     es
+ 1             plt     0.767 0.0753 0.0391
+ 2             ggt     0.783 0.0730 0.0379
+ 3              gb     0.793 0.0688 0.0357
+ 4  gammaglobuline     0.800 0.0710 0.0369
+ 5 colesterolo_tot     0.788 0.0785 0.0408
+ 6              pt     0.790 0.0726 0.0377
+ 7      bilirubina     0.797 0.0732 0.0380
+ 8        albumina     0.794 0.0765 0.0398
+
+AUC massima 0.800 con k = 4; soglia (massimo - 1 ES) 0.763
+k scelto: 1 -> plt
+
+Stima onesta (procedura rifatta in ogni fold esterno):
+     metrica media      ds
+     c_index 0.722 0.06381
+         auc 0.763 0.07754
+       brier 0.114 0.01694
+ accuratezza 0.696 0.05603
+ sensibilita 0.668 0.16199
+ specificita 0.701 0.06976
+      soglia 0.150 0.00659
+
+Calibrazione della stima onesta:
+         indice valore
+             oe 1.0071
+       pendenza 0.6147
+            ici 0.0303
+            e50 0.0227
+            e90 0.0716
+ previsto_medio 0.1493
+   osservato_km 0.1503
+
+k scelto nei fold esterni:
+
+ 1  2  3  4 
+28 16  4  2 
+
+Insiemi di esami scelti nei fold esterni:
+
+                                   plt                                plt,ggt 
+                                    28                                     12 
+                                plt,gb                 plt,gammaglobuline,ggt 
+                                     3                                      1 
+                             plt,gb,pt        plt,ggt,albumina,gammaglobuline 
+                                     1                                      1 
+plt,ggt,colesterolo_tot,gammaglobuline                             plt,ggt,gb 
+                                     1                                      1 
+                            plt,ggt,pt                                 plt,pt 
+                                     1                                      1 

@@ -1,0 +1,30 @@
+% Richiede \usepackage{booktabs}
+\begin{table}[htbp]
+\centering
+\small
+\caption{RSF (variante oblique): combinazioni di iperparametri provate nel training dei 50 fold}
+\begin{tabular}{rrrr}
+\toprule
+Pazienti minimi nel nodo terminale & Esami provati (mtry) & Brier out-of-bag (training) & Fold in cui è scelta \\
+\midrule
+20 & 3 & 0.1025 & 46\% \\
+20 & 2 & 0.1029 & 16\% \\
+40 & 3 & 0.1031 & 14\% \\
+40 & 4 & 0.1032 & 12\% \\
+10 & 2 & 0.1036 & 6\% \\
+20 & 4 & 0.1035 & 4\% \\
+ 5 & 3 & 0.1061 & 2\% \\
+10 & 3 & 0.1041 & 0\% \\
+40 & 2 & 0.1045 & 0\% \\
+10 & 1 & 0.1049 & 0\% \\
+20 & 1 & 0.1054 & 0\% \\
+10 & 4 & 0.1054 & 0\% \\
+ 5 & 2 & 0.1055 & 0\% \\
+ 5 & 1 & 0.1061 & 0\% \\
+ 5 & 4 & 0.1071 & 0\% \\
+40 & 1 & 0.1083 & 0\% \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize Brier out-of-bag: media tra i fold (più basso è meglio). Fold in cui è scelta: frazione dei 50 fold in cui la combinazione ha il Brier più basso. Valori predefiniti di aorsf: 5 pazienti, mtry 2.}
+\end{table}

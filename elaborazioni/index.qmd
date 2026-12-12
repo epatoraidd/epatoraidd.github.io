@@ -1,0 +1,20 @@
+---
+title: "Elaborazioni"
+subtitle: "Ogni elaborazione è una pipeline completa: dati, coorte, feature, modello, risultati"
+listing:
+  contents: "*.qmd"
+  sort-ui: false
+  filter-ui: false
+  type: table
+  sort: "title"
+  fields: [title, sorgente, outcome, modello, stato]
+  field-display-names:
+    title: "Elaborazione"
+    sorgente: "Dataset"
+    outcome: "Outcome"
+    modello: "Modello"
+    stato: "Stato"
+---
+
+Ogni pagina descrive un'elaborazione dall'inizio alla fine: da quale dataset parte, come è
+selezionata la coorte, come sono scelte le feature, quale modello è usato e con quali risultati.

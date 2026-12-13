@@ -305,7 +305,7 @@ window.Quarto = {
 
 
 <div class="aggiornamento">
-<p>Ultimo aggiornamento: 12/12/2026, ore 18:27</p>
+<p>Ultimo aggiornamento: 13/12/2026, ore 01:50</p>
 </div>
 <section id="domanda" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="domanda">Domanda di ricerca</h2>
@@ -1336,136 +1336,6 @@ Scarica la tabella: <a href="../results/2026-11-25/tabelle/01-progressione-con-v
 </div>
 </div>
 </div>
-<section id="rsf-con-iperparametri-ottimizzati-analisi-di-sensibilità" class="level3">
-<h3 class="anchored" data-anchor-id="rsf-con-iperparametri-ottimizzati-analisi-di-sensibilità">RSF con iperparametri ottimizzati (analisi di sensibilità)</h3>
-<p>Nel training di ogni fold si provano 16 combinazioni (pazienti minimi nel nodo terminale 5, 10, 20 o 40; esami provati a ogni divisione da 1 a 4; il resto invariato) e si sceglie quella con il Brier a 4 anni più basso sulle previsioni out-of-bag del training. Il modello scelto è valutato sui pazienti di test degli stessi 50 fold. Il Cox non ha iperparametri da ottimizzare.</p>
-<div class="cell">
-<div class="cell-output-display">
-<p><strong>RSF (variante oblique): combinazioni di iperparametri provate nel training dei 50 fold</strong></p>
-<table class="caption-top table table-sm table-striped small">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 20%">
-<col style="width: 26%">
-<col style="width: 20%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: right;">Pazienti minimi nel nodo terminale</th>
-<th style="text-align: right;">Esami provati (mtry)</th>
-<th style="text-align: right;">Brier out-of-bag (training)</th>
-<th style="text-align: right;">Fold in cui è scelta</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: right;">20</td>
-<td style="text-align: right;">3</td>
-<td style="text-align: right;">0.1025</td>
-<td style="text-align: right;">46%</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">20</td>
-<td style="text-align: right;">2</td>
-<td style="text-align: right;">0.1029</td>
-<td style="text-align: right;">16%</td>
-</tr>
-<tr class="odd">
-<td style="text-align: right;">40</td>
-<td style="text-align: right;">3</td>
-<td style="text-align: right;">0.1031</td>
-<td style="text-align: right;">14%</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">40</td>
-<td style="text-align: right;">4</td>
-<td style="text-align: right;">0.1032</td>
-<td style="text-align: right;">12%</td>
-</tr>
-<tr class="odd">
-<td style="text-align: right;">10</td>
-<td style="text-align: right;">2</td>
-<td style="text-align: right;">0.1036</td>
-<td style="text-align: right;">6%</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">20</td>
-<td style="text-align: right;">4</td>
-<td style="text-align: right;">0.1035</td>
-<td style="text-align: right;">4%</td>
-</tr>
-<tr class="odd">
-<td style="text-align: right;">5</td>
-<td style="text-align: right;">3</td>
-<td style="text-align: right;">0.1061</td>
-<td style="text-align: right;">2%</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">10</td>
-<td style="text-align: right;">3</td>
-<td style="text-align: right;">0.1041</td>
-<td style="text-align: right;">0%</td>
-</tr>
-<tr class="odd">
-<td style="text-align: right;">40</td>
-<td style="text-align: right;">2</td>
-<td style="text-align: right;">0.1045</td>
-<td style="text-align: right;">0%</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">10</td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">0.1049</td>
-<td style="text-align: right;">0%</td>
-</tr>
-<tr class="odd">
-<td style="text-align: right;">20</td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">0.1054</td>
-<td style="text-align: right;">0%</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">10</td>
-<td style="text-align: right;">4</td>
-<td style="text-align: right;">0.1054</td>
-<td style="text-align: right;">0%</td>
-</tr>
-<tr class="odd">
-<td style="text-align: right;">5</td>
-<td style="text-align: right;">2</td>
-<td style="text-align: right;">0.1055</td>
-<td style="text-align: right;">0%</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">5</td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">0.1061</td>
-<td style="text-align: right;">0%</td>
-</tr>
-<tr class="odd">
-<td style="text-align: right;">5</td>
-<td style="text-align: right;">4</td>
-<td style="text-align: right;">0.1071</td>
-<td style="text-align: right;">0%</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">40</td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">0.1083</td>
-<td style="text-align: right;">0%</td>
-</tr>
-</tbody>
-</table>
-<div class="nota-tabella">
-Brier out-of-bag: media tra i fold (più basso è meglio). Fold in cui è scelta: frazione dei 50 fold in cui la combinazione ha il Brier più basso. Valori predefiniti di aorsf: 5 pazienti, mtry 2.
-</div>
-<div class="scarica">
-Scarica la tabella: <a href="../results/2026-11-25/tabelle/01-progressione-con-varici_ottimizzazione-orsf.docx" download="">Word</a> · <a href="../results/2026-11-25/tabelle/01-progressione-con-varici_ottimizzazione-orsf.tex" download="">LaTeX</a>
-</div>
-</div>
-</div>
-<p>Con gli iperparametri ottimizzati la RSF ha AUC a 4 anni 0.810 (valori predefiniti 0.806), Brier 0.105 (0.106) e pendenza di calibrazione 0.80 (0.77): miglioramento piccolo, il Cox resta davanti. Nella sezione 6 si riportano i valori predefiniti.</p>
-</section>
 </section>
 <section id="risultati" class="level2">
 <h2 class="anchored" data-anchor-id="risultati">6. Risultati</h2>

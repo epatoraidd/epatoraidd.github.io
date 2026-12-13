@@ -67,7 +67,7 @@ div.csl-indent {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-833914bd206c704f10e5cb78e54f8ba3.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-22a5ecaf7acc94482dd7809036cea04f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -305,7 +305,7 @@ window.Quarto = {
 
 
 <div class="aggiornamento">
-<p>Ultimo aggiornamento: 13/12/2026, ore 01:50</p>
+<p>Ultimo aggiornamento: 13/12/2026, ore 01:56</p>
 </div>
 <section id="domanda" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="domanda">Domanda di ricerca</h2>
@@ -1393,11 +1393,6 @@ Scarica la tabella: <a href="../results/2026-11-25/tabelle/01-progressione-con-v
 </div>
 </div>
 </div>
-<ul>
-<li>Con piastrine, GGT, globuli bianchi, gammaglobuline la RSF ha AUC a 4 anni 0.806 e il Cox 0.823. Sensibilità e specificità alla soglia del 15%: RSF 0.710 e 0.745, Cox 0.752 e 0.731.</li>
-<li>Stima onesta: rifacendo il LASSO-Cox (stessa regola) nel training di ogni fold, l’AUC scende a 0.780 (RSF) e 0.798 (Cox).</li>
-<li>Le differenze tra i due modelli sono minori della variabilità tra i fold.</li>
-</ul>
 <section id="terzili-di-rischio-a-4-anni" class="level3">
 <h3 class="anchored" data-anchor-id="terzili-di-rischio-a-4-anni">Terzili di rischio a 4 anni</h3>
 <p>In ogni fold i pazienti di test sono divisi in tre gruppi di rischio previsto (basso, medio, alto) con i limiti stimati nel training: 33° e 67° percentile del rischio previsto (per il Cox sul training stesso, per la RSF fuori dal campione bootstrap di ogni albero). Sensibilità e specificità (IPCW) per due regole: positivo = rischio alto; positivo = rischio medio o alto.</p>
@@ -1541,11 +1536,6 @@ Figura&nbsp;3: Incidenza cumulativa della prima complicanza (1 − Kaplan-Meier)
 </div>
 </div>
 </div>
-<ul>
-<li>Rischio alto: sensibilità 0.73 e specificità 0.73 con la RSF, 0.75 e 0.73 con il Cox.</li>
-<li>Rischio medio o alto: sensibilità 0.92 (RSF) e 0.95 (Cox), con specificità 0.35 e 0.37.</li>
-<li>Incidenza osservata a 4 anni dal terzile basso all’alto: 4%, 8%, 33% (RSF); 2%, 9%, 34% (Cox).</li>
-</ul>
 </section>
 <section id="calibrazione-a-4-anni" class="level3">
 <h3 class="anchored" data-anchor-id="calibrazione-a-4-anni">Calibrazione a 4 anni</h3>

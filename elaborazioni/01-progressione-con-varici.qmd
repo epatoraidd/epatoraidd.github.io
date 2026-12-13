@@ -199,27 +199,6 @@ tabella(tabella_iperparametri(DATASET, COORTE), TAB("iperparametri"),
                      "Mancanti e trasformazioni stimati nel training di ogni fold."))
 ```
 
-### RSF con iperparametri ottimizzati (analisi di sensibilità)
-
-Nel training di ogni fold si provano 16 combinazioni
-(pazienti minimi nel nodo terminale 5, 10, 20 o 40; esami provati a ogni divisione da 1 a 4; il resto
-invariato) e si sceglie quella con il Brier a 4 anni più basso sulle previsioni out-of-bag del training.
-Il modello scelto è valutato sui pazienti di test degli stessi 50 fold. Il Cox non ha iperparametri da
-ottimizzare.
-
-```{r}
-tabella(tabella_ottimizzazione(DATASET, COORTE), TAB("ottimizzazione-orsf"),
-        "RSF (variante oblique): combinazioni di iperparametri provate nel training dei 50 fold", align = "rrrr",
-        nota = paste("Brier out-of-bag: media tra i fold (più basso è meglio). Fold in cui è scelta: frazione dei",
-                     "50 fold in cui la combinazione ha il Brier più basso. Valori predefiniti di aorsf: 5 pazienti, mtry 2."))
-```
-
-Con gli iperparametri ottimizzati la RSF ha AUC a 4 anni `r valore_rsf(DATASET, COORTE, "orsf_ottimizzata", "auc")`
-(valori predefiniti `r valore_rsf(DATASET, COORTE, "orsf_modello", "auc")`), Brier
-`r valore_rsf(DATASET, COORTE, "orsf_ottimizzata", "brier")` (`r valore_rsf(DATASET, COORTE, "orsf_modello", "brier")`)
-e pendenza di calibrazione `r cal_v("orsf_ottimizzata", "pendenza")` (`r cal_v("orsf_modello", "pendenza")`):
-miglioramento piccolo, il Cox resta davanti. Nella sezione 6 si riportano i valori predefiniti.
-
 ## 6. Risultati {#risultati}
 
 Validazione incrociata a 5 fold ripetuta 10 volte (fold stratificati per evento, gli stessi per tutti i

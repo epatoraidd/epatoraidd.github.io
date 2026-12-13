@@ -225,8 +225,8 @@ calibrazione, pendenza 0.77). Si riporta qualunque sia il risultato.
 4. Il Cox non ha iperparametri: il confronto è leggermente a favore dell'ORSF ottimizzata, va detto nel testo.
 Risultato (2026-12-12): combinazione più scelta leaf_min_obs 20, mtry 3 (46% dei fold). ORSF ottimizzata AUC 0.810
 (predefinita 0.806), Brier 0.1051 (0.1061), pendenza di calibrazione 0.80 (0.77), ICI 0.028 (0.033). Cox: AUC 0.823,
-Brier 0.0989, pendenza 0.92. Miglioramento piccolo; il Cox resta davanti. Sezione 5 della pagina (sottosezione) e riga
-nella tabella delle prestazioni. Output `..._orsf_ottimizzazione.csv`.
+Brier 0.0989, pendenza 0.92. Miglioramento piccolo; il Cox resta davanti. Output `..._orsf_ottimizzazione.csv`.
+Tolta dalla pagina tutta la sottosezione (decisione dell'utente, 2026-12-13): i risultati restano nei CSV di results/.
 Curve di incidenza cumulativa per terzile (verde, giallo, rosso; 1 - KM, media puntuale sulle 10 ripetizioni dei pazienti
 di test; pazienti a rischio sotto il grafico): `..._terzili_km.csv`, `..._terzili_a_rischio.csv`, `grafico_km_terzili()`.
 

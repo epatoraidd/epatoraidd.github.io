@@ -147,9 +147,7 @@ tabella(tabella_importanza(DATASET, COORTE, "orsf_tutti"), TAB("importanza-orsf-
         "Importanza per permutazione dei 25 esami nella RSF (variante oblique) stimata su tutta la coorte", align = "rlrr",
         nota = paste("RSF, variante oblique (aorsf, 1000 alberi, parametri predefiniti). VIMP: di quanto cala il C-index fuori",
                      "dal campione (out-of-bag) quando i valori dell'esame vengono mescolati a caso tra i pazienti.",
-                     "Misura quanto il modello usa l'esame, non la direzione né la causalità dell'effetto.",
-                     "IC 95%: 100 sottocampioni con varianza jackknife (Ishwaran e Lu 2019), calcolato da noi perché",
-                     "aorsf non lo fornisce. In grassetto gli esami con IC tutto sopra zero."))
+                     "In grassetto gli esami con IC tutto sopra zero."))
 ```
 
 Con la RSF nella variante oblique [@jaeger2019], che divide i pazienti su combinazioni di esami, i primi quattro esami per

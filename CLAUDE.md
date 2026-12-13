@@ -195,6 +195,7 @@ della variabilità tra i fold. Funzione `rischio_orsf()` in modelli.R; modelli `
 
 ## Elaborazione 01: oblique RSF e Cox alla pari (decisione dell'utente, 2026-12-12)
 
+- Sezione 6 senza elenchi puntati (decisione dell'utente, 2026-12-13): solo testo di metodo, tabelle e grafici.
 - Sulla pagina solo 2 modelli (decisione dell'utente, 2026-12-12): "RSF (variante oblique)" (nome da usare, non
   "oblique RSF") e Cox, entrambi con i 4 esami, in tabelle, terzili, curve KM e calibrazione. Stima onesta e RSF
   ottimizzata solo come frasi nel testo. La RSF classica resta negli script e nei CSV. L'ORSF ha preso il posto della RSF DOPO aver visto i risultati:

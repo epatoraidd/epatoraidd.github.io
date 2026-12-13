@@ -214,17 +214,6 @@ tabella(tabella_metriche(DATASET, COORTE), TAB("metriche-cv"),
         nota = "Media ± DS tra i 50 fold. Brier: più basso è meglio.")
 ```
 
-- Con `r ESAMI_MODELLO` la RSF ha AUC a 4 anni `r valore_rsf(DATASET, COORTE, "orsf_modello", "auc")`
-  e il Cox `r valore_rsf(DATASET, COORTE, "cox_modello", "auc")`. Sensibilità e specificità alla soglia
-  del 15%: RSF `r valore_rsf(DATASET, COORTE, "orsf_modello", "sensibilita")` e
-  `r valore_rsf(DATASET, COORTE, "orsf_modello", "specificita")`, Cox
-  `r valore_rsf(DATASET, COORTE, "cox_modello", "sensibilita")` e
-  `r valore_rsf(DATASET, COORTE, "cox_modello", "specificita")`.
-- Stima onesta: rifacendo il LASSO-Cox (stessa regola) nel training di ogni fold, l'AUC scende a
-  `r valore_rsf(DATASET, COORTE, "orsf_annidata", "auc")` (RSF) e
-  `r valore_rsf(DATASET, COORTE, "cox_annidata", "auc")` (Cox).
-- Le differenze tra i due modelli sono minori della variabilità tra i fold.
-
 ### Terzili di rischio a 4 anni
 
 In ogni fold i pazienti di test sono divisi in tre gruppi di rischio previsto (basso, medio, alto) con i
@@ -254,22 +243,6 @@ tabella(tabella_terzili_gruppi(DATASET, COORTE), TAB("terzili-gruppi"),
 #| fig-height: 6
 grafico_km_terzili(DATASET, COORTE)
 ```
-
-```{r}
-TM <- leggi_rsf(DATASET, COORTE, "terzili_metriche"); TG <- leggi_rsf(DATASET, COORTE, "terzili_gruppi")
-tm_v <- function(m, r, k) sprintf("%.2f", TM$media[TM$modello == m & TM$regola == r & TM$metrica == k])
-tg_v <- function(m, t) sprintf("%.0f%%", 100 * TG$incidenza_km[TG$modello == m & TG$terzile == t])
-```
-
-- Rischio alto: sensibilità `r tm_v("orsf_modello", "alto", "sensibilita")` e specificità
-  `r tm_v("orsf_modello", "alto", "specificita")` con la RSF, `r tm_v("cox_modello", "alto", "sensibilita")`
-  e `r tm_v("cox_modello", "alto", "specificita")` con il Cox.
-- Rischio medio o alto: sensibilità `r tm_v("orsf_modello", "medio_alto", "sensibilita")` (RSF) e
-  `r tm_v("cox_modello", "medio_alto", "sensibilita")` (Cox), con specificità
-  `r tm_v("orsf_modello", "medio_alto", "specificita")` e `r tm_v("cox_modello", "medio_alto", "specificita")`.
-- Incidenza osservata a 4 anni dal terzile basso all'alto: `r tg_v("orsf_modello", 1)`,
-  `r tg_v("orsf_modello", 2)`, `r tg_v("orsf_modello", 3)` (RSF); `r tg_v("cox_modello", 1)`,
-  `r tg_v("cox_modello", 2)`, `r tg_v("cox_modello", 3)` (Cox).
 
 ### Calibrazione a 4 anni
 

@@ -6,7 +6,7 @@ Tempo:      tempo dalle date (corretto) (colonna tempo_date_anni)
 Metodo:     LASSO-Cox (glmnet 5.2, Breslow), 1000 sottocampioni da 182 pazienti, soglia 0.6
 Regola: penalita' piu' forte con almeno 4 esami con frequenza >= 0.60 -> lambda di riferimento 0.0832 (esami medi per sottocampione: 6.13)
 Esami selezionati: plt, gammaglobuline, colesterolo_tot, ggt 
-Data dell'esecuzione: 2026-12-15 07:43
+Data dell'esecuzione: 2026-12-15 10:58
 =====================================================================
 
  posto           esame frequenza_regione selezionato lambda_stabile

@@ -1,0 +1,13 @@
+"analisi","modello","terzile","pazienti","eventi","rischio_previsto","incidenza_km"
+"2026-12-14_coorte365_tempo-date_h4_cv5x10_almeno5_primi5","cox_annidata",1,122.7,8.8,0.0172359168960377,0.0106341260522529
+"2026-12-14_coorte365_tempo-date_h4_cv5x10_almeno5_primi5","cox_annidata",2,122.8,29,0.0529832634903871,0.0564711268288834
+"2026-12-14_coorte365_tempo-date_h4_cv5x10_almeno5_primi5","cox_annidata",3,119.5,66.2,0.21742434912114,0.233306830668306
+"2026-12-14_coorte365_tempo-date_h4_cv5x10_almeno5_primi5","cox_modello",1,121.8,7.8,0.0163300563102341,0.0114750002189239
+"2026-12-14_coorte365_tempo-date_h4_cv5x10_almeno5_primi5","cox_modello",2,122.2,25.4,0.0508196838872128,0.0434257129249273
+"2026-12-14_coorte365_tempo-date_h4_cv5x10_almeno5_primi5","cox_modello",3,121,70.8,0.220386802331969,0.242591041774844
+"2026-12-14_coorte365_tempo-date_h4_cv5x10_almeno5_primi5","orsf_annidata",1,118.4,9.4,0.0171736726518268,0.0135301780387294
+"2026-12-14_coorte365_tempo-date_h4_cv5x10_almeno5_primi5","orsf_annidata",2,125.5,29.2,0.0570101331045927,0.0522315808995978
+"2026-12-14_coorte365_tempo-date_h4_cv5x10_almeno5_primi5","orsf_annidata",3,121.1,65.4,0.245909176101032,0.23113166414192
+"2026-12-14_coorte365_tempo-date_h4_cv5x10_almeno5_primi5","orsf_modello",1,118.8,10.6,0.018143876929516,0.0168491242004817
+"2026-12-14_coorte365_tempo-date_h4_cv5x10_almeno5_primi5","orsf_modello",2,123.7,25,0.0591913675799951,0.0429490770996731
+"2026-12-14_coorte365_tempo-date_h4_cv5x10_almeno5_primi5","orsf_modello",3,122.5,68.4,0.241617664470193,0.234894532609155

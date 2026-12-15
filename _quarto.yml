@@ -45,6 +45,7 @@ website:
         contents:   # una riga per elaborazione; il nome nel menu' e' il title della pagina
           - elaborazioni/01-progressione-con-varici.qmd
           - elaborazioni/02-progressione-con-varici-ii.qmd
+          - elaborazioni/03-progressione-con-varici-iii.qmd
   page-footer:
     center: |
       <div class="loghi-footer"><img src="/immagini/LOGO-DIMED-nero.png" alt="DIMED"><img src="/immagini/logo-dip-mift-nero.png" alt="MIFT"></div>

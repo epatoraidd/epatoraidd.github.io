@@ -1,0 +1,186 @@
+=====================================================================
+ANALISI:    2026-12-14_coorte365_tempo-date_h4_cv5x10_almeno5_primi5 
+Coorte:     coorte365, 365 pazienti, 104 eventi, outcome con_varici
+Esami del modello (LASSO-Cox, almeno 5): plt,ggt,gammaglobuline,colesterolo_tot,alt; regola MB: plt; orizzonte 4 anni; CV 5 x 10
+Data dell'esecuzione: 2026-12-15 11:00
+=====================================================================
+
+          modello c_index   auc  brier accuratezza sensibilita specificita
+      rsf_modello   0.765 0.803 0.0786       0.663       0.795       0.648
+     rsf_annidata   0.759 0.800 0.0793       0.675       0.782       0.663
+           rsf_mb   0.717 0.755 0.0834       0.710       0.728       0.708
+        rsf_tutti   0.760 0.797 0.0802       0.668       0.829       0.650
+     orsf_modello   0.782 0.811 0.0775       0.704       0.792       0.694
+    orsf_annidata   0.767 0.803 0.0792       0.702       0.777       0.693
+          orsf_mb   0.735 0.781 0.0826       0.700       0.735       0.696
+       orsf_tutti   0.766 0.806 0.0802       0.656       0.865       0.633
+ orsf_ottimizzata   0.783 0.815 0.0780       0.711       0.781       0.703
+      cox_modello   0.795 0.828 0.0740       0.754       0.741       0.753
+     cox_annidata   0.771 0.809 0.0768       0.744       0.705       0.746
+           cox_mb   0.747 0.799 0.0821       0.677       0.772       0.667
+ soglia
+ 0.0992
+ 0.0992
+ 0.0992
+ 0.0992
+ 0.0992
+ 0.0992
+ 0.0992
+ 0.0992
+ 0.0992
+ 0.0992
+ 0.0992
+ 0.0992
+
+Calibrazione (previsioni fuori dal fold, media sulle ripetizioni):
+          modello valore.oe valore.pendenza valore.ici valore.e50 valore.e90
+     cox_annidata     1.046           0.938    0.00875    0.00754     0.0140
+      cox_modello     1.039           0.946    0.00978    0.00716     0.0151
+    orsf_annidata     0.929           0.910    0.01277    0.00666     0.0383
+     orsf_modello     0.927           0.947    0.01215    0.00587     0.0299
+ orsf_ottimizzata     0.955           0.968    0.00822    0.00399     0.0198
+     rsf_annidata     0.990           0.876    0.01260    0.01244     0.0256
+      rsf_modello     0.982           0.870    0.01530    0.01316     0.0309
+ valore.previsto_medio valore.osservato_km
+                0.0948              0.0992
+                0.0955              0.0992
+                0.1067              0.0992
+                0.1071              0.0992
+                0.1039              0.0992
+                0.1002              0.0992
+                0.1010              0.0992
+
+Terzili di rischio (limiti dal training): sensibilita' e specificita' sul test
+       modello     regola media.sensibilita media.specificita media.accuratezza
+  cox_annidata       alto             0.756             0.712             0.718
+   cox_modello       alto             0.800             0.711             0.721
+ orsf_annidata       alto             0.772             0.707             0.714
+  orsf_modello       alto             0.787             0.704             0.713
+  cox_annidata medio_alto             0.959             0.354             0.414
+   cox_modello medio_alto             0.959             0.353             0.413
+ orsf_annidata medio_alto             0.950             0.342             0.403
+  orsf_modello medio_alto             0.943             0.339             0.399
+ media.limite
+       0.0850
+       0.0832
+       0.1048
+       0.1047
+       0.0297
+       0.0283
+       0.0290
+       0.0300
+
+Terzili: pazienti, eventi, rischio previsto e incidenza osservata (KM) a H, media sulle ripetizioni
+       modello terzile pazienti eventi rischio_previsto incidenza_km
+  cox_annidata       1      123    8.8           0.0172       0.0106
+  cox_annidata       2      123   29.0           0.0530       0.0565
+  cox_annidata       3      120   66.2           0.2174       0.2333
+   cox_modello       1      122    7.8           0.0163       0.0115
+   cox_modello       2      122   25.4           0.0508       0.0434
+   cox_modello       3      121   70.8           0.2204       0.2426
+ orsf_annidata       1      118    9.4           0.0172       0.0135
+ orsf_annidata       2      126   29.2           0.0570       0.0522
+ orsf_annidata       3      121   65.4           0.2459       0.2311
+  orsf_modello       1      119   10.6           0.0181       0.0168
+  orsf_modello       2      124   25.0           0.0592       0.0429
+  orsf_modello       3      122   68.4           0.2416       0.2349
+
+Oblique RSF ottimizzata: Brier out-of-bag medio nel training e frazione dei fold in cui e' scelta
+ leaf_min_obs mtry brier_oob frazione_fold_scelta
+            5    1    0.0784                 0.00
+            5    2    0.0775                 0.10
+            5    3    0.0775                 0.12
+            5    4    0.0776                 0.10
+           10    1    0.0785                 0.00
+           10    2    0.0774                 0.00
+           10    3    0.0770                 0.12
+           10    4    0.0769                 0.28
+           20    1    0.0793                 0.00
+           20    2    0.0782                 0.00
+           20    3    0.0775                 0.04
+           20    4    0.0771                 0.24
+           40    1    0.0812                 0.00
+           40    2    0.0802                 0.00
+           40    3    0.0793                 0.00
+           40    4    0.0785                 0.00
+
+Selezione annidata: frazione dei fold in cui l'esame e' scelto
+           esame frazione_fold
+             plt          1.00
+  gammaglobuline          1.00
+             ggt          1.00
+ colesterolo_tot          0.64
+             alt          0.54
+              gb          0.30
+        albumina          0.26
+             ldl          0.10
+              gr          0.08
+              pt          0.04
+
+Numero di esami scelti per fold:
+
+ 5 
+50 
+
+Modelli finali (tutta la coorte), importanza per permutazione:
+      modello           esame      vimp ic_inferiore ic_superiore
+  rsf_modello             ggt  3.78e-02     4.61e-03      0.07109
+  rsf_modello  gammaglobuline  3.59e-02     3.73e-03      0.06809
+  rsf_modello             plt  3.53e-02    -5.04e-02      0.12101
+  rsf_modello colesterolo_tot  1.89e-02    -1.02e-03      0.03878
+  rsf_modello             alt  2.11e-03    -8.02e-03      0.01225
+    rsf_tutti  gammaglobuline  2.32e-02     4.21e-03      0.04224
+    rsf_tutti             plt  1.65e-02    -2.31e-02      0.05616
+    rsf_tutti             ggt  1.40e-02     5.00e-04      0.02754
+    rsf_tutti             ldl  1.38e-02     3.05e-03      0.02455
+    rsf_tutti colesterolo_tot  8.84e-03    -7.89e-04      0.01847
+    rsf_tutti             inr  4.18e-03    -3.19e-03      0.01156
+    rsf_tutti        albumina  4.06e-03    -5.44e-03      0.01356
+    rsf_tutti              pt  2.76e-03    -4.36e-03      0.00987
+    rsf_tutti             alt  1.94e-03    -1.43e-03      0.00531
+    rsf_tutti        glicemia  1.80e-03    -4.65e-03      0.00825
+    rsf_tutti        potassio  1.21e-03    -1.81e-03      0.00424
+    rsf_tutti              gb  1.05e-03    -2.20e-02      0.02413
+    rsf_tutti             hdl  1.04e-03    -2.27e-03      0.00435
+    rsf_tutti      neutrofili  7.08e-04    -2.12e-03      0.00354
+    rsf_tutti              hb  6.98e-04    -8.37e-03      0.00977
+    rsf_tutti             ast  6.75e-04    -1.45e-03      0.00280
+    rsf_tutti      bilirubina  5.07e-04    -4.13e-03      0.00515
+    rsf_tutti             alp  4.18e-04    -1.46e-03      0.00229
+    rsf_tutti           sodio  3.02e-04    -4.71e-03      0.00531
+    rsf_tutti              gr  1.68e-04    -5.15e-03      0.00549
+    rsf_tutti             mcv  9.94e-05    -1.73e-03      0.00192
+    rsf_tutti proteine_totali -2.06e-05    -4.83e-03      0.00479
+    rsf_tutti       linfociti -6.89e-05    -2.48e-03      0.00234
+    rsf_tutti    trigliceridi -1.01e-03    -3.24e-03      0.00122
+    rsf_tutti      creatinina -1.43e-03    -8.14e-03      0.00527
+ orsf_modello             plt  6.75e-02     2.96e-02      0.10541
+ orsf_modello             ggt  4.11e-02     7.43e-03      0.07483
+ orsf_modello colesterolo_tot  3.65e-02     7.86e-03      0.06514
+ orsf_modello  gammaglobuline  3.54e-02     5.03e-03      0.06572
+ orsf_modello             alt  1.95e-02     3.81e-03      0.03510
+   orsf_tutti             plt  1.89e-02     4.56e-03      0.03318
+   orsf_tutti  gammaglobuline  1.61e-02     3.82e-03      0.02837
+   orsf_tutti             ggt  1.34e-02     6.53e-04      0.02624
+   orsf_tutti colesterolo_tot  1.26e-02     3.07e-03      0.02223
+   orsf_tutti              gb  1.20e-02     6.41e-04      0.02342
+   orsf_tutti             ldl  1.01e-02     2.01e-03      0.01810
+   orsf_tutti              pt  8.56e-03     5.11e-04      0.01661
+   orsf_tutti             alt  6.98e-03     6.78e-04      0.01328
+   orsf_tutti        albumina  6.69e-03    -2.87e-03      0.01626
+   orsf_tutti              gr  6.65e-03    -3.63e-05      0.01335
+   orsf_tutti        glicemia  3.28e-03    -2.82e-03      0.00937
+   orsf_tutti           sodio  2.49e-03    -2.92e-03      0.00790
+   orsf_tutti      bilirubina  2.37e-03    -2.88e-03      0.00762
+   orsf_tutti             ast  2.31e-03    -1.09e-03      0.00571
+   orsf_tutti              hb  1.67e-03    -5.48e-03      0.00883
+   orsf_tutti    trigliceridi  1.33e-03    -2.29e-03      0.00494
+   orsf_tutti             inr  4.36e-04    -5.62e-03      0.00649
+   orsf_tutti             hdl  9.33e-06    -4.65e-03      0.00467
+   orsf_tutti             alp -2.54e-04    -2.84e-03      0.00233
+   orsf_tutti      creatinina -7.38e-04    -3.66e-03      0.00218
+   orsf_tutti       linfociti -7.53e-04    -3.85e-03      0.00234
+   orsf_tutti proteine_totali -7.82e-04    -3.52e-03      0.00196
+   orsf_tutti      neutrofili -9.29e-04    -3.64e-03      0.00178
+   orsf_tutti        potassio -9.94e-04    -3.44e-03      0.00145
+   orsf_tutti             mcv -1.08e-03    -3.73e-03      0.00156

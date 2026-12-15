@@ -305,7 +305,10 @@ NOMI_MODELLI <- c(rsf_modello = "RSF, 4 esami",
 # pari, solo con i 4 esami; stima onesta e versione ottimizzata citate nel testo
 MODELLI_PAGINA <- c("orsf_modello", "cox_modello")
 
-leggi_rsf <- function(dataset, coorte, tipo, variante = "tempo-date_h4_cv5x10")
+# Variante dei file di R/rsf.R letti dalle pagine; un'elaborazione con un'altra regola la cambia dopo
+# source() (es. elaborazione 03: "tempo-date_h4_cv5x10_almeno5_primi5")
+VARIANTE_RSF <- "tempo-date_h4_cv5x10"
+leggi_rsf <- function(dataset, coorte, tipo, variante = VARIANTE_RSF)
   read.csv(file.path("results", dataset, "rsf", sprintf("%s_%s_%s.csv", coorte, variante, tipo)),
            stringsAsFactors = FALSE)
 

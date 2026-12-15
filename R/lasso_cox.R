@@ -25,9 +25,12 @@ source("R/funzioni/comuni.R")
 
 arg <- leggi_argomenti(list(dataset = "2026-11-25", coorte = "coorte355", B = 1000,
                             tempo = "tempo_date_anni", soglia = 0.6, pfer = 1,
-                            regola = "mb", min_esami = 4))
+                            regola = "mb", min_esami = 4, max_esami = 0))
 if (!arg$regola %in% c("mb", "almeno_k")) stop("regola non valida: ", arg$regola)
 SUFFISSO <- if (arg$regola == "almeno_k") sprintf("_almeno%d", arg$min_esami) else ""
+# max_esami > 0: al massimo max_esami esami, i primi per frequenza (file con il suffisso _primi<max_esami>)
+if (arg$regola == "almeno_k" && arg$max_esami > 0) SUFFISSO <- sprintf("%s_primi%d", SUFFISSO, arg$max_esami)
+MAX_ESAMI <- if (arg$max_esami > 0) arg$max_esami else Inf
 NOMI_TEMPO <- c(tempo_date_anni   = "tempo dalle date (corretto)",
                 oss_ultima_visita = "Anni di Osservazione, ultima visita",
                 oss_prima_visita  = "Anni di Osservazione, prima visita")
@@ -57,7 +60,7 @@ SOGLIA <- arg$soglia
 
 # ---- 3. stability selection: LASSO-Cox (alpha = 1, Breslow) su 40 penalita' --------------
 st  <- stability_lasso(X, dat[[arg$tempo]], dat$evento, sub, soglia = SOGLIA, pfer = arg$pfer,
-                       regola = arg$regola, min_esami = arg$min_esami)
+                       regola = arg$regola, min_esami = arg$min_esami, max_esami = MAX_ESAMI)
 freq <- st$freq; lam <- st$lambda
 
 # ---- 4. tabella per tutti i 25 esami -------------------------------------------------------

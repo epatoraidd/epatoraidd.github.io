@@ -1,0 +1,17 @@
+"analisi","leaf_min_obs","mtry","brier_oob","frazione_fold_scelta"
+"2026-12-14_coorte365_tempo-date_h4_cv5x10_almeno5_primi5",5,1,0.0783665728458099,0
+"2026-12-14_coorte365_tempo-date_h4_cv5x10_almeno5_primi5",5,2,0.0775165747268729,0.1
+"2026-12-14_coorte365_tempo-date_h4_cv5x10_almeno5_primi5",5,3,0.0775091028392299,0.12
+"2026-12-14_coorte365_tempo-date_h4_cv5x10_almeno5_primi5",5,4,0.0775690071648188,0.1
+"2026-12-14_coorte365_tempo-date_h4_cv5x10_almeno5_primi5",10,1,0.0785330980137701,0
+"2026-12-14_coorte365_tempo-date_h4_cv5x10_almeno5_primi5",10,2,0.0774458265529513,0
+"2026-12-14_coorte365_tempo-date_h4_cv5x10_almeno5_primi5",10,3,0.0769855143544786,0.12
+"2026-12-14_coorte365_tempo-date_h4_cv5x10_almeno5_primi5",10,4,0.0768706084433692,0.28
+"2026-12-14_coorte365_tempo-date_h4_cv5x10_almeno5_primi5",20,1,0.0792728660435807,0
+"2026-12-14_coorte365_tempo-date_h4_cv5x10_almeno5_primi5",20,2,0.0781632013178166,0
+"2026-12-14_coorte365_tempo-date_h4_cv5x10_almeno5_primi5",20,3,0.0775056054066098,0.04
+"2026-12-14_coorte365_tempo-date_h4_cv5x10_almeno5_primi5",20,4,0.0771351330169,0.24
+"2026-12-14_coorte365_tempo-date_h4_cv5x10_almeno5_primi5",40,1,0.0812243233090364,0
+"2026-12-14_coorte365_tempo-date_h4_cv5x10_almeno5_primi5",40,2,0.0801716187281784,0
+"2026-12-14_coorte365_tempo-date_h4_cv5x10_almeno5_primi5",40,3,0.0792570743481662,0
+"2026-12-14_coorte365_tempo-date_h4_cv5x10_almeno5_primi5",40,4,0.0785431371184497,0

@@ -41,7 +41,7 @@ source("R/funzioni/modelli.R")
 
 arg <- leggi_argomenti(list(dataset = "2026-11-25", coorte = "coorte355",
                             orizzonte = 4, fold = 5, ripetizioni = 10, ntree = 1000, nodesize = 15,
-                            nsplit = 10, B_annidata = 1000, B_vimp = 100, soglia = 0.6, min_esami = 4, seme = 42, core = 10))
+                            nsplit = 10, B_annidata = 1000, B_vimp = 100, soglia = 0.6, min_esami = 4, max_esami = 0, seme = 42, core = 10))
 H <- arg$orizzonte
 imposta_modelli(H, arg$ntree, arg$nodesize, arg$nsplit)
 
@@ -54,9 +54,13 @@ leggi_sel <- function(suffisso) {
   if (!file.exists(f)) stop("Lanciare prima R/lasso_cox.R: manca ", f)
   x <- read.csv(f, stringsAsFactors = FALSE); x$esame[x$selezionato == "si"]
 }
-INSIEMI <- list(modello = leggi_sel(sprintf("_almeno%d", arg$min_esami)), mb = leggi_sel(""), tutti = ESAMI)
+# max_esami > 0 (elaborazione 03): al massimo max_esami esami, i primi per frequenza, anche nella selezione annidata.
+# Con regola diversa da quella dei 4 esami i file hanno un nome a parte, per non sovrascrivere l'analisi principale.
+SUFF_REGOLA <- sprintf("_almeno%d%s", arg$min_esami, if (arg$max_esami > 0) sprintf("_primi%d", arg$max_esami) else "")
+MAX_ESAMI <- if (arg$max_esami > 0) arg$max_esami else Inf
+INSIEMI <- list(modello = leggi_sel(SUFF_REGOLA), mb = leggi_sel(""), tutti = ESAMI)
 stopifnot(length(INSIEMI$modello) > 0, all(unlist(INSIEMI) %in% ESAMI))
-VARIANTE <- sprintf("tempo-date_h%g_cv%dx%d", H, arg$fold, arg$ripetizioni)
+VARIANTE <- sprintf("tempo-date_h%g_cv%dx%d%s", H, arg$fold, arg$ripetizioni, if (SUFF_REGOLA == "_almeno4") "" else SUFF_REGOLA)
 ANALISI  <- sprintf("%s_%s_%s", est$id, arg$coorte, VARIANTE)
 radice   <- file.path(cartella_risultati(est, "rsf"), sprintf("%s_%s_", arg$coorte, VARIANTE))
 
@@ -73,7 +77,7 @@ uno_fold <- function(k) {
   # selezione annidata: LASSO-Cox (regola del modello) sul solo training
   sub <- sottocampioni(nrow(tr), arg$B_annidata, seme)
   sel <- stability_lasso(matrice_standardizzata(tr), tr$tempo, tr$evento, sub, soglia = arg$soglia,
-                         regola = "almeno_k", min_esami = arg$min_esami)$selezionati
+                         regola = "almeno_k", min_esami = arg$min_esami, max_esami = MAX_ESAMI)$selezionati
   soglia <- soglia_km(tr)
   ott <- ottimizza_orsf(tr, INSIEMI$modello, seme)      # analisi di sensibilita' (vedi CLAUDE.md)
   rischi <- list(rsf_modello = rischio_rsf(tr, te, INSIEMI$modello, seme),

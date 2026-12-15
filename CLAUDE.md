@@ -249,6 +249,17 @@ se non esiste. Verificato su 2026-11-25 (`verifica=coorte355`): identica (pazien
   soglia KM circa 10%. Curva: oltre 4 esami l'AUC sale (ORSF 0.821 con 8). Testi della pagina calcolati dai results.
 - Pubblicata il 2026-12-15 su richiesta dell'utente senza revisione preventiva.
 
+## Elaborazione 03: 5 esami (decisione dell'utente, 2026-12-15, dopo aver visto la 02)
+
+- Motivo dichiarato: far entrare i globuli bianchi. Con `regola=almeno_k min_esami=5` superano la soglia 6 esami (ALT 0.703
+  e GB 0.616 alla stessa lambda 0.0616); l'utente ha scelto i primi 5 per frequenza: plt, ggt, gammaglobuline,
+  colesterolo tot, ALT (GB fuori). Opzione `max_esami` in `stability_lasso()`, `lasso_cox.R` e `rsf.R` (anche nella
+  selezione annidata); file con suffisso `_almeno5_primi5` (rsf: variante `tempo-date_h4_cv5x10_almeno5_primi5`).
+  La pagina imposta `VARIANTE_RSF` (pagine.R) e cambia le etichette "4 esami" -> "5 esami".
+- Risultati: Cox AUC 0.828 (onesta 0.809), ORSF 0.811 (onesta 0.803); pendenza Cox 0.95, ORSF 0.95.
+- Confronto esplorativo NON sul sito (2026-12-15, stessi 50 fold): PLT+GGT+gamma +GB dà AUC più alta di +colesterolo
+  in entrambi i dataset e modelli (dicembre Cox 0.826 vs 0.806), differenza circa 1 ES.
+
 ## Regole metodologiche
 
 - Selezione, Cox e RSF sempre sulla stessa coorte e con lo stesso outcome.

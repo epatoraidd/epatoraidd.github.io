@@ -89,7 +89,10 @@ cartella_risultati <- function(est, area) {
 # regola = "almeno_k" (regola dell'analisi preliminare, 25/11/2026): lambda di riferimento = la penalita'
 # piu' forte con almeno min_esami esami con frequenza >= soglia; selezionati gli esami con frequenza >= soglia
 # a quella penalita' (frequenza_regione = frequenza alla lambda di riferimento, lambda_confine = lambda di riferimento).
-stability_lasso <- function(X, tempo, evento, sub, soglia = 0.6, pfer = 1, regola = "mb", min_esami = 4) {
+# max_esami (solo regola almeno_k): se piu' esami superano la soglia alla lambda di riferimento, si tengono i
+# primi max_esami per frequenza (elaborazione 03, decisione dell'utente 2026-12-15). Inf = nessun limite.
+stability_lasso <- function(X, tempo, evento, sub, soglia = 0.6, pfer = 1, regola = "mb", min_esami = 4,
+                            max_esami = Inf) {
   y <- survival::Surv(pmax(tempo, 1e-3), evento)
   ties <- if (packageVersion("glmnet") >= "5.0") list(cox.ties = "breslow") else list()
   lam <- do.call(glmnet::glmnet, c(list(x = X, y = y, family = "cox", alpha = 1, nlambda = 40,
@@ -110,7 +113,9 @@ stability_lasso <- function(X, tempo, evento, sub, soglia = 0.6, pfer = 1, regol
     jref <- which(colSums(freq >= soglia) >= min_esami)[1]
     if (is.na(jref)) jref <- ncol(freq)
     f_rif <- freq[, jref]
-    return(list(selezionati = names(which(f_rif >= soglia)), frequenza_regione = f_rif, freq = freq, lambda = lam,
+    sel <- names(which(f_rif >= soglia))
+    if (is.finite(max_esami)) sel <- sel[sel %in% names(head(sort(f_rif[sel], decreasing = TRUE), max_esami))]
+    return(list(selezionati = sel, frequenza_regione = f_rif, freq = freq, lambda = lam,
                 regione = seq_along(lam) <= jref, q = q, q_max = NA, lambda_confine = lam[jref]))
   }
   q_max <- sqrt(pfer * (2 * soglia - 1) * ncol(X))

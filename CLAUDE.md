@@ -260,6 +260,13 @@ se non esiste. Verificato su 2026-11-25 (`verifica=coorte355`): identica (pazien
 - Confronto esplorativo NON sul sito (2026-12-15, stessi 50 fold): PLT+GGT+gamma +GB dà AUC più alta di +colesterolo
   in entrambi i dataset e modelli (dicembre Cox 0.826 vs 0.806), differenza circa 1 ES.
 
+## Elaborazione 04: almeno 5 esami, globuli bianchi inclusi (decisione dell'utente, 2026-12-15, dopo la 03)
+
+- `regola=almeno_k min_esami=5` senza limite: 6 esami (plt, ggt, gammaglobuline, colesterolo tot, ALT, GB); EPV 104/6 = 17.3
+  dichiarato. File con suffisso `_almeno5` (rsf: variante `tempo-date_h4_cv5x10_almeno5`); nella pagina KM = esami del modello.
+- Risultati: Cox AUC 0.832 (onesta 0.812), ORSF 0.814 (onesta 0.804); pendenza 0.93 entrambi. Rispetto alla 03 (+GB): +0.003
+  a +0.004, dentro la variabilità.
+
 ## Regole metodologiche
 
 - Selezione, Cox e RSF sempre sulla stessa coorte e con lo stesso outcome.

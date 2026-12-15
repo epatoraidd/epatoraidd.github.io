@@ -231,6 +231,24 @@ Tolta dalla pagina tutta la sottosezione (decisione dell'utente, 2026-12-13): i 
 Curve di incidenza cumulativa per terzile (verde, giallo, rosso; 1 - KM, media puntuale sulle 10 ripetizioni dei pazienti
 di test; pazienti a rischio sotto il grafico): `..._terzili_km.csv`, `..._terzili_a_rischio.csv`, `grafico_km_terzili()`.
 
+## Costruzione della coorte (R/costruisci_coorte.R, 2026-12-15)
+
+Lo script Python delle coorti non è mai stato importato: la coorte con varici è stata riscritta in R.
+`Rscript R/costruisci_coorte.R <id> file=<excel>` scrive `data/<id>/coorte<N>_con_followup.csv`, i sottocampioni
+B200/B1000 (`python/sottocampioni.py`: `default_rng(42).choice(n, n//2, replace=False) + 1`) e `sorgenti/<id>.yml`
+se non esiste. Verificato su 2026-11-25 (`verifica=coorte355`): identica (pazienti, eventi, esami, tempi, anni oss.).
+
+## Dataset 2026-12-14 ed elaborazione 02 (2026-12-15)
+
+- Excel `data/raw/2026-12-14/Database epato 14.12.2026.xlsx`: 451 pazienti, 1820 visite; manca "Anni di Osservazione"
+  (colonne `oss_*` vuote: `lasso_sensibilita.R` non applicabile). Visite più vecchie (dal 2005): follow-up mediano 7.03 anni.
+- Coorte 365: 365 pazienti, 104 eventi (esclusi 38, 45, 3, 0).
+- Elaborazione 02 "RSF per progressione malattia epatica, con varici (II)": stesse analisi della 01, 4 esami a priori
+  (EPV 104/4 = 26; con EPV 20 sarebbero 5). LASSO almeno 4: plt 0.992, ggt 0.874, gammaglobuline 0.853, colesterolo tot 0.625
+  (gb esce, 0.481). Regola MB: solo plt. CV a 4 anni: Cox AUC 0.806 (onesta 0.794), ORSF 0.781 (onesta 0.782);
+  soglia KM circa 10%. Curva: oltre 4 esami l'AUC sale (ORSF 0.821 con 8). Testi della pagina calcolati dai results.
+- Pubblicata il 2026-12-15 su richiesta dell'utente senza revisione preventiva.
+
 ## Regole metodologiche
 
 - Selezione, Cox e RSF sempre sulla stessa coorte e con lo stesso outcome.

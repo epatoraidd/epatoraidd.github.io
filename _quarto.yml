@@ -38,11 +38,13 @@ website:
       - section: "Dataset"
         href: sorgenti/index.qmd
         contents:   # una riga per dataset, la piu' recente in alto
+          - sorgenti/2026-12-14.qmd
           - sorgenti/2026-11-25.qmd
       - section: "Elaborazioni"
         href: elaborazioni/index.qmd
         contents:   # una riga per elaborazione; il nome nel menu' e' il title della pagina
           - elaborazioni/01-progressione-con-varici.qmd
+          - elaborazioni/02-progressione-con-varici-ii.qmd
   page-footer:
     center: |
       <div class="loghi-footer"><img src="/immagini/LOGO-DIMED-nero.png" alt="DIMED"><img src="/immagini/logo-dip-mift-nero.png" alt="MIFT"></div>

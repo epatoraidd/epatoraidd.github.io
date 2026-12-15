@@ -1,0 +1,29 @@
+# Dataset 2026-12-14: scheda scritta da R/costruisci_coorte.R
+id: '2026-12-14'
+descrizione: Dataset del 14/12/2026
+file_excel: Database epato 14.12.2026.xlsx
+pazienti: 451
+visite: 1820
+coorti:
+  coorte365:
+    descrizione: >-
+      Stessi criteri e stesso outcome della coorte 355 del dataset 2026-11-25.
+      Esclusi al baseline: ascite, encefalopatia, sanguinamento GI o HCC (38), varici (45),
+      scompenso in atto (3); una sola visita (0).
+    file: coorte365_con_followup.csv
+    pazienti: 365
+    eventi: 104
+    outcome: con_varici
+    selezione:
+      - motivo: ascite, encefalopatia, sanguinamento GI o HCC al baseline
+        esclusi: 38
+      - motivo: varici al baseline
+        esclusi: 45
+      - motivo: scompenso in atto al baseline
+        esclusi: 3
+      - motivo: una sola visita (nessun follow-up)
+        esclusi: 0
+    sottocampioni:
+      '200': coorte365_sottocampioni_B200.csv
+      '1000': coorte365_sottocampioni_B1000.csv
+

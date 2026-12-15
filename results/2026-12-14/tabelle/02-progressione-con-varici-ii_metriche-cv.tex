@@ -1,0 +1,16 @@
+% Richiede \usepackage{booktabs}
+\begin{table}[htbp]
+\centering
+\small
+\caption{Prestazioni a 4 anni in validazione incrociata (5 fold $\times$ 10 ripetizioni)}
+\begin{tabular}{lrrrrrr}
+\toprule
+Modello & Accuratezza & Sensibilità & Specificità & AUC a 4 anni & C-index & Brier a 4 anni \\
+\midrule
+RSF (variante oblique), 4 esami & 0.665 $\pm$ 0.056 & 0.689 $\pm$ 0.184 & 0.661 $\pm$ 0.060 & 0.781 $\pm$ 0.089 & 0.758 $\pm$ 0.061 & 0.080 $\pm$ 0.020 \\
+Cox, 4 esami & 0.729 $\pm$ 0.050 & 0.688 $\pm$ 0.191 & 0.731 $\pm$ 0.053 & 0.806 $\pm$ 0.073 & 0.776 $\pm$ 0.050 & 0.077 $\pm$ 0.020 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize Media $\pm$ DS tra i 50 fold. Brier: più basso è meglio.}
+\end{table}

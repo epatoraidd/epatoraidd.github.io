@@ -1,0 +1,8 @@
+"analisi","modello","metrica","media","ds"
+"2026-12-14_coorte365_tempo-date_h4_selezione-predittiva","rsf_predittiva","c_index",0.72357641791019,0.0577163714490991
+"2026-12-14_coorte365_tempo-date_h4_selezione-predittiva","rsf_predittiva","auc",0.752924325854516,0.09067412271361
+"2026-12-14_coorte365_tempo-date_h4_selezione-predittiva","rsf_predittiva","brier",0.0832255219704849,0.01947029655164
+"2026-12-14_coorte365_tempo-date_h4_selezione-predittiva","rsf_predittiva","accuratezza",0.669101549643914,0.0626237917643219
+"2026-12-14_coorte365_tempo-date_h4_selezione-predittiva","rsf_predittiva","sensibilita",0.721155802356392,0.177889046346439
+"2026-12-14_coorte365_tempo-date_h4_selezione-predittiva","rsf_predittiva","specificita",0.663491072230387,0.0733664620510349
+"2026-12-14_coorte365_tempo-date_h4_selezione-predittiva","rsf_predittiva","soglia",0.0991783134136199,0.00713528738423388

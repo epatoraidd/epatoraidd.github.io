@@ -118,7 +118,7 @@ word_descrittiva <- function(dataset, variante = "pulita") {
   t <- leggi_descrittiva(dataset, variante)
   radice <- file.path("results", dataset, "descrittiva",
                       sprintf("esami_27_tutte-le-visite_%s", variante))
-  md <- c(sprintf("**Esami ematochimici su tutte le visite (%d) del dataset %s**", t$validi[1] + t$mancanti[1], datasete),
+  md <- c(sprintf("**Esami ematochimici su tutte le visite (%d) del dataset %s**", t$validi[1] + t$mancanti[1], dataset),
           "", as.character(kable(tabella_descrittiva(dataset, variante), row.names = FALSE, align = "llrrrrrrr")), "",
           paste0("In grassetto il riassunto da riportare: media ± DS se |asimmetria| ≤ 1, altrimenti mediana [Q1–Q3]. ",
                  if (variante == "pulita") "Valori fuori dai limiti di plausibilità trattati come mancanti. " else "",

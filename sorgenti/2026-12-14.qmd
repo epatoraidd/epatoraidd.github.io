@@ -1,0 +1,42 @@
+---
+title: "Dataset 14 dicembre 2026"
+subtitle: "451 pazienti, 1820 visite"
+---
+
+```{r}
+source("R/funzioni/pagine.R")
+DATASET <- "2026-12-14"
+est <- yaml::read_yaml(file.path("sorgenti", paste0(DATASET, ".yml")))
+```
+
+## Il file
+
+- Dataset del `r format(as.Date(DATASET), "%d/%m/%Y")`: `r est$pazienti` pazienti,
+  `r est$visite` visite (una riga per visita).
+- Il file Excel originale contiene dati identificativi e resta fuori dal sito e dal repository.
+
+## Coorti costruite da questo dataset
+
+```{r}
+#| results: asis
+for (k in names(est$coorti)) cat(sprintf("- **%s** (%d pazienti, %d eventi): %s\n", k,
+                                         est$coorti[[k]]$pazienti, est$coorti[[k]]$eventi,
+                                         est$coorti[[k]]$descrizione))
+```
+
+## Esami ematochimici su tutte le visite
+
+Tutte le `r est$visite` visite, senza selezione di pazienti. Valori fuori dai limiti di
+plausibilità trattati come mancanti.
+
+```{r}
+# Word e LaTeX (versione in inglese per il paper) li scrive R/descrittiva_esami.R
+tabella(tabella_descrittiva(DATASET),
+        file.path("results", DATASET, "descrittiva", "esami_27_tutte-le-visite_pulita"),
+        sprintf("Esami ematochimici su tutte le visite del dataset del %s",
+                format(as.Date(DATASET), "%d/%m/%Y")),
+        align = "llrrrrrrr", scrivi = FALSE,
+        nota = paste("In grassetto il riassunto da riportare: media ± DS se |asimmetria| ≤ 1,",
+                     "altrimenti mediana [Q1–Q3]. † Esame non incluso nella selezione LASSO-Cox."))
+```
+

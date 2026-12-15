@@ -4,7 +4,7 @@
     "href": "elaborazioni/index.html",
     "title": "Elaborazioni",
     "section": "",
-    "text": "Ultimo aggiornamento: 12/12/2026, ore 18:20\n\nOgni pagina descrive un’elaborazione dall’inizio alla fine: da quale dataset parte, come è selezionata la coorte, come sono scelte le feature, quale modello è usato e con quali risultati.\n\n\n\n\n\n\n\n\n\n\nElaborazione\n\n\n\nDataset\n\n\n\nOutcome\n\n\n\nModello\n\n\n\nStato\n\n\n\n\n\n\n\n\nRSF per progressione malattia epatica, con varici\n\n\nDataset del 25 novembre 2026\n\n\nPrima complicanza epatica: ascite, encefalopatia, sanguinamento GI, HCC o varici\n\n\nRandom Survival Forest (variante oblique) e Cox\n\n\nCompleta (risultati preliminari)\n\n\n\n\n\n\nRSF per progressione malattia epatica, con varici (II)\n\n\nDataset del 14 dicembre 2026\n\n\nPrima complicanza epatica: ascite, encefalopatia, sanguinamento GI, HCC o varici\n\n\nRandom Survival Forest (variante oblique) e Cox\n\n\nCompleta (risultati preliminari)\n\n\n\n\n\n\nRSF per progressione malattia epatica, con varici (III)\n\n\nDataset del 14 dicembre 2026\n\n\nPrima complicanza epatica: ascite, encefalopatia, sanguinamento GI, HCC o varici\n\n\nRandom Survival Forest (variante oblique) e Cox\n\n\nCompleta (risultati preliminari)\n\n\n\n\n\n\nRSF per progressione malattia epatica, con varici (IV)\n\n\nDataset del 14 dicembre 2026\n\n\nPrima complicanza epatica: ascite, encefalopatia, sanguinamento GI, HCC o varici\n\n\nRandom Survival Forest (variante oblique) e Cox\n\n\nCompleta (risultati preliminari)\n\n\n\n\n\n\nNessun risultato",
+    "text": "Ultimo aggiornamento: 15/12/2026, ore 14:51\n\nOgni pagina descrive un’elaborazione dall’inizio alla fine: da quale dataset parte, come è selezionata la coorte, come sono scelte le feature, quale modello è usato e con quali risultati.\n\n\n\n\n\n\n\n\n\n\nElaborazione\n\n\n\nDataset\n\n\n\nOutcome\n\n\n\nModello\n\n\n\nNumero di feature\n\n\n\nStato\n\n\n\n\n\n\n\n\nRSF per progressione malattia epatica, con varici\n\n\nDataset del 25 novembre 2026\n\n\nPrima complicanza epatica: ascite, encefalopatia, sanguinamento GI, HCC o varici\n\n\nRandom Survival Forest (variante oblique) e Cox\n\n\n4\n\n\nCompleta (risultati preliminari)\n\n\n\n\n\n\nRSF per progressione malattia epatica, con varici (II)\n\n\nDataset del 14 dicembre 2026\n\n\nPrima complicanza epatica: ascite, encefalopatia, sanguinamento GI, HCC o varici\n\n\nRandom Survival Forest (variante oblique) e Cox\n\n\n4\n\n\nCompleta (risultati preliminari)\n\n\n\n\n\n\nRSF per progressione malattia epatica, con varici (III)\n\n\nDataset del 14 dicembre 2026\n\n\nPrima complicanza epatica: ascite, encefalopatia, sanguinamento GI, HCC o varici\n\n\nRandom Survival Forest (variante oblique) e Cox\n\n\n5\n\n\nCompleta (risultati preliminari)\n\n\n\n\n\n\nRSF per progressione malattia epatica, con varici (IV)\n\n\nDataset del 14 dicembre 2026\n\n\nPrima complicanza epatica: ascite, encefalopatia, sanguinamento GI, HCC o varici\n\n\nRandom Survival Forest (variante oblique) e Cox\n\n\n6\n\n\nCompleta (risultati preliminari)\n\n\n\n\n\n\nNessun risultato",
     "crumbs": [
       "Elaborazioni"
     ]
@@ -14,7 +14,7 @@
     "href": "elaborazioni/03-progressione-con-varici-iii.html",
     "title": "RSF per progressione malattia epatica, con varici (III)",
     "section": "",
-    "text": "Ultimo aggiornamento: 15/12/2026, ore 13:34",
+    "text": "Ultimo aggiornamento: 15/12/2026, ore 14:51",
     "crumbs": [
       "Elaborazioni",
       "RSF per progressione malattia epatica, con varici (III)"
@@ -124,7 +124,7 @@
     "href": "elaborazioni/01-progressione-con-varici.html",
     "title": "RSF per progressione malattia epatica, con varici",
     "section": "",
-    "text": "Ultimo aggiornamento: 13/12/2026, ore 02:18",
+    "text": "Ultimo aggiornamento: 15/12/2026, ore 14:51",
     "crumbs": [
       "Elaborazioni",
       "RSF per progressione malattia epatica, con varici"
@@ -392,7 +392,7 @@
     "href": "elaborazioni/02-progressione-con-varici-ii.html",
     "title": "RSF per progressione malattia epatica, con varici (II)",
     "section": "",
-    "text": "Ultimo aggiornamento: 15/12/2026, ore 07:49",
+    "text": "Ultimo aggiornamento: 15/12/2026, ore 14:51",
     "crumbs": [
       "Elaborazioni",
       "RSF per progressione malattia epatica, con varici (II)"
@@ -502,7 +502,7 @@
     "href": "elaborazioni/04-progressione-con-varici-iv.html",
     "title": "RSF per progressione malattia epatica, con varici (IV)",
     "section": "",
-    "text": "Ultimo aggiornamento: 15/12/2026, ore 13:34",
+    "text": "Ultimo aggiornamento: 15/12/2026, ore 14:51",
     "crumbs": [
       "Elaborazioni",
       "RSF per progressione malattia epatica, con varici (IV)"

@@ -8,6 +8,7 @@ sorgente: "Dataset del 14 dicembre 2026"
 outcome: "Prima complicanza epatica: ascite, encefalopatia, sanguinamento GI, HCC o varici"
 modello: "Random Survival Forest (variante oblique) e Cox"
 feature: "LASSO-Cox con almeno 5 esami stabili: 6 esami, globuli bianchi inclusi, esami scelti con stability selection LASSO-Cox e verificati con RSF-VIMP"
+n_feature: 6                # numero di esami del modello (colonna dell'elenco)
 stato: "Completa (risultati preliminari)"
 bibliography: ../bibliografia.bib
 link-citations: true

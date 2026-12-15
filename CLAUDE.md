@@ -52,7 +52,7 @@ _freeze/                  output congelati di Quarto: si committa
 ### Pagina di un'elaborazione
 
 - Il `title` è il nome nel menù (lo decide l'utente). Nel front matter: `dataset`, `coorte`, `sorgente`,
-  `outcome`, `modello`, `feature`, `stato` (compaiono nell'elenco e nella sezione 1).
+  `outcome`, `modello`, `feature`, `n_feature` (numero di esami del modello, colonna dell'elenco), `stato` (compaiono nell'elenco e nella sezione 1).
 - In cima la sezione "Domanda di ricerca" (`#domanda`, non numerata, testo in un blocco `.domanda`).
 - Sezioni fisse, con ancore: 1 Descrizione `#descrizione`, 2 Selezione della coorte `#selezione`,
   3 Descrittiva della coorte `#descrittiva`, 4 Selezione delle feature `#feature`, 5 Modello e iperparametri

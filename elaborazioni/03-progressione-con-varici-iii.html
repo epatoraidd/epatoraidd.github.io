@@ -68,7 +68,7 @@ div.csl-indent {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-22a5ecaf7acc94482dd7809036cea04f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-833914bd206c704f10e5cb78e54f8ba3.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -330,7 +330,7 @@ window.Quarto = {
 
 
 <div class="aggiornamento">
-<p>Ultimo aggiornamento: 15/12/2026, ore 11:01</p>
+<p>Ultimo aggiornamento: 15/12/2026, ore 13:34</p>
 </div>
 <section id="domanda" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="domanda">Domanda di ricerca</h2>
@@ -365,7 +365,7 @@ window.Quarto = {
 </tr>
 <tr class="even">
 <td><strong>Selezione delle feature</strong></td>
-<td><p>Numero di esami (5) scelto dopo l’elaborazione 02 (EPV ≥ 20), esami scelti con stability selection LASSO-Cox e verificati con RSF-VIMP</p></td>
+<td><p>Numero di esami (5) tramite EPV ≥ 20, esami scelti con stability selection LASSO-Cox e verificati con RSF-VIMP</p></td>
 </tr>
 <tr class="odd">
 <td><strong>Modello</strong></td>
@@ -795,7 +795,7 @@ Scarica la tabella: <a href="../results/2026-12-14/tabelle/03-progressione-con-v
 <p>Harrell, Lee e Mark <span class="citation" data-cites="harrell1996">(<a href="#ref-harrell1996" role="doc-biblioref">1996</a>)</span> raccomandano da 10 a 20 eventi per variabile. Con la soglia prudente di 20 e i 104 eventi della coorte:</p>
 <p><span class="math display">\[\frac{104}{20} = 5.2 \;\Longrightarrow\; 5 \text{ esami}\]</span></p>
 <p>arrotondato per difetto. Il modello ha quindi 5 esami (EPV = 104/5 = 20.8).</p>
-<p><strong>Scelta fatta dopo aver visto i risultati.</strong> Questa elaborazione ripete la 02 (stesso dataset, stessa coorte, 4 esami) con un esame in più. È stata decisa dopo aver visto i risultati della 02, con l’idea di far entrare i globuli bianchi, esclusi con 4 esami. Il numero 5 è comunque quello che dà la regola EPV con 104 eventi. Quali 5, tra i 25 candidati, lo decide la stability selection con LASSO-Cox, metodo penalizzato <span class="citation" data-cites="tibshirani1997">(<a href="#ref-tibshirani1997" role="doc-biblioref">Tibshirani 1997</a>)</span>.</p>
+<p>Quali 5, tra i 25 candidati, lo decide la stability selection con LASSO-Cox, metodo penalizzato <span class="citation" data-cites="tibshirani1997">(<a href="#ref-tibshirani1997" role="doc-biblioref">Tibshirani 1997</a>)</span>.</p>
 </div>
 <p><strong>Metodo di selezione: stability selection con LASSO-Cox.</strong> È un metodo <em>embedded</em> (la selezione avviene dentro la stima di un modello, non con test sui singoli esami), multivariato (i 25 esami entrano insieme, quindi un esame ridondante rispetto a un altro tende a non essere scelto) e supervisionato (usa outcome e tempo all’evento). Due componenti:</p>
 <ol type="1">

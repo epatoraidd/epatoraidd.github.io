@@ -1,0 +1,20 @@
+% Richiede \usepackage{booktabs}
+\begin{table}[htbp]
+\centering
+\small
+\caption{Pazienti, eventi e incidenza osservata a 4 anni per terzile di rischio previsto}
+\begin{tabular}{llrrrr}
+\toprule
+Modello & Terzile & Pazienti & Eventi & Rischio medio previsto & Incidenza osservata (KM) \\
+\midrule
+RSF (variante oblique), 6 esami & basso ($<$ 3.1\%) & 120 & 10 & 1.8\% & 1.8\% \\
+ & medio (3.1--10.4\%) & 123 & 24 & 5.9\% & 3.5\% \\
+ & alto ($\geq$ 10.4\%) & 122 & 70 & 24.4\% & 24.2\% \\
+Cox, 6 esami & basso ($<$ 2.8\%) & 120 & 9 & 1.5\% & 1.4\% \\
+ & medio (2.8--8.1\%) & 124 & 25 & 4.9\% & 3.6\% \\
+ & alto ($\geq$ 8.1\%) & 120 & 70 & 22.5\% & 24.8\% \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize Limiti dei terzili: media tra i fold. Pazienti di test riuniti per ripetizione (ognuno una volta), poi media sulle 10 ripetizioni. Incidenza osservata: Kaplan-Meier a 4 anni.}
+\end{table}

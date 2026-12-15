@@ -4,277 +4,119 @@
     "href": "elaborazioni/index.html",
     "title": "Elaborazioni",
     "section": "",
-    "text": "Ultimo aggiornamento: 12/12/2026, ore 18:20\n\nOgni pagina descrive un’elaborazione dall’inizio alla fine: da quale dataset parte, come è selezionata la coorte, come sono scelte le feature, quale modello è usato e con quali risultati.\n\n\n\n\n\n\n\n\n\n\nElaborazione\n\n\n\nDataset\n\n\n\nOutcome\n\n\n\nModello\n\n\n\nStato\n\n\n\n\n\n\n\n\nRSF per progressione malattia epatica, con varici\n\n\nDataset del 25 novembre 2026\n\n\nPrima complicanza epatica: ascite, encefalopatia, sanguinamento GI, HCC o varici\n\n\nRandom Survival Forest (variante oblique) e Cox\n\n\nCompleta (risultati preliminari)\n\n\n\n\n\n\nRSF per progressione malattia epatica, con varici (II)\n\n\nDataset del 14 dicembre 2026\n\n\nPrima complicanza epatica: ascite, encefalopatia, sanguinamento GI, HCC o varici\n\n\nRandom Survival Forest (variante oblique) e Cox\n\n\nCompleta (risultati preliminari)\n\n\n\n\n\n\nRSF per progressione malattia epatica, con varici (III)\n\n\nDataset del 14 dicembre 2026\n\n\nPrima complicanza epatica: ascite, encefalopatia, sanguinamento GI, HCC o varici\n\n\nRandom Survival Forest (variante oblique) e Cox\n\n\nCompleta (risultati preliminari)\n\n\n\n\n\n\nNessun risultato",
+    "text": "Ultimo aggiornamento: 12/12/2026, ore 18:20\n\nOgni pagina descrive un’elaborazione dall’inizio alla fine: da quale dataset parte, come è selezionata la coorte, come sono scelte le feature, quale modello è usato e con quali risultati.\n\n\n\n\n\n\n\n\n\n\nElaborazione\n\n\n\nDataset\n\n\n\nOutcome\n\n\n\nModello\n\n\n\nStato\n\n\n\n\n\n\n\n\nRSF per progressione malattia epatica, con varici\n\n\nDataset del 25 novembre 2026\n\n\nPrima complicanza epatica: ascite, encefalopatia, sanguinamento GI, HCC o varici\n\n\nRandom Survival Forest (variante oblique) e Cox\n\n\nCompleta (risultati preliminari)\n\n\n\n\n\n\nRSF per progressione malattia epatica, con varici (II)\n\n\nDataset del 14 dicembre 2026\n\n\nPrima complicanza epatica: ascite, encefalopatia, sanguinamento GI, HCC o varici\n\n\nRandom Survival Forest (variante oblique) e Cox\n\n\nCompleta (risultati preliminari)\n\n\n\n\n\n\nRSF per progressione malattia epatica, con varici (III)\n\n\nDataset del 14 dicembre 2026\n\n\nPrima complicanza epatica: ascite, encefalopatia, sanguinamento GI, HCC o varici\n\n\nRandom Survival Forest (variante oblique) e Cox\n\n\nCompleta (risultati preliminari)\n\n\n\n\n\n\nRSF per progressione malattia epatica, con varici (IV)\n\n\nDataset del 14 dicembre 2026\n\n\nPrima complicanza epatica: ascite, encefalopatia, sanguinamento GI, HCC o varici\n\n\nRandom Survival Forest (variante oblique) e Cox\n\n\nCompleta (risultati preliminari)\n\n\n\n\n\n\nNessun risultato",
     "crumbs": [
       "Elaborazioni"
     ]
   },
   {
-    "objectID": "elaborazioni/02-progressione-con-varici-ii.html",
-    "href": "elaborazioni/02-progressione-con-varici-ii.html",
-    "title": "RSF per progressione malattia epatica, con varici (II)",
+    "objectID": "elaborazioni/03-progressione-con-varici-iii.html",
+    "href": "elaborazioni/03-progressione-con-varici-iii.html",
+    "title": "RSF per progressione malattia epatica, con varici (III)",
     "section": "",
-    "text": "Ultimo aggiornamento: 15/12/2026, ore 07:49",
+    "text": "Ultimo aggiornamento: 15/12/2026, ore 11:01",
     "crumbs": [
       "Elaborazioni",
-      "RSF per progressione malattia epatica, con varici (II)"
+      "RSF per progressione malattia epatica, con varici (III)"
     ]
   },
   {
-    "objectID": "elaborazioni/02-progressione-con-varici-ii.html#domanda",
-    "href": "elaborazioni/02-progressione-con-varici-ii.html#domanda",
-    "title": "RSF per progressione malattia epatica, con varici (II)",
+    "objectID": "elaborazioni/03-progressione-con-varici-iii.html#domanda",
+    "href": "elaborazioni/03-progressione-con-varici-iii.html#domanda",
+    "title": "RSF per progressione malattia epatica, con varici (III)",
     "section": "Domanda di ricerca",
     "text": "Domanda di ricerca\n\nCon quali esami di laboratorio di routine, misurati alla prima visita, è possibile predire tramite un modello di sopravvivenza (Random Survival Forest, variante oblique, o Cox) la prima complicanza epatica (ascite, encefalopatia, sanguinamento gastrointestinale, HCC o varici) in pazienti con epatopatia cronica compensata?\n\n\n\n1Dataset→2Selezione della coorte→3Descrittiva della coorte→4Selezione delle feature→5Modello→6Risultati",
     "crumbs": [
       "Elaborazioni",
-      "RSF per progressione malattia epatica, con varici (II)"
+      "RSF per progressione malattia epatica, con varici (III)"
     ]
   },
   {
-    "objectID": "elaborazioni/02-progressione-con-varici-ii.html#descrizione",
-    "href": "elaborazioni/02-progressione-con-varici-ii.html#descrizione",
-    "title": "RSF per progressione malattia epatica, con varici (II)",
+    "objectID": "elaborazioni/03-progressione-con-varici-iii.html#descrizione",
+    "href": "elaborazioni/03-progressione-con-varici-iii.html#descrizione",
+    "title": "RSF per progressione malattia epatica, con varici (III)",
     "section": "1. Descrizione",
-    "text": "1. Descrizione\n\n\n\n\n\n\n\nDataset\nDataset del 14 dicembre 2026, coorte365\n\n\nOutcome\nPrima complicanza epatica: ascite, encefalopatia, sanguinamento GI, HCC o varici\n\n\nTempo\nGiorni tra la data della prima visita e la data della visita dell’evento (o dell’ultima visita), espressi in anni (giorni / 365.25)\n\n\nSelezione delle feature\nNumero di esami (4) fissato a priori come nell’elaborazione 01, esami scelti con stability selection LASSO-Cox e verificati con RSF-VIMP\n\n\nModello\nRandom Survival Forest (variante oblique) e Cox\n\n\nStato\nCompleta (risultati preliminari)",
+    "text": "1. Descrizione\n\n\n\n\n\n\n\nDataset\nDataset del 14 dicembre 2026, coorte365\n\n\nOutcome\nPrima complicanza epatica: ascite, encefalopatia, sanguinamento GI, HCC o varici\n\n\nTempo\nGiorni tra la data della prima visita e la data della visita dell’evento (o dell’ultima visita), espressi in anni (giorni / 365.25)\n\n\nSelezione delle feature\nNumero di esami (5) scelto dopo l’elaborazione 02 (EPV ≥ 20), esami scelti con stability selection LASSO-Cox e verificati con RSF-VIMP\n\n\nModello\nRandom Survival Forest (variante oblique) e Cox\n\n\nStato\nCompleta (risultati preliminari)",
     "crumbs": [
       "Elaborazioni",
-      "RSF per progressione malattia epatica, con varici (II)"
+      "RSF per progressione malattia epatica, con varici (III)"
     ]
   },
   {
-    "objectID": "elaborazioni/02-progressione-con-varici-ii.html#selezione",
-    "href": "elaborazioni/02-progressione-con-varici-ii.html#selezione",
-    "title": "RSF per progressione malattia epatica, con varici (II)",
+    "objectID": "elaborazioni/03-progressione-con-varici-iii.html#selezione",
+    "href": "elaborazioni/03-progressione-con-varici-iii.html#selezione",
+    "title": "RSF per progressione malattia epatica, con varici (III)",
     "section": "2. Selezione della coorte",
     "text": "2. Selezione della coorte\n\n\nDatabase451 pazienti, 1820 visite↓Esclusi: ascite, encefalopatia, sanguinamento GI o HCC al baseline (38)413 pazienti↓Esclusi: varici al baseline (45)368 pazienti↓Esclusi: scompenso in atto al baseline (3)365 pazienti↓Esclusi: una sola visita (nessun follow-up) (0)365 pazienti, 104 eventiCoorte coorte365\n\n\n\n\nSelezione della coorte 365 dal dataset del 14/12/2026\n\n\n\n\n\n\n\n\nPassaggio\nEsclusi\nRestano\n\n\n\n\nDatabase\n\n451\n\n\nEsclusi: ascite, encefalopatia, sanguinamento GI o HCC al baseline\n38\n413\n\n\nEsclusi: varici al baseline\n45\n368\n\n\nEsclusi: scompenso in atto al baseline\n3\n365\n\n\nEsclusi: una sola visita (nessun follow-up)\n0\n365\n\n\n\n\nScarica la tabella: Word · LaTeX",
     "crumbs": [
       "Elaborazioni",
-      "RSF per progressione malattia epatica, con varici (II)"
+      "RSF per progressione malattia epatica, con varici (III)"
     ]
   },
   {
-    "objectID": "elaborazioni/02-progressione-con-varici-ii.html#descrittiva",
-    "href": "elaborazioni/02-progressione-con-varici-ii.html#descrittiva",
-    "title": "RSF per progressione malattia epatica, con varici (II)",
+    "objectID": "elaborazioni/03-progressione-con-varici-iii.html#descrittiva",
+    "href": "elaborazioni/03-progressione-con-varici-iii.html#descrittiva",
+    "title": "RSF per progressione malattia epatica, con varici (III)",
     "section": "3. Descrittiva della coorte",
     "text": "3. Descrittiva della coorte\n\n\nEsami alla prima visita (baseline) dei 365 pazienti della coorte, un valore per paziente\n\n\n\n\n\n\n\n\n\n\n\n\n\nVariabile\nUnità\nValidi\nMancanti\nMedia ± DS\nMediana [Q1–Q3]\nIntervallo\nSkewness\n\n\n\n\nFollow-up\nanni\n365\n0\n8.21 ± 4.56\n7.03 [4.69–10.98]\n0.41–23.30\n0.91\n\n\nEmocromo\n\n\n\n\n\n\n\n\n\nPiastrine\n×103/µL\n365\n0\n188 ± 224\n176 [110–233]\n12–4190\n15.72\n\n\nGlobuli rossi\n×106/µL\n356\n9\n4.69 ± 0.55\n4.63 [4.38–5.00]\n3.06–7.47\n0.65\n\n\nEmoglobina\ng/dL\n365\n0\n13.8 ± 1.6\n13.9 [12.7–14.9]\n8.2–18.3\n-0.40\n\n\nMCV\nfL\n365\n0\n87.9 ± 7.7\n88.3 [84.9–92.4]\n57.4–118.0\n-0.76\n\n\nGlobuli bianchi\n×103/µL\n364\n1\n6.36 ± 1.94\n6.20 [5.00–7.58]\n2.29–12.80\n0.41\n\n\nNeutrofili\n%\n364\n1\n63.6 ± 138.9\n56.0 [51.0–62.6]\n3.7–2700.0\n18.96\n\n\nLinfociti\n%\n364\n1\n37.9 ± 103.4\n32.5 [27.6–37.8]\n1.8–2000.0\n18.91\n\n\nSintesi epatica e proteine\n\n\n\n\n\n\n\n\n\nAlbumina\ng/dL\n361\n4\n4.12 ± 0.48\n4.15 [3.89–4.40]\n1.44–5.40\n-0.78\n\n\nProteine totali\ng/dL\n363\n2\n7.28 ± 0.54\n7.30 [6.90–7.65]\n5.60–8.90\n0.06\n\n\nGammaglobuline\ng/dL\n361\n4\n1.29 ± 0.67\n1.17 [0.98–1.42]\n0.48–7.96\n5.57\n\n\nINR\n\n362\n3\n1.12 ± 0.25\n1.08 [1.00–1.19]\n0.85–4.00\n6.94\n\n\nPT\n%\n360\n5\n86.1 ± 17.3\n87.0 [75.0–98.0]\n33.0–143.0\n-0.09\n\n\nBilirubina\nmg/dL\n365\n0\n0.88 ± 0.62\n0.70 [0.51–1.01]\n0.00–6.92\n4.41\n\n\nEnzimi epatici\n\n\n\n\n\n\n\n\n\nAST\nU/L\n365\n0\n50.1 ± 55.1\n37.0 [26.0–56.0]\n10.0–807.0\n8.45\n\n\nALT\nU/L\n365\n0\n60.5 ± 65.7\n43.0 [29.0–75.0]\n10.0–936.0\n7.44\n\n\nGGT\nU/L\n365\n0\n104.0 ± 113.2\n66.0 [35.0–127.0]\n9.0–780.0\n2.70\n\n\nALP\nU/L\n363\n2\n118.9 ± 95.2\n93.0 [68.0–144.5]\n29.0–1341.1\n6.49\n\n\nFunzione renale ed elettroliti\n\n\n\n\n\n\n\n\n\nCreatinina\nmg/dL\n365\n0\n0.89 ± 0.25\n0.85 [0.72–1.00]\n0.40–2.25\n1.66\n\n\nSodio\nmmol/L\n363\n2\n140 ± 3\n141 [138–142]\n132–151\n0.14\n\n\nPotassio\nmmol/L\n365\n0\n4.48 ± 0.45\n4.50 [4.20–4.80]\n2.90–5.70\n-0.01\n\n\nMetabolismo\n\n\n\n\n\n\n\n\n\nGlicemia\nmg/dL\n363\n2\n120 ± 40\n107 [96–129]\n68–310\n2.01\n\n\nColesterolo totale\nmg/dL\n363\n2\n175 ± 43\n175 [147–198]\n81–342\n0.53\n\n\nHDL\nmg/dL\n362\n3\n49.2 ± 14.7\n45.1 [39.0–58.0]\n6.0–123.0\n1.06\n\n\nLDL\nmg/dL\n355\n10\n101.2 ± 36.7\n99.4 [75.5–123.5]\n13.2–233.8\n0.32\n\n\nTrigliceridi\nmg/dL\n364\n1\n130 ± 71\n112 [83–154]\n34–609\n2.23\n\n\n\n\nTutti i 365 pazienti della coorte. Esami: valore della prima visita; se l’esame manca alla prima visita, il primo valore disponibile nelle visite successive. Follow-up: anni dalla prima visita alla visita dell’evento o all’ultima visita (non è un esame). Validi: pazienti con il valore disponibile. Intervallo: minimo–massimo. Skewness: coefficiente G1 (come in JASP). In grassetto il riassunto da usare: media ± DS se |skewness| ≤ 1, altrimenti mediana [Q1–Q3] (distribuzione asimmetrica). Valori fuori dai limiti di plausibilità trattati come mancanti.\n\n\nScarica la tabella: Word · LaTeX",
     "crumbs": [
       "Elaborazioni",
-      "RSF per progressione malattia epatica, con varici (II)"
+      "RSF per progressione malattia epatica, con varici (III)"
     ]
   },
   {
-    "objectID": "elaborazioni/02-progressione-con-varici-ii.html#feature",
-    "href": "elaborazioni/02-progressione-con-varici-ii.html#feature",
-    "title": "RSF per progressione malattia epatica, con varici (II)",
+    "objectID": "elaborazioni/03-progressione-con-varici-iii.html#feature",
+    "href": "elaborazioni/03-progressione-con-varici-iii.html#feature",
+    "title": "RSF per progressione malattia epatica, con varici (III)",
     "section": "4. Selezione delle feature",
-    "text": "4. Selezione delle feature\n\nNumero di esami: eventi per variabile (EPV)\n\\[\\text{EPV} = \\frac{\\text{numero di eventi}}{\\text{numero di variabili}}\n\\quad\\Longrightarrow\\quad\n\\text{numero massimo di variabili} = \\frac{\\text{numero di eventi}}{\\text{EPV}}\\]\nHarrell, Lee e Mark (1996) raccomandano da 10 a 20 eventi per variabile. Con la soglia prudente di 20 e i 104 eventi della coorte:\n\\[\\frac{104}{20} = 5.2 \\;\\Longrightarrow\\; 5 \\text{ esami}\\]\narrotondato per difetto. Per ripetere la stessa analisi dell’elaborazione 01 sul nuovo dataset, il numero di esami resta quello fissato a priori: 4 (EPV = 104/4 = 26, sopra la soglia di 20). Quali 4, tra i 25 candidati, lo decide la stability selection con LASSO-Cox, metodo penalizzato (Tibshirani 1997).\n\nMetodo di selezione: stability selection con LASSO-Cox. È un metodo embedded (la selezione avviene dentro la stima di un modello, non con test sui singoli esami), multivariato (i 25 esami entrano insieme, quindi un esame ridondante rispetto a un altro tende a non essere scelto) e supervisionato (usa outcome e tempo all’evento). Due componenti:\n\nLASSO-Cox (Tibshirani 1997): regressione di Cox con penalità L1, che porta esattamente a zero i coefficienti degli esami meno utili; più forte la penalità (lambda), meno esami restano nel modello.\nStability selection (Meinshausen e Bühlmann 2010): il LASSO-Cox viene ripetuto su 1000 sottocampioni casuali di metà dei pazienti, e per ogni esame si conta in quale frazione dei sottocampioni è selezionato (frequenza di selezione). Si tengono gli esami scelti in modo stabile, non quelli scelti per caso in un singolo campione.\n\nNon si usano p-value né selezione per passi (stepwise). La selezione è fatta sulla coorte 365 (365 pazienti, 104 eventi), con lo stesso outcome del modello.\n\n25 esami al baseline. Valori implausibili trattati come mancanti (limiti fissi); trasformazione logaritmica se |asimmetria| &gt; 1; mancanti sostituiti con la mediana; standardizzazione.\nglmnet, famiglia Cox, alpha = 1 (LASSO puro), 40 valori di penalità (lambda minima = 2% della massima), gestione dei tempi coincidenti di Breslow.\nSoglia di stabilità: frequenza di selezione ≥ 0.6. Lambda di riferimento: la penalità più forte con almeno 4 esami stabili (qui 0.0832).\nLambda stabile: la penalità più forte alla quale l’esame supera la soglia (più alta = più robusto).\n\n\n\nFrequenza di selezione dei 25 esami alla lambda di riferimento (1000 sottocampioni)\n\n\n\n\n\n\n\n\n\nPosto\nEsame\nFrequenza alla λ di riferimento\nLambda stabile\n\n\n\n\n1\nPiastrine\n0.992\n0.168\n\n\n2\nGGT\n0.874\n0.102\n\n\n3\nGammaglobuline\n0.853\n0.112\n\n\n4\nColesterolo totale\n0.625\n0.0832\n\n\n5\nGlobuli bianchi\n0.481\n0.0616\n\n\n6\nAlbumina\n0.457\n0.0557\n\n\n7\nGlobuli rossi\n0.440\n0.0151\n\n\n8\nLDL\n0.417\n0.00828\n\n\n9\nALT\n0.357\n0.0616\n\n\n10\nPT\n0.261\n0.0112\n\n\n11\nBilirubina\n0.133\n0.0226\n\n\n12\nGlicemia\n0.106\n0.0305\n\n\n13\nEmoglobina\n0.065\n0.0124\n\n\n14\nSodio\n0.036\n0.025\n\n\n15\nNeutrofili\n0.007\n0.0137\n\n\n16\nMCV\n0.006\n0.0151\n\n\n17\nPotassio\n0.004\n0.0167\n\n\n18\nHDL\n0.004\n0.0167\n\n\n19\nALP\n0.003\n0.0151\n\n\n20\nCreatinina\n0.003\n0.0137\n\n\n21\nTrigliceridi\n0.003\n0.0101\n\n\n22\nProteine totali\n0.001\n0.0204\n\n\n23\nAST\n0.001\n0.00828\n\n\n24\nINR\n0.000\n0.0124\n\n\n25\nLinfociti\n0.000\n0.0101\n\n\n\n\nIn grassetto gli esami selezionati (frequenza ≥ 0.6).\n\n\nScarica la tabella: Word · LaTeX\n\n\n\n\n\n\n\n\n\n\n\nFigura 1: Frequenza di selezione in funzione della penalità (B = 1000). Penalità più forte a sinistra. Linee tratteggiate: lambda di riferimento (verticale) e soglia di 0.6 (orizzontale). In colore i cinque esami più frequenti alla lambda di riferimento.\n\n\n\n\n\nEsami selezionati: piastrine, GGT, gammaglobuline, colesterolo totale. Frequenze: piastrine (0.992), GGT (0.874), gammaglobuline (0.853), colesterolo totale (0.625); il primo escluso è globuli bianchi (0.481). Rispetto al dataset del 25/11/2026 (elaborazione 01: piastrine, GGT, globuli bianchi, gammaglobuline) i globuli bianchi escono e entra il colesterolo totale, che allora era il quinto esame (0.588), appena sotto la soglia.\n\nImportanza degli esami nella RSF (variante oblique) con tutti i 25 esami\n\n\nImportanza per permutazione dei 25 esami nella RSF (variante oblique) stimata su tutta la coorte\n\n\n\nPosto\nEsame\nImportanza (VIMP)\nIC 95%\n\n\n\n\n1\nPiastrine\n0.0189\n0.0046 – 0.0332\n\n\n2\nGammaglobuline\n0.0161\n0.0038 – 0.0284\n\n\n3\nGGT\n0.0134\n0.0007 – 0.0262\n\n\n4\nColesterolo totale\n0.0126\n0.0031 – 0.0222\n\n\n5\nGlobuli bianchi\n0.0120\n0.0006 – 0.0234\n\n\n6\nLDL\n0.0101\n0.0020 – 0.0181\n\n\n7\nPT\n0.0086\n0.0005 – 0.0166\n\n\n8\nALT\n0.0070\n0.0007 – 0.0133\n\n\n9\nAlbumina\n0.0067\n-0.0029 – 0.0163\n\n\n10\nGlobuli rossi\n0.0067\n-0.0000 – 0.0133\n\n\n11\nGlicemia\n0.0033\n-0.0028 – 0.0094\n\n\n12\nSodio\n0.0025\n-0.0029 – 0.0079\n\n\n13\nBilirubina\n0.0024\n-0.0029 – 0.0076\n\n\n14\nAST\n0.0023\n-0.0011 – 0.0057\n\n\n15\nEmoglobina\n0.0017\n-0.0055 – 0.0088\n\n\n16\nTrigliceridi\n0.0013\n-0.0023 – 0.0049\n\n\n17\nINR\n0.0004\n-0.0056 – 0.0065\n\n\n18\nHDL\n0.0000\n-0.0046 – 0.0047\n\n\n19\nALP\n-0.0003\n-0.0028 – 0.0023\n\n\n20\nCreatinina\n-0.0007\n-0.0037 – 0.0022\n\n\n21\nLinfociti\n-0.0008\n-0.0038 – 0.0023\n\n\n22\nProteine totali\n-0.0008\n-0.0035 – 0.0020\n\n\n23\nNeutrofili\n-0.0009\n-0.0036 – 0.0018\n\n\n24\nPotassio\n-0.0010\n-0.0034 – 0.0014\n\n\n25\nMCV\n-0.0011\n-0.0037 – 0.0016\n\n\n\n\nRSF, variante oblique (aorsf, 1000 alberi, parametri predefiniti). VIMP: di quanto cala il C-index fuori dal campione (out-of-bag) quando i valori dell’esame vengono mescolati a caso tra i pazienti. In grassetto gli esami con IC tutto sopra zero.\n\n\nScarica la tabella: Word · LaTeX\n\n\n\nCon la RSF nella variante oblique (Jaeger et al. 2019), che divide i pazienti su combinazioni di esami, i primi 4 esami per importanza sono piastrine, gammaglobuline, GGT, colesterolo totale: 4 su 4 coincidono con quelli scelti dal LASSO-Cox. Esami con intervallo di confidenza (Ishwaran e Lu 2019) tutto sopra zero: piastrine, gammaglobuline, GGT, colesterolo totale, globuli bianchi, LDL, PT, ALT.",
+    "text": "4. Selezione delle feature\n\nNumero di esami: eventi per variabile (EPV)\n\\[\\text{EPV} = \\frac{\\text{numero di eventi}}{\\text{numero di variabili}}\n\\quad\\Longrightarrow\\quad\n\\text{numero massimo di variabili} = \\frac{\\text{numero di eventi}}{\\text{EPV}}\\]\nHarrell, Lee e Mark (1996) raccomandano da 10 a 20 eventi per variabile. Con la soglia prudente di 20 e i 104 eventi della coorte:\n\\[\\frac{104}{20} = 5.2 \\;\\Longrightarrow\\; 5 \\text{ esami}\\]\narrotondato per difetto. Il modello ha quindi 5 esami (EPV = 104/5 = 20.8).\nScelta fatta dopo aver visto i risultati. Questa elaborazione ripete la 02 (stesso dataset, stessa coorte, 4 esami) con un esame in più. È stata decisa dopo aver visto i risultati della 02, con l’idea di far entrare i globuli bianchi, esclusi con 4 esami. Il numero 5 è comunque quello che dà la regola EPV con 104 eventi. Quali 5, tra i 25 candidati, lo decide la stability selection con LASSO-Cox, metodo penalizzato (Tibshirani 1997).\n\nMetodo di selezione: stability selection con LASSO-Cox. È un metodo embedded (la selezione avviene dentro la stima di un modello, non con test sui singoli esami), multivariato (i 25 esami entrano insieme, quindi un esame ridondante rispetto a un altro tende a non essere scelto) e supervisionato (usa outcome e tempo all’evento). Due componenti:\n\nLASSO-Cox (Tibshirani 1997): regressione di Cox con penalità L1, che porta esattamente a zero i coefficienti degli esami meno utili; più forte la penalità (lambda), meno esami restano nel modello.\nStability selection (Meinshausen e Bühlmann 2010): il LASSO-Cox viene ripetuto su 1000 sottocampioni casuali di metà dei pazienti, e per ogni esame si conta in quale frazione dei sottocampioni è selezionato (frequenza di selezione). Si tengono gli esami scelti in modo stabile, non quelli scelti per caso in un singolo campione.\n\nNon si usano p-value né selezione per passi (stepwise). La selezione è fatta sulla coorte 365 (365 pazienti, 104 eventi), con lo stesso outcome del modello.\n\n25 esami al baseline. Valori implausibili trattati come mancanti (limiti fissi); trasformazione logaritmica se |asimmetria| &gt; 1; mancanti sostituiti con la mediana; standardizzazione.\nglmnet, famiglia Cox, alpha = 1 (LASSO puro), 40 valori di penalità (lambda minima = 2% della massima), gestione dei tempi coincidenti di Breslow.\nSoglia di stabilità: frequenza di selezione ≥ 0.6. Lambda di riferimento: la penalità più forte con almeno 5 esami stabili (qui 0.0616). A questa penalità superano la soglia 6 esami: si tengono i primi 5 per frequenza (decisione dell’utente).\nLambda stabile: la penalità più forte alla quale l’esame supera la soglia (più alta = più robusto).\n\n\n\nFrequenza di selezione dei 25 esami alla lambda di riferimento (1000 sottocampioni)\n\n\n\n\n\n\n\n\n\nPosto\nEsame\nFrequenza alla λ di riferimento\nLambda stabile\n\n\n\n\n1\nPiastrine\n0.996\n0.168\n\n\n2\nGGT\n0.976\n0.102\n\n\n3\nGammaglobuline\n0.923\n0.112\n\n\n4\nColesterolo totale\n0.753\n0.0832\n\n\n5\nALT\n0.703\n0.0616\n\n\n6\nGlobuli bianchi\n0.616\n0.0616\n\n\n7\nAlbumina\n0.573\n0.0557\n\n\n8\nGlobuli rossi\n0.516\n0.0151\n\n\n9\nLDL\n0.474\n0.00828\n\n\n10\nPT\n0.312\n0.0112\n\n\n11\nGlicemia\n0.265\n0.0305\n\n\n12\nBilirubina\n0.238\n0.0226\n\n\n13\nSodio\n0.167\n0.025\n\n\n14\nEmoglobina\n0.127\n0.0124\n\n\n15\nNeutrofili\n0.049\n0.0137\n\n\n16\nProteine totali\n0.038\n0.0204\n\n\n17\nHDL\n0.034\n0.0167\n\n\n18\nCreatinina\n0.033\n0.0137\n\n\n19\nPotassio\n0.028\n0.0167\n\n\n20\nTrigliceridi\n0.018\n0.0101\n\n\n21\nMCV\n0.015\n0.0151\n\n\n22\nALP\n0.015\n0.0151\n\n\n23\nLinfociti\n0.006\n0.0101\n\n\n24\nAST\n0.003\n0.00828\n\n\n25\nINR\n0.000\n0.0124\n\n\n\n\nIn grassetto gli esami selezionati: i primi 5 per frequenza tra quelli con frequenza ≥ 0.6.\n\n\nScarica la tabella: Word · LaTeX\n\n\n\n\n\n\n\n\n\n\n\nFigura 1: Frequenza di selezione in funzione della penalità (B = 1000). Penalità più forte a sinistra. Linee tratteggiate: lambda di riferimento (verticale) e soglia di 0.6 (orizzontale). In colore i cinque esami più frequenti alla lambda di riferimento.\n\n\n\n\n\nEsami selezionati: piastrine, GGT, gammaglobuline, colesterolo totale, ALT. Frequenze: piastrine (0.996), GGT (0.976), gammaglobuline (0.923), colesterolo totale (0.753), ALT (0.703); il primo escluso è globuli bianchi (0.616). I globuli bianchi restano fuori: superano la soglia alla stessa penalità di ALT, ma con frequenza più bassa. Per farli entrare servirebbero 6 esami (EPV 17.3, sotto 20) oppure toglierli a mano ad ALT. Rispetto all’elaborazione 02 entra ALT.\n\nImportanza degli esami nella RSF (variante oblique) con tutti i 25 esami\n\n\nImportanza per permutazione dei 25 esami nella RSF (variante oblique) stimata su tutta la coorte\n\n\n\nPosto\nEsame\nImportanza (VIMP)\nIC 95%\n\n\n\n\n1\nPiastrine\n0.0189\n0.0046 – 0.0332\n\n\n2\nGammaglobuline\n0.0161\n0.0038 – 0.0284\n\n\n3\nGGT\n0.0134\n0.0007 – 0.0262\n\n\n4\nColesterolo totale\n0.0126\n0.0031 – 0.0222\n\n\n5\nGlobuli bianchi\n0.0120\n0.0006 – 0.0234\n\n\n6\nLDL\n0.0101\n0.0020 – 0.0181\n\n\n7\nPT\n0.0086\n0.0005 – 0.0166\n\n\n8\nALT\n0.0070\n0.0007 – 0.0133\n\n\n9\nAlbumina\n0.0067\n-0.0029 – 0.0163\n\n\n10\nGlobuli rossi\n0.0067\n-0.0000 – 0.0133\n\n\n11\nGlicemia\n0.0033\n-0.0028 – 0.0094\n\n\n12\nSodio\n0.0025\n-0.0029 – 0.0079\n\n\n13\nBilirubina\n0.0024\n-0.0029 – 0.0076\n\n\n14\nAST\n0.0023\n-0.0011 – 0.0057\n\n\n15\nEmoglobina\n0.0017\n-0.0055 – 0.0088\n\n\n16\nTrigliceridi\n0.0013\n-0.0023 – 0.0049\n\n\n17\nINR\n0.0004\n-0.0056 – 0.0065\n\n\n18\nHDL\n0.0000\n-0.0046 – 0.0047\n\n\n19\nALP\n-0.0003\n-0.0028 – 0.0023\n\n\n20\nCreatinina\n-0.0007\n-0.0037 – 0.0022\n\n\n21\nLinfociti\n-0.0008\n-0.0038 – 0.0023\n\n\n22\nProteine totali\n-0.0008\n-0.0035 – 0.0020\n\n\n23\nNeutrofili\n-0.0009\n-0.0036 – 0.0018\n\n\n24\nPotassio\n-0.0010\n-0.0034 – 0.0014\n\n\n25\nMCV\n-0.0011\n-0.0037 – 0.0016\n\n\n\n\nRSF, variante oblique (aorsf, 1000 alberi, parametri predefiniti). VIMP: di quanto cala il C-index fuori dal campione (out-of-bag) quando i valori dell’esame vengono mescolati a caso tra i pazienti. In grassetto gli esami con IC tutto sopra zero.\n\n\nScarica la tabella: Word · LaTeX\n\n\n\nCon la RSF nella variante oblique (Jaeger et al. 2019), che divide i pazienti su combinazioni di esami, i primi 5 esami per importanza sono piastrine, gammaglobuline, GGT, colesterolo totale, globuli bianchi: 4 su 5 coincidono con quelli scelti dal LASSO-Cox. Esami con intervallo di confidenza (Ishwaran e Lu 2019) tutto sopra zero: piastrine, gammaglobuline, GGT, colesterolo totale, globuli bianchi, LDL, PT, ALT.",
     "crumbs": [
       "Elaborazioni",
-      "RSF per progressione malattia epatica, con varici (II)"
+      "RSF per progressione malattia epatica, con varici (III)"
     ]
   },
   {
-    "objectID": "elaborazioni/02-progressione-con-varici-ii.html#auc-al-crescere-del-numero-di-esami",
-    "href": "elaborazioni/02-progressione-con-varici-ii.html#auc-al-crescere-del-numero-di-esami",
-    "title": "RSF per progressione malattia epatica, con varici (II)",
+    "objectID": "elaborazioni/03-progressione-con-varici-iii.html#auc-al-crescere-del-numero-di-esami",
+    "href": "elaborazioni/03-progressione-con-varici-iii.html#auc-al-crescere-del-numero-di-esami",
+    "title": "RSF per progressione malattia epatica, con varici (III)",
     "section": "AUC al crescere del numero di esami",
-    "text": "AUC al crescere del numero di esami\nRSF (variante oblique) con i primi k esami, nell’ordine del LASSO-Cox (lambda stabile, dalla più alta); AUC a 4 anni negli stessi 50 fold delle prestazioni (sezione 6).\n\n\n\n\n\n\n\n\nFigura 2: AUC a 4 anni al crescere del numero di esami, RSF (variante oblique) (media ± errore standard sui 50 fold, con la correzione di Nadeau e Bengio (2003)).\n\n\n\n\n\n\n\nAUC a 4 anni della RSF (variante oblique) con i primi k esami (validazione incrociata 5 fold × 10 ripetizioni)\n\n\n\nNumero di esami\nEsame aggiunto\nAUC a 4 anni\n\n\n\n\n1\nPiastrine\n0.781 ± 0.082\n\n\n2\nGammaglobuline\n0.793 ± 0.074\n\n\n3\nGGT\n0.800 ± 0.073\n\n\n4\nColesterolo totale\n0.782 ± 0.088\n\n\n5\nALT\n0.812 ± 0.079\n\n\n6\nGlobuli bianchi\n0.815 ± 0.076\n\n\n7\nAlbumina\n0.825 ± 0.072\n\n\n8\nGlicemia\n0.821 ± 0.076\n\n\n\n\nMedia ± DS tra i 50 fold.\n\n\nScarica la tabella: Word · LaTeX\n\n\n\nCon le sole piastrine l’AUC è 0.781; con i primi quattro esami 0.782; con 8 esami 0.821. A differenza del dataset del 25/11/2026, qui il quarto esame (colesterolo totale) non migliora l’AUC, mentre gli esami successivi la fanno salire. Il modello resta comunque a 4 esami, come fissato a priori: la curva è un’analisi descrittiva, non serve a scegliere il numero di esami.",
+    "text": "AUC al crescere del numero di esami\nRSF (variante oblique) con i primi k esami, nell’ordine del LASSO-Cox (lambda stabile, dalla più alta); AUC a 4 anni negli stessi 50 fold delle prestazioni (sezione 6).\n\n\n\n\n\n\n\n\nFigura 2: AUC a 4 anni al crescere del numero di esami, RSF (variante oblique) (media ± errore standard sui 50 fold, con la correzione di Nadeau e Bengio (2003)).\n\n\n\n\n\n\n\nAUC a 4 anni della RSF (variante oblique) con i primi k esami (validazione incrociata 5 fold × 10 ripetizioni)\n\n\n\nNumero di esami\nEsame aggiunto\nAUC a 4 anni\n\n\n\n\n1\nPiastrine\n0.781 ± 0.082\n\n\n2\nGammaglobuline\n0.793 ± 0.074\n\n\n3\nGGT\n0.800 ± 0.073\n\n\n4\nColesterolo totale\n0.782 ± 0.088\n\n\n5\nALT\n0.812 ± 0.079\n\n\n6\nGlobuli bianchi\n0.815 ± 0.076\n\n\n7\nAlbumina\n0.825 ± 0.072\n\n\n8\nGlicemia\n0.821 ± 0.076\n\n\n\n\nMedia ± DS tra i 50 fold.\n\n\nScarica la tabella: Word · LaTeX\n\n\n\nLa curva è la stessa dell’elaborazione 02: i primi 5 esami nell’ordine del LASSO-Cox sono proprio quelli di questo modello. Con le sole piastrine l’AUC è 0.781; con 4 esami 0.782; con 5 esami (aggiunta di ALT) 0.812; con 8 esami 0.821.",
     "crumbs": [
       "Elaborazioni",
-      "RSF per progressione malattia epatica, con varici (II)"
+      "RSF per progressione malattia epatica, con varici (III)"
     ]
   },
   {
-    "objectID": "elaborazioni/02-progressione-con-varici-ii.html#modello",
-    "href": "elaborazioni/02-progressione-con-varici-ii.html#modello",
-    "title": "RSF per progressione malattia epatica, con varici (II)",
+    "objectID": "elaborazioni/03-progressione-con-varici-iii.html#modello",
+    "href": "elaborazioni/03-progressione-con-varici-iii.html#modello",
+    "title": "RSF per progressione malattia epatica, con varici (III)",
     "section": "5. Modello e iperparametri",
-    "text": "5. Modello e iperparametri\nDue modelli confrontati alla pari, con gli stessi esami (piastrine, GGT, gammaglobuline, colesterolo totale) e la stessa coorte: Random Survival Forest nella variante oblique (Jaeger et al. 2019), che divide i pazienti su combinazioni lineari degli esami, e modello di Cox. Nessun iperparametro è stato ottimizzato: per la RSF si usano i valori predefiniti del pacchetto aorsf, tranne il numero di alberi (1000).\n\n\nIperparametri dei due modelli\n\n\n\n\n\n\n\n\nParametro\nRSF (variante oblique)\nCox\n\n\n\n\nEsami\nPiastrine, GGT, Gammaglobuline, Colesterolo totale\nPiastrine, GGT, Gammaglobuline, Colesterolo totale\n\n\nAlberi\n1000\n—\n\n\nEsami provati a ogni divisione (mtry)\n2\n—\n\n\nDivisione dei nodi\ncombinazione lineare degli esami, coefficienti da regressione di Cox (1 iterazione di Newton-Raphson)\n—\n\n\nScelta del punto di divisione\nlog-rank su 5 punti a caso; fino a 3 tentativi; statistica minima 3.84\n—\n\n\nDimensione dei nodi\nper dividere: almeno 10 pazienti e 5 eventi; nodo terminale: almeno 5 pazienti e 1 evento\n—\n\n\nCampionamento per albero\nbootstrap, frazione 0.632\n—\n\n\nTrasformazioni\nnessuna\nlog degli esami con |asimmetria| &gt; 1 nel training\n\n\nLegami tra tempi di evento\nefron\nefron\n\n\nPenalizzazione\nnessuna\nnessuna (massima verosimiglianza)\n\n\nMancanti\nmediana del training\nmediana del training\n\n\nPazienti / eventi\n365 / 104\n365 / 104\n\n\nTempo\nanni dalla prima visita (dalle date)\nanni dalla prima visita (dalle date)\n\n\nPacchetto R\naorsf 0.1.6\nsurvival 3.8.13\n\n\n\n\nRSF (variante oblique): valori predefiniti di aorsf tranne il numero di alberi. Mancanti e trasformazioni stimati nel training di ogni fold.\n\n\nScarica la tabella: Word · LaTeX",
+    "text": "5. Modello e iperparametri\nDue modelli confrontati alla pari, con gli stessi esami (piastrine, GGT, gammaglobuline, colesterolo totale, ALT) e la stessa coorte: Random Survival Forest nella variante oblique (Jaeger et al. 2019), che divide i pazienti su combinazioni lineari degli esami, e modello di Cox. Nessun iperparametro è stato ottimizzato: per la RSF si usano i valori predefiniti del pacchetto aorsf, tranne il numero di alberi (1000).\n\n\nIperparametri dei due modelli\n\n\n\n\n\n\n\n\nParametro\nRSF (variante oblique)\nCox\n\n\n\n\nEsami\nPiastrine, GGT, Gammaglobuline, Colesterolo totale, ALT\nPiastrine, GGT, Gammaglobuline, Colesterolo totale, ALT\n\n\nAlberi\n1000\n—\n\n\nEsami provati a ogni divisione (mtry)\n3\n—\n\n\nDivisione dei nodi\ncombinazione lineare degli esami, coefficienti da regressione di Cox (1 iterazione di Newton-Raphson)\n—\n\n\nScelta del punto di divisione\nlog-rank su 5 punti a caso; fino a 3 tentativi; statistica minima 3.84\n—\n\n\nDimensione dei nodi\nper dividere: almeno 10 pazienti e 5 eventi; nodo terminale: almeno 5 pazienti e 1 evento\n—\n\n\nCampionamento per albero\nbootstrap, frazione 0.632\n—\n\n\nTrasformazioni\nnessuna\nlog degli esami con |asimmetria| &gt; 1 nel training\n\n\nLegami tra tempi di evento\nefron\nefron\n\n\nPenalizzazione\nnessuna\nnessuna (massima verosimiglianza)\n\n\nMancanti\nmediana del training\nmediana del training\n\n\nPazienti / eventi\n365 / 104\n365 / 104\n\n\nTempo\nanni dalla prima visita (dalle date)\nanni dalla prima visita (dalle date)\n\n\nPacchetto R\naorsf 0.1.6\nsurvival 3.8.13\n\n\n\n\nRSF (variante oblique): valori predefiniti di aorsf tranne il numero di alberi. Mancanti e trasformazioni stimati nel training di ogni fold.\n\n\nScarica la tabella: Word · LaTeX",
     "crumbs": [
       "Elaborazioni",
-      "RSF per progressione malattia epatica, con varici (II)"
+      "RSF per progressione malattia epatica, con varici (III)"
     ]
   },
   {
-    "objectID": "elaborazioni/02-progressione-con-varici-ii.html#risultati",
-    "href": "elaborazioni/02-progressione-con-varici-ii.html#risultati",
-    "title": "RSF per progressione malattia epatica, con varici (II)",
+    "objectID": "elaborazioni/03-progressione-con-varici-iii.html#risultati",
+    "href": "elaborazioni/03-progressione-con-varici-iii.html#risultati",
+    "title": "RSF per progressione malattia epatica, con varici (III)",
     "section": "6. Risultati",
-    "text": "6. Risultati\nValidazione incrociata a 5 fold ripetuta 10 volte (fold stratificati per evento, gli stessi per tutti i modelli); metriche sui pazienti lasciati fuori, all’orizzonte di 4 anni. Nel training di ogni fold si stimano mediane, modello e soglia di rischio (incidenza cumulativa a 4 anni, circa 10%). Accuratezza, sensibilità, specificità e Brier pesano i pazienti per l’inverso della probabilità di non essere censurati (IPCW). I due modelli usano i 4 esami scelti su tutta la coorte, compresi i pazienti di test.\n\n\nPrestazioni a 4 anni in validazione incrociata (5 fold × 10 ripetizioni)\n\n\n\n\n\n\n\n\n\n\n\n\nModello\nAccuratezza\nSensibilità\nSpecificità\nAUC a 4 anni\nC-index\nBrier a 4 anni\n\n\n\n\nRSF (variante oblique), 4 esami\n0.665 ± 0.056\n0.689 ± 0.184\n0.661 ± 0.060\n0.781 ± 0.089\n0.758 ± 0.061\n0.080 ± 0.020\n\n\nCox, 4 esami\n0.729 ± 0.050\n0.688 ± 0.191\n0.731 ± 0.053\n0.806 ± 0.073\n0.776 ± 0.050\n0.077 ± 0.020\n\n\n\n\nMedia ± DS tra i 50 fold. Brier: più basso è meglio.\n\n\nScarica la tabella: Word · LaTeX\n\n\n\n\nTerzili di rischio a 4 anni\nIn ogni fold i pazienti di test sono divisi in tre gruppi di rischio previsto (basso, medio, alto) con i limiti stimati nel training: 33° e 67° percentile del rischio previsto (per il Cox sul training stesso, per la RSF fuori dal campione bootstrap di ogni albero). Sensibilità e specificità (IPCW) per due regole: positivo = rischio alto; positivo = rischio medio o alto.\n\n\nSensibilità e specificità a 4 anni per terzili di rischio (validazione incrociata 5 fold × 10 ripetizioni)\n\n\n\n\n\n\n\n\n\n\nModello\nAlto: sensibilità\nAlto: specificità\nMedio o alto: sensibilità\nMedio o alto: specificità\n\n\n\n\nRSF (variante oblique), 4 esami\n0.678 ± 0.166\n0.699 ± 0.065\n0.944 ± 0.079\n0.342 ± 0.064\n\n\nCox, 4 esami\n0.745 ± 0.187\n0.709 ± 0.062\n0.948 ± 0.075\n0.351 ± 0.066\n\n\n\n\nMedia ± DS tra i 50 fold. Alto: positivi i pazienti nel terzile di rischio più alto. Medio o alto: positivi i pazienti nel secondo o terzo terzile.\n\n\nScarica la tabella: Word · LaTeX\n\n\n\n\n\nPazienti, eventi e incidenza osservata a 4 anni per terzile di rischio previsto\n\n\n\n\n\n\n\n\n\n\n\nModello\nTerzile\nPazienti\nEventi\nRischio medio previsto\nIncidenza osservata (KM)\n\n\n\n\nRSF (variante oblique), 4 esami\nbasso (&lt; 3.4%)\n119\n9\n1.9%\n1.6%\n\n\n\nmedio (3.4–11.1%)\n125\n33\n6.5%\n7.5%\n\n\n\nalto (≥ 11.1%)\n121\n62\n23.1%\n20.5%\n\n\nCox, 4 esami\nbasso (&lt; 3.2%)\n122\n5\n1.9%\n1.5%\n\n\n\nmedio (3.2–9.0%)\n123\n32\n5.7%\n5.5%\n\n\n\nalto (≥ 9.0%)\n120\n67\n21.8%\n22.9%\n\n\n\n\nLimiti dei terzili: media tra i fold. Pazienti di test riuniti per ripetizione (ognuno una volta), poi media sulle 10 ripetizioni. Incidenza osservata: Kaplan-Meier a 4 anni.\n\n\nScarica la tabella: Word · LaTeX\n\n\n\n\n\n\n\n\n\n\n\nFigura 3: Incidenza cumulativa della prima complicanza (1 − Kaplan-Meier) per terzile di rischio previsto a 4 anni, in validazione incrociata: verde rischio basso, giallo medio, rosso alto. Media sulle 10 ripetizioni delle curve dei pazienti di test; bande: IC 95%. Linea tratteggiata: orizzonte di 4 anni. Sotto le curve, i pazienti ancora a rischio.\n\n\n\n\n\n\n\nCalibrazione a 4 anni\nPrevisioni fuori dal fold, mediate sulle 10 ripetizioni (una per paziente). Punti: quintili di rischio previsto, con incidenza osservata (Kaplan-Meier) e intervallo di confidenza al 95%. Linea: curva di calibrazione liscia (Austin et al. 2020). Diagonale: calibrazione perfetta.\n\n\n\n\n\n\n\n\nFigura 4: Calibrazione a 4 anni in validazione incrociata.\n\n\n\n\n\n\n\nCalibrazione a 4 anni in validazione incrociata\n\n\n\n\n\n\n\n\n\n\n\n\nModello\nRischio medio previsto\nIncidenza osservata\nO/E\nPendenza\nICI\nE90\n\n\n\n\nRSF (variante oblique), 4 esami\n10.5%\n9.9%\n0.95\n0.90\n0.017\n0.045\n\n\nCox, 4 esami\n9.7%\n9.9%\n1.02\n0.93\n0.013\n0.020\n\n\n\n\nO/E: incidenza osservata / rischio medio previsto (ideale 1). Pendenza: ideale 1; minore di 1 vuol dire rischi previsti troppo estremi. ICI ed E90: differenza assoluta media e 90° percentile tra rischio previsto e osservato (ideale 0).\n\n\nScarica la tabella: Word · LaTeX",
+    "text": "6. Risultati\nValidazione incrociata a 5 fold ripetuta 10 volte (fold stratificati per evento, gli stessi per tutti i modelli); metriche sui pazienti lasciati fuori, all’orizzonte di 4 anni. Nel training di ogni fold si stimano mediane, modello e soglia di rischio (incidenza cumulativa a 4 anni, circa 10%). Accuratezza, sensibilità, specificità e Brier pesano i pazienti per l’inverso della probabilità di non essere censurati (IPCW). I due modelli usano i 5 esami scelti su tutta la coorte, compresi i pazienti di test. Stima onesta (LASSO-Cox con la stessa regola rifatto nel training di ogni fold): AUC 0.803 per la RSF e 0.809 per il Cox. Con 4 esami (elaborazione 02) l’AUC era 0.781 per la RSF e 0.806 per il Cox.\n\n\nPrestazioni a 4 anni in validazione incrociata (5 fold × 10 ripetizioni)\n\n\n\n\n\n\n\n\n\n\n\n\nModello\nAccuratezza\nSensibilità\nSpecificità\nAUC a 4 anni\nC-index\nBrier a 4 anni\n\n\n\n\nRSF (variante oblique), 5 esami\n0.704 ± 0.052\n0.792 ± 0.141\n0.694 ± 0.054\n0.811 ± 0.081\n0.782 ± 0.054\n0.078 ± 0.018\n\n\nCox, 5 esami\n0.754 ± 0.051\n0.741 ± 0.179\n0.753 ± 0.051\n0.828 ± 0.073\n0.795 ± 0.046\n0.074 ± 0.019\n\n\n\n\nMedia ± DS tra i 50 fold. Brier: più basso è meglio.\n\n\nScarica la tabella: Word · LaTeX\n\n\n\n\nTerzili di rischio a 4 anni\nIn ogni fold i pazienti di test sono divisi in tre gruppi di rischio previsto (basso, medio, alto) con i limiti stimati nel training: 33° e 67° percentile del rischio previsto (per il Cox sul training stesso, per la RSF fuori dal campione bootstrap di ogni albero). Sensibilità e specificità (IPCW) per due regole: positivo = rischio alto; positivo = rischio medio o alto.\n\n\nSensibilità e specificità a 4 anni per terzili di rischio (validazione incrociata 5 fold × 10 ripetizioni)\n\n\n\n\n\n\n\n\n\n\nModello\nAlto: sensibilità\nAlto: specificità\nMedio o alto: sensibilità\nMedio o alto: specificità\n\n\n\n\nRSF (variante oblique), 5 esami\n0.787 ± 0.146\n0.704 ± 0.058\n0.943 ± 0.079\n0.339 ± 0.058\n\n\nCox, 5 esami\n0.800 ± 0.171\n0.711 ± 0.058\n0.959 ± 0.070\n0.353 ± 0.069\n\n\n\n\nMedia ± DS tra i 50 fold. Alto: positivi i pazienti nel terzile di rischio più alto. Medio o alto: positivi i pazienti nel secondo o terzo terzile.\n\n\nScarica la tabella: Word · LaTeX\n\n\n\n\n\nPazienti, eventi e incidenza osservata a 4 anni per terzile di rischio previsto\n\n\n\n\n\n\n\n\n\n\n\nModello\nTerzile\nPazienti\nEventi\nRischio medio previsto\nIncidenza osservata (KM)\n\n\n\n\nRSF (variante oblique), 5 esami\nbasso (&lt; 3.0%)\n119\n11\n1.8%\n1.7%\n\n\n\nmedio (3.0–10.5%)\n124\n25\n5.9%\n4.3%\n\n\n\nalto (≥ 10.5%)\n122\n68\n24.2%\n23.5%\n\n\nCox, 5 esami\nbasso (&lt; 2.8%)\n122\n8\n1.6%\n1.1%\n\n\n\nmedio (2.8–8.3%)\n122\n25\n5.1%\n4.3%\n\n\n\nalto (≥ 8.3%)\n121\n71\n22.0%\n24.3%\n\n\n\n\nLimiti dei terzili: media tra i fold. Pazienti di test riuniti per ripetizione (ognuno una volta), poi media sulle 10 ripetizioni. Incidenza osservata: Kaplan-Meier a 4 anni.\n\n\nScarica la tabella: Word · LaTeX\n\n\n\n\n\n\n\n\n\n\n\nFigura 3: Incidenza cumulativa della prima complicanza (1 − Kaplan-Meier) per terzile di rischio previsto a 4 anni, in validazione incrociata: verde rischio basso, giallo medio, rosso alto. Media sulle 10 ripetizioni delle curve dei pazienti di test; bande: IC 95%. Linea tratteggiata: orizzonte di 4 anni. Sotto le curve, i pazienti ancora a rischio.\n\n\n\n\n\n\n\nCalibrazione a 4 anni\nPrevisioni fuori dal fold, mediate sulle 10 ripetizioni (una per paziente). Punti: quintili di rischio previsto, con incidenza osservata (Kaplan-Meier) e intervallo di confidenza al 95%. Linea: curva di calibrazione liscia (Austin et al. 2020). Diagonale: calibrazione perfetta.\n\n\n\n\n\n\n\n\nFigura 4: Calibrazione a 4 anni in validazione incrociata.\n\n\n\n\n\n\n\nCalibrazione a 4 anni in validazione incrociata\n\n\n\n\n\n\n\n\n\n\n\n\nModello\nRischio medio previsto\nIncidenza osservata\nO/E\nPendenza\nICI\nE90\n\n\n\n\nRSF (variante oblique), 5 esami\n10.7%\n9.9%\n0.93\n0.95\n0.012\n0.030\n\n\nCox, 5 esami\n9.5%\n9.9%\n1.04\n0.95\n0.010\n0.015\n\n\n\n\nO/E: incidenza osservata / rischio medio previsto (ideale 1). Pendenza: ideale 1; minore di 1 vuol dire rischi previsti troppo estremi. ICI ed E90: differenza assoluta media e 90° percentile tra rischio previsto e osservato (ideale 0).\n\n\nScarica la tabella: Word · LaTeX",
     "crumbs": [
       "Elaborazioni",
-      "RSF per progressione malattia epatica, con varici (II)"
+      "RSF per progressione malattia epatica, con varici (III)"
     ]
   },
   {
-    "objectID": "elaborazioni/02-progressione-con-varici-ii.html#bibliografia",
-    "href": "elaborazioni/02-progressione-con-varici-ii.html#bibliografia",
-    "title": "RSF per progressione malattia epatica, con varici (II)",
+    "objectID": "elaborazioni/03-progressione-con-varici-iii.html#bibliografia",
+    "href": "elaborazioni/03-progressione-con-varici-iii.html#bibliografia",
+    "title": "RSF per progressione malattia epatica, con varici (III)",
     "section": "Bibliografia",
     "text": "Bibliografia\n\n\nAustin, Peter C., Frank E. Harrell, e David van Klaveren. 2020. «Graphical calibration curves and the integrated calibration index (ICI) for survival models». Statistics in Medicine 39 (21): 2714–42. https://doi.org/10.1002/sim.8570.\n\n\nHarrell, Frank E., Kerry L. Lee, e Daniel B. Mark. 1996. «Multivariable prognostic models: issues in developing models, evaluating assumptions and adequacy, and measuring and reducing errors». Statistics in Medicine 15 (4): 361–87. https://doi.org/10.1002/(SICI)1097-0258(19960229)15:4%3C361::AID-SIM168%3E3.0.CO;2-4.\n\n\nIshwaran, Hemant, e Min Lu. 2019. «Standard errors and confidence intervals for variable importance in random forest regression, classification, and survival». Statistics in Medicine 38 (4): 558–82. https://doi.org/10.1002/sim.7803.\n\n\nJaeger, Byron C., D. Leann Long, Dustin M. Long, et al. 2019. «Oblique random survival forests». The Annals of Applied Statistics 13 (3): 1847–83. https://doi.org/10.1214/19-AOAS1261.\n\n\nMeinshausen, Nicolai, e Peter Bühlmann. 2010. «Stability selection». Journal of the Royal Statistical Society: Series B (Statistical Methodology) 72 (4): 417–73. https://doi.org/10.1111/j.1467-9868.2010.00740.x.\n\n\nNadeau, Claude, e Yoshua Bengio. 2003. «Inference for the generalization error». Machine Learning 52 (3): 239–81. https://doi.org/10.1023/A:1024068626366.\n\n\nTibshirani, Robert. 1997. «The lasso method for variable selection in the Cox model». Statistics in Medicine 16 (4): 385–95. https://doi.org/10.1002/(SICI)1097-0258(19970228)16:4%3C385::AID-SIM380%3E3.0.CO;2-3.",
     "crumbs": [
       "Elaborazioni",
-      "RSF per progressione malattia epatica, con varici (II)"
-    ]
-  },
-  {
-    "objectID": "sorgenti/index.html",
-    "href": "sorgenti/index.html",
-    "title": "Dataset",
-    "section": "",
-    "text": "Ultimo aggiornamento: 12/12/2026, ore 18:20\nDataset e coorti\n\n\n\nDataset\nPazienti nel database\nVisite\nCoorte\nPazienti\nEventi\nOutcome\nElaborazioni\n\n\n\n\n2026-11-25\n451\n1508\ncoorte355\n355\n92\ncon varici\nProgressione malattia epatica (con varici)\n\n\n\n\nScarica la tabella: Word · LaTeX",
-    "crumbs": [
-      "Dataset"
-    ]
-  },
-  {
-    "objectID": "sorgenti/index.html#criteri-comuni-a-tutte-le-coorti",
-    "href": "sorgenti/index.html#criteri-comuni-a-tutte-le-coorti",
-    "title": "Dataset",
-    "section": "Criteri comuni a tutte le coorti",
-    "text": "Criteri comuni a tutte le coorti\n\nBaseline: per ogni paziente, primo valore non vuoto di ogni campo.\nOutcome: prima visita di follow-up con una complicanza epatica (ascite, encefalopatia, sanguinamento gastrointestinale, HCC; varici a seconda della definizione dell’outcome).\nTempo: anni tra la prima visita e la visita dell’evento, o l’ultima visita.\n\nI codici paziente cambiano tra un dataset e l’altro: ogni dataset si analizza da solo e non viene mai collegata alle altre. Nel sito ci sono solo risultati aggregati.",
-    "crumbs": [
-      "Dataset"
-    ]
-  },
-  {
-    "objectID": "sorgenti/2026-11-25.html",
-    "href": "sorgenti/2026-11-25.html",
-    "title": "Dataset 25 novembre 2026",
-    "section": "",
-    "text": "Ultimo aggiornamento: 12/12/2026, ore 18:20",
-    "crumbs": [
-      "Dataset",
-      "Dataset 25 novembre 2026"
-    ]
-  },
-  {
-    "objectID": "sorgenti/2026-11-25.html#il-file",
-    "href": "sorgenti/2026-11-25.html#il-file",
-    "title": "Dataset 25 novembre 2026",
-    "section": "Il file",
-    "text": "Il file\n\nDataset del 25/11/2026: 451 pazienti, 1508 visite (una riga per visita).\nIl file Excel originale contiene dati identificativi e resta fuori dal sito e dal repository.",
-    "crumbs": [
-      "Dataset",
-      "Dataset 25 novembre 2026"
-    ]
-  },
-  {
-    "objectID": "sorgenti/2026-11-25.html#coorti-costruite-da-questo-dataset",
-    "href": "sorgenti/2026-11-25.html#coorti-costruite-da-questo-dataset",
-    "title": "Dataset 25 novembre 2026",
-    "section": "Coorti costruite da questo dataset",
-    "text": "Coorti costruite da questo dataset\n\ncoorte355 (355 pazienti, 92 eventi): Criteri e outcome dell’analisi preliminare, senza i pazienti con una sola visita. Esclusi al baseline: ascite, encefalopatia, sanguinamento GI o HCC (47), varici (43), scompenso in atto (4); una sola visita (2).",
-    "crumbs": [
-      "Dataset",
-      "Dataset 25 novembre 2026"
-    ]
-  },
-  {
-    "objectID": "sorgenti/2026-11-25.html#esami-ematochimici-su-tutte-le-visite",
-    "href": "sorgenti/2026-11-25.html#esami-ematochimici-su-tutte-le-visite",
-    "title": "Dataset 25 novembre 2026",
-    "section": "Esami ematochimici su tutte le visite",
-    "text": "Esami ematochimici su tutte le visite\nTutte le 1508 visite, senza selezione di pazienti. Valori fuori dai limiti di plausibilità trattati come mancanti.\n\n\nEsami ematochimici su tutte le visite del dataset del 25/11/2026\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nEsame\nUnità\nValidi\nMancanti\nMedia ± DS\nMediana [Q1–Q3]\nIntervallo\nAsimmetria\nShapiro-Wilk p\n\n\n\n\nEmocromo\n\n\n\n\n\n\n\n\n\n\nPiastrine\n×103/µL\n1489\n19 (1.3%)\n170 ± 82\n162 [103–226]\n12–465\n0.55\n&lt; 0.001\n\n\nGlobuli rossi\n×106/µL\n1451\n57 (3.8%)\n4.60 ± 0.67\n4.60 [4.21–4.98]\n1.81–7.85\n-0.01\n&lt; 0.001\n\n\nEmoglobina\ng/dL\n1480\n28 (1.9%)\n13.3 ± 2.0\n13.5 [12.2–14.7]\n6.7–22.9\n-0.51\n&lt; 0.001\n\n\nMCV\nfL\n1441\n67 (4.4%)\n87.0 ± 8.3\n88.0 [83.4–92.0]\n53.0–118.0\n-0.83\n&lt; 0.001\n\n\nGlobuli bianchi\n×103/µL\n1460\n48 (3.2%)\n6.15 ± 2.08\n5.96 [4.71–7.44]\n1.30–14.73\n0.49\n&lt; 0.001\n\n\nNeutrofili\n%\n1439\n69 (4.6%)\n58.7 ± 9.4\n59.0 [52.0–65.0]\n3.7–87.5\n-0.21\n&lt; 0.001\n\n\nLinfociti\n%\n1436\n72 (4.8%)\n30.1 ± 8.7\n30.0 [24.0–36.0]\n3.7–64.0\n0.06\n0.354\n\n\nSintesi epatica e proteine\n\n\n\n\n\n\n\n\n\n\nAlbumina\ng/dL\n1443\n65 (4.3%)\n3.99 ± 0.54\n4.07 [3.70–4.37]\n1.40–5.47\n-0.74\n&lt; 0.001\n\n\nProteine totali\ng/dL\n1434\n74 (4.9%)\n7.13 ± 0.60\n7.19 [6.80–7.50]\n4.20–9.00\n-0.26\n&lt; 0.001\n\n\nGammaglobuline\ng/dL\n1414\n94 (6.2%)\n1.27 ± 0.80\n1.17 [0.94–1.43]\n0.17–23.30\n16.40\n&lt; 0.001\n\n\nINR\n\n1420\n88 (5.8%)\n1.16 ± 0.27\n1.10 [1.00–1.21]\n0.80–3.62\n3.92\n&lt; 0.001\n\n\nPT\n%\n1380\n128 (8.5%)\n84.2 ± 19.4\n85.0 [72.0–98.0]\n20.5–147.0\n-0.23\n&lt; 0.001\n\n\nBilirubina\nmg/dL\n1471\n37 (2.5%)\n1.06 ± 1.95\n0.80 [0.54–1.20]\n0.00–67.60\n27.56\n&lt; 0.001\n\n\nEnzimi epatici\n\n\n\n\n\n\n\n\n\n\nAST\nU/L\n1493\n15 (1.0%)\n36.5 ± 34.9\n30.0 [22.0–41.0]\n9.0–807.0\n11.09\n&lt; 0.001\n\n\nALT\nU/L\n1495\n13 (0.9%)\n38.2 ± 49.1\n28.0 [19.0–44.0]\n5.0–1208.0\n14.17\n&lt; 0.001\n\n\nGGT\nU/L\n1485\n23 (1.5%)\n78.6 ± 97.4\n46.0 [26.0–94.0]\n8.0–1122.0\n4.13\n&lt; 0.001\n\n\nALP\nU/L\n1437\n71 (4.7%)\n114.0 ± 77.3\n92.0 [69.0–133.0]\n15.0–1341.1\n4.37\n&lt; 0.001\n\n\nFunzione renale ed elettroliti\n\n\n\n\n\n\n\n\n\n\nCreatinina\nmg/dL\n1473\n35 (2.3%)\n0.95 ± 0.44\n0.89 [0.74–1.06]\n0.30–9.80\n8.93\n&lt; 0.001\n\n\nAzotemia †\nmg/dL\n1000\n508 (33.7%)\n40.0 ± 17.7\n37.0 [29.0–46.0]\n7.6–196.0\n2.83\n&lt; 0.001\n\n\nSodio\nmmol/L\n1477\n31 (2.1%)\n140 ± 3\n140 [138–142]\n121–156\n-0.30\n&lt; 0.001\n\n\nPotassio\nmmol/L\n1462\n46 (3.1%)\n4.44 ± 0.47\n4.42 [4.10–4.70]\n2.70–6.48\n0.02\n&lt; 0.001\n\n\nMetabolismo\n\n\n\n\n\n\n\n\n\n\nGlicemia\nmg/dL\n1412\n96 (6.4%)\n121 ± 38\n111 [96–135]\n58–400\n2.11\n&lt; 0.001\n\n\nHbA1c †\n%\n1114\n394 (26.1%)\n6.63 ± 4.89\n6.20 [5.60–7.00]\n3.40–120.00\n21.11\n&lt; 0.001\n\n\nColesterolo totale\nmg/dL\n1369\n139 (9.2%)\n159 ± 39\n156 [131–183]\n47–344\n0.62\n&lt; 0.001\n\n\nHDL\nmg/dL\n1371\n137 (9.1%)\n49.1 ± 14.0\n47.0 [40.0–57.0]\n6.0–123.0\n0.85\n&lt; 0.001\n\n\nLDL\nmg/dL\n1341\n167 (11.1%)\n86.4 ± 34.3\n82.3 [61.8–108.6]\n4.8–233.8\n0.54\n&lt; 0.001\n\n\nTrigliceridi\nmg/dL\n1361\n147 (9.7%)\n118 ± 63\n101 [75–144]\n34–866\n2.82\n&lt; 0.001\n\n\n\n\nIn grassetto il riassunto da riportare: media ± DS se |asimmetria| ≤ 1, altrimenti mediana [Q1–Q3]. † Esame non incluso nella selezione LASSO-Cox.\n\n\nScarica la tabella: Word · LaTeX",
-    "crumbs": [
-      "Dataset",
-      "Dataset 25 novembre 2026"
-    ]
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Modelli predittivi per l’epatologia",
-    "section": "",
-    "text": "Ultimo aggiornamento: 12/12/2026, ore 18:27",
-    "crumbs": [
-      "Modelli predittivi per l'epatologia"
-    ]
-  },
-  {
-    "objectID": "index.html#liniziativa-epato-raidd",
-    "href": "index.html#liniziativa-epato-raidd",
-    "title": "Modelli predittivi per l’epatologia",
-    "section": "L’iniziativa epato-rAIdD",
-    "text": "L’iniziativa epato-rAIdD\nepato-rAIdD è un’iniziativa dedicata all’applicazione di tecniche di Machine Learning nel dominio epatologico, nata nel contesto del progetto rAIdD – eHealth Network: AI and innovative ICT tools for Digital Diagnostics (Grant No. J43C22000380001) finanziato dal Ministero della Salute.",
-    "crumbs": [
-      "Modelli predittivi per l'epatologia"
-    ]
-  },
-  {
-    "objectID": "index.html#research-team",
-    "href": "index.html#research-team",
-    "title": "Modelli predittivi per l’epatologia",
-    "section": "Research Team",
-    "text": "Research Team\n\n\n\nNome\nRuolo\nDipartimento\nORCID\n\n\n\n\nIrene Cacciola\nFull Professor\nDIMED – Hepatology Unit\n0000-0001-7721-6799\n\n\nMassimo Villari\nFull Professor\nMIFT – FCRLab\n0000-0001-9457-0677\n\n\nClelia Asero\nPhD Student\nDIMED – Hepatology Unit\n0000-0003-0427-6963\n\n\nMiriam Schillaci\nResearch Fellow\nMIFT – FCRLab\n\n\n\nRoberto Marino\nResearch Fellow\nMIFT – FCRLab\n0009-0008-4541-1678",
-    "crumbs": [
-      "Modelli predittivi per l'epatologia"
-    ]
-  },
-  {
-    "objectID": "index.html#publications",
-    "href": "index.html#publications",
-    "title": "Modelli predittivi per l’epatologia",
-    "section": "Publications",
-    "text": "Publications\nNessuna pubblicazione ancora.",
-    "crumbs": [
-      "Modelli predittivi per l'epatologia"
-    ]
-  },
-  {
-    "objectID": "index.html#organizzazione-del-sito",
-    "href": "index.html#organizzazione-del-sito",
-    "title": "Modelli predittivi per l’epatologia",
-    "section": "Organizzazione del sito",
-    "text": "Organizzazione del sito\n\nDataset: i dataset (estratti dal database clinico), una pagina per dataset, con le coorti costruite da ciascuno e la descrittiva degli esami.\nElaborazioni: una pagina per elaborazione, che segue tutta la pipeline di lavoro: descrizione (dataset, outcome, modello), selezione della coorte, descrittiva della coorte, selezione delle feature, modello e iperparametri, risultati.\n\nLe elaborazioni sono realizzate principalmente in R (eventualmente in Python) e sono presentate utilizzando il framework Quarto. Ogni tabella si può scaricare in Word e in LaTeX dal link sotto la tabella.",
-    "crumbs": [
-      "Modelli predittivi per l'epatologia"
-    ]
-  },
-  {
-    "objectID": "sorgenti/2026-12-14.html",
-    "href": "sorgenti/2026-12-14.html",
-    "title": "Dataset 14 dicembre 2026",
-    "section": "",
-    "text": "Ultimo aggiornamento: 15/12/2026, ore 07:49",
-    "crumbs": [
-      "Dataset",
-      "Dataset 14 dicembre 2026"
-    ]
-  },
-  {
-    "objectID": "sorgenti/2026-12-14.html#il-file",
-    "href": "sorgenti/2026-12-14.html#il-file",
-    "title": "Dataset 14 dicembre 2026",
-    "section": "Il file",
-    "text": "Il file\n\nDataset del 14/12/2026: 451 pazienti, 1820 visite (una riga per visita).\nIl file Excel originale contiene dati identificativi e resta fuori dal sito e dal repository.",
-    "crumbs": [
-      "Dataset",
-      "Dataset 14 dicembre 2026"
-    ]
-  },
-  {
-    "objectID": "sorgenti/2026-12-14.html#coorti-costruite-da-questo-dataset",
-    "href": "sorgenti/2026-12-14.html#coorti-costruite-da-questo-dataset",
-    "title": "Dataset 14 dicembre 2026",
-    "section": "Coorti costruite da questo dataset",
-    "text": "Coorti costruite da questo dataset\n\ncoorte365 (365 pazienti, 104 eventi): Stessi criteri e stesso outcome della coorte 355 del dataset 2026-11-25. Esclusi al baseline: ascite, encefalopatia, sanguinamento GI o HCC (38), varici (45), scompenso in atto (3); una sola visita (0).",
-    "crumbs": [
-      "Dataset",
-      "Dataset 14 dicembre 2026"
-    ]
-  },
-  {
-    "objectID": "sorgenti/2026-12-14.html#esami-ematochimici-su-tutte-le-visite",
-    "href": "sorgenti/2026-12-14.html#esami-ematochimici-su-tutte-le-visite",
-    "title": "Dataset 14 dicembre 2026",
-    "section": "Esami ematochimici su tutte le visite",
-    "text": "Esami ematochimici su tutte le visite\nTutte le 1820 visite, senza selezione di pazienti. Valori fuori dai limiti di plausibilità trattati come mancanti.\n\n\nEsami ematochimici su tutte le visite del dataset del 14/12/2026\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nEsame\nUnità\nValidi\nMancanti\nMedia ± DS\nMediana [Q1–Q3]\nIntervallo\nAsimmetria\nShapiro-Wilk p\n\n\n\n\nEmocromo\n\n\n\n\n\n\n\n\n\n\nPiastrine\n×103/µL\n1777\n43 (2.4%)\n170 ± 126\n159 [103–220]\n11–4190\n18.48\n&lt; 0.001\n\n\nGlobuli rossi\n×106/µL\n1711\n109 (6.0%)\n4.61 ± 0.67\n4.61 [4.23–4.99]\n1.81–7.85\n0.02\n&lt; 0.001\n\n\nEmoglobina\ng/dL\n1764\n56 (3.1%)\n13.3 ± 2.0\n13.5 [12.2–14.7]\n5.1–22.9\n-0.55\n&lt; 0.001\n\n\nMCV\nfL\n1709\n111 (6.1%)\n87.2 ± 8.4\n88.0 [83.5–92.0]\n53.0–118.0\n-0.82\n&lt; 0.001\n\n\nGlobuli bianchi\n×103/µL\n1745\n75 (4.1%)\n6.14 ± 2.08\n5.96 [4.71–7.40]\n1.30–19.77\n0.61\n&lt; 0.001\n\n\nNeutrofili\n%\n1686\n134 (7.4%)\n60.1 ± 65.0\n58.5 [52.0–65.0]\n3.7–2700.0\n39.78\n&lt; 0.001\n\n\nLinfociti\n%\n1681\n139 (7.6%)\n31.4 ± 48.8\n30.0 [24.1–36.0]\n1.3–2000.0\n39.08\n&lt; 0.001\n\n\nSintesi epatica e proteine\n\n\n\n\n\n\n\n\n\n\nAlbumina\ng/dL\n1704\n116 (6.4%)\n4.01 ± 0.53\n4.08 [3.70–4.37]\n1.40–5.67\n-0.69\n&lt; 0.001\n\n\nProteine totali\ng/dL\n1689\n131 (7.2%)\n7.16 ± 0.59\n7.20 [6.80–7.50]\n4.80–9.00\n-0.14\n&lt; 0.001\n\n\nGammaglobuline\ng/dL\n1596\n224 (12.3%)\n1.27 ± 0.77\n1.17 [0.94–1.44]\n0.17–23.30\n16.49\n&lt; 0.001\n\n\nINR\n\n1655\n165 (9.1%)\n1.16 ± 0.28\n1.10 [1.00–1.21]\n0.80–4.00\n4.31\n&lt; 0.001\n\n\nPT\n%\n1623\n197 (10.8%)\n84.0 ± 19.3\n85.0 [71.8–98.0]\n20.0–147.0\n-0.25\n&lt; 0.001\n\n\nBilirubina\nmg/dL\n1754\n66 (3.6%)\n1.07 ± 1.85\n0.80 [0.55–1.20]\n0.00–67.60\n27.41\n&lt; 0.001\n\n\nEnzimi epatici\n\n\n\n\n\n\n\n\n\n\nAST\nU/L\n1776\n44 (2.4%)\n37.7 ± 34.8\n30.0 [22.0–43.0]\n9.0–807.0\n9.79\n&lt; 0.001\n\n\nALT\nU/L\n1779\n41 (2.3%)\n40.1 ± 48.9\n29.0 [19.0–46.5]\n5.0–1208.0\n12.48\n&lt; 0.001\n\n\nGGT\nU/L\n1769\n51 (2.8%)\n80.4 ± 100.2\n47.0 [26.0–96.0]\n8.0–1122.0\n4.07\n&lt; 0.001\n\n\nALP\nU/L\n1697\n123 (6.8%)\n113.0 ± 75.2\n91.0 [69.0–130.0]\n15.0–1341.1\n4.24\n&lt; 0.001\n\n\nFunzione renale ed elettroliti\n\n\n\n\n\n\n\n\n\n\nCreatinina\nmg/dL\n1735\n85 (4.7%)\n0.95 ± 0.50\n0.89 [0.73–1.05]\n0.30–11.83\n11.30\n&lt; 0.001\n\n\nAzotemia †\nmg/dL\n1224\n596 (32.7%)\n39.9 ± 17.4\n37.0 [29.2–46.0]\n7.6–196.0\n2.70\n&lt; 0.001\n\n\nSodio\nmmol/L\n1740\n80 (4.4%)\n140 ± 3\n140 [138–142]\n121–156\n-0.23\n&lt; 0.001\n\n\nPotassio\nmmol/L\n1727\n93 (5.1%)\n4.45 ± 0.47\n4.47 [4.10–4.76]\n2.70–6.60\n0.08\n&lt; 0.001\n\n\nMetabolismo\n\n\n\n\n\n\n\n\n\n\nGlicemia\nmg/dL\n1652\n168 (9.2%)\n121 ± 39\n111 [96–135]\n58–400\n2.07\n&lt; 0.001\n\n\nHbA1c †\n%\n1281\n539 (29.6%)\n6.61 ± 4.58\n6.20 [5.60–7.00]\n3.40–120.00\n22.32\n&lt; 0.001\n\n\nColesterolo totale\nmg/dL\n1626\n194 (10.7%)\n159 ± 40\n155 [130–184]\n47–344\n0.60\n&lt; 0.001\n\n\nHDL\nmg/dL\n1602\n218 (12.0%)\n48.9 ± 14.0\n47.0 [39.0–57.0]\n6.0–123.0\n0.78\n&lt; 0.001\n\n\nLDL\nmg/dL\n1564\n256 (14.1%)\n86.7 ± 34.8\n82.2 [62.0–109.2]\n4.8–233.8\n0.56\n&lt; 0.001\n\n\nTrigliceridi\nmg/dL\n1611\n209 (11.5%)\n119 ± 65\n103 [76–144]\n34–866\n2.82\n&lt; 0.001\n\n\n\n\nIn grassetto il riassunto da riportare: media ± DS se |asimmetria| ≤ 1, altrimenti mediana [Q1–Q3]. † Esame non incluso nella selezione LASSO-Cox.\n\n\nScarica la tabella: Word · LaTeX",
-    "crumbs": [
-      "Dataset",
-      "Dataset 14 dicembre 2026"
+      "RSF per progressione malattia epatica, con varici (III)"
     ]
   },
   {
@@ -388,113 +230,381 @@
     ]
   },
   {
-    "objectID": "elaborazioni/03-progressione-con-varici-iii.html",
-    "href": "elaborazioni/03-progressione-con-varici-iii.html",
-    "title": "RSF per progressione malattia epatica, con varici (III)",
+    "objectID": "sorgenti/2026-12-14.html",
+    "href": "sorgenti/2026-12-14.html",
+    "title": "Dataset 14 dicembre 2026",
     "section": "",
-    "text": "Ultimo aggiornamento: 15/12/2026, ore 11:01",
+    "text": "Ultimo aggiornamento: 15/12/2026, ore 07:49",
     "crumbs": [
-      "Elaborazioni",
-      "RSF per progressione malattia epatica, con varici (III)"
+      "Dataset",
+      "Dataset 14 dicembre 2026"
     ]
   },
   {
-    "objectID": "elaborazioni/03-progressione-con-varici-iii.html#domanda",
-    "href": "elaborazioni/03-progressione-con-varici-iii.html#domanda",
-    "title": "RSF per progressione malattia epatica, con varici (III)",
+    "objectID": "sorgenti/2026-12-14.html#il-file",
+    "href": "sorgenti/2026-12-14.html#il-file",
+    "title": "Dataset 14 dicembre 2026",
+    "section": "Il file",
+    "text": "Il file\n\nDataset del 14/12/2026: 451 pazienti, 1820 visite (una riga per visita).\nIl file Excel originale contiene dati identificativi e resta fuori dal sito e dal repository.",
+    "crumbs": [
+      "Dataset",
+      "Dataset 14 dicembre 2026"
+    ]
+  },
+  {
+    "objectID": "sorgenti/2026-12-14.html#coorti-costruite-da-questo-dataset",
+    "href": "sorgenti/2026-12-14.html#coorti-costruite-da-questo-dataset",
+    "title": "Dataset 14 dicembre 2026",
+    "section": "Coorti costruite da questo dataset",
+    "text": "Coorti costruite da questo dataset\n\ncoorte365 (365 pazienti, 104 eventi): Stessi criteri e stesso outcome della coorte 355 del dataset 2026-11-25. Esclusi al baseline: ascite, encefalopatia, sanguinamento GI o HCC (38), varici (45), scompenso in atto (3); una sola visita (0).",
+    "crumbs": [
+      "Dataset",
+      "Dataset 14 dicembre 2026"
+    ]
+  },
+  {
+    "objectID": "sorgenti/2026-12-14.html#esami-ematochimici-su-tutte-le-visite",
+    "href": "sorgenti/2026-12-14.html#esami-ematochimici-su-tutte-le-visite",
+    "title": "Dataset 14 dicembre 2026",
+    "section": "Esami ematochimici su tutte le visite",
+    "text": "Esami ematochimici su tutte le visite\nTutte le 1820 visite, senza selezione di pazienti. Valori fuori dai limiti di plausibilità trattati come mancanti.\n\n\nEsami ematochimici su tutte le visite del dataset del 14/12/2026\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nEsame\nUnità\nValidi\nMancanti\nMedia ± DS\nMediana [Q1–Q3]\nIntervallo\nAsimmetria\nShapiro-Wilk p\n\n\n\n\nEmocromo\n\n\n\n\n\n\n\n\n\n\nPiastrine\n×103/µL\n1777\n43 (2.4%)\n170 ± 126\n159 [103–220]\n11–4190\n18.48\n&lt; 0.001\n\n\nGlobuli rossi\n×106/µL\n1711\n109 (6.0%)\n4.61 ± 0.67\n4.61 [4.23–4.99]\n1.81–7.85\n0.02\n&lt; 0.001\n\n\nEmoglobina\ng/dL\n1764\n56 (3.1%)\n13.3 ± 2.0\n13.5 [12.2–14.7]\n5.1–22.9\n-0.55\n&lt; 0.001\n\n\nMCV\nfL\n1709\n111 (6.1%)\n87.2 ± 8.4\n88.0 [83.5–92.0]\n53.0–118.0\n-0.82\n&lt; 0.001\n\n\nGlobuli bianchi\n×103/µL\n1745\n75 (4.1%)\n6.14 ± 2.08\n5.96 [4.71–7.40]\n1.30–19.77\n0.61\n&lt; 0.001\n\n\nNeutrofili\n%\n1686\n134 (7.4%)\n60.1 ± 65.0\n58.5 [52.0–65.0]\n3.7–2700.0\n39.78\n&lt; 0.001\n\n\nLinfociti\n%\n1681\n139 (7.6%)\n31.4 ± 48.8\n30.0 [24.1–36.0]\n1.3–2000.0\n39.08\n&lt; 0.001\n\n\nSintesi epatica e proteine\n\n\n\n\n\n\n\n\n\n\nAlbumina\ng/dL\n1704\n116 (6.4%)\n4.01 ± 0.53\n4.08 [3.70–4.37]\n1.40–5.67\n-0.69\n&lt; 0.001\n\n\nProteine totali\ng/dL\n1689\n131 (7.2%)\n7.16 ± 0.59\n7.20 [6.80–7.50]\n4.80–9.00\n-0.14\n&lt; 0.001\n\n\nGammaglobuline\ng/dL\n1596\n224 (12.3%)\n1.27 ± 0.77\n1.17 [0.94–1.44]\n0.17–23.30\n16.49\n&lt; 0.001\n\n\nINR\n\n1655\n165 (9.1%)\n1.16 ± 0.28\n1.10 [1.00–1.21]\n0.80–4.00\n4.31\n&lt; 0.001\n\n\nPT\n%\n1623\n197 (10.8%)\n84.0 ± 19.3\n85.0 [71.8–98.0]\n20.0–147.0\n-0.25\n&lt; 0.001\n\n\nBilirubina\nmg/dL\n1754\n66 (3.6%)\n1.07 ± 1.85\n0.80 [0.55–1.20]\n0.00–67.60\n27.41\n&lt; 0.001\n\n\nEnzimi epatici\n\n\n\n\n\n\n\n\n\n\nAST\nU/L\n1776\n44 (2.4%)\n37.7 ± 34.8\n30.0 [22.0–43.0]\n9.0–807.0\n9.79\n&lt; 0.001\n\n\nALT\nU/L\n1779\n41 (2.3%)\n40.1 ± 48.9\n29.0 [19.0–46.5]\n5.0–1208.0\n12.48\n&lt; 0.001\n\n\nGGT\nU/L\n1769\n51 (2.8%)\n80.4 ± 100.2\n47.0 [26.0–96.0]\n8.0–1122.0\n4.07\n&lt; 0.001\n\n\nALP\nU/L\n1697\n123 (6.8%)\n113.0 ± 75.2\n91.0 [69.0–130.0]\n15.0–1341.1\n4.24\n&lt; 0.001\n\n\nFunzione renale ed elettroliti\n\n\n\n\n\n\n\n\n\n\nCreatinina\nmg/dL\n1735\n85 (4.7%)\n0.95 ± 0.50\n0.89 [0.73–1.05]\n0.30–11.83\n11.30\n&lt; 0.001\n\n\nAzotemia †\nmg/dL\n1224\n596 (32.7%)\n39.9 ± 17.4\n37.0 [29.2–46.0]\n7.6–196.0\n2.70\n&lt; 0.001\n\n\nSodio\nmmol/L\n1740\n80 (4.4%)\n140 ± 3\n140 [138–142]\n121–156\n-0.23\n&lt; 0.001\n\n\nPotassio\nmmol/L\n1727\n93 (5.1%)\n4.45 ± 0.47\n4.47 [4.10–4.76]\n2.70–6.60\n0.08\n&lt; 0.001\n\n\nMetabolismo\n\n\n\n\n\n\n\n\n\n\nGlicemia\nmg/dL\n1652\n168 (9.2%)\n121 ± 39\n111 [96–135]\n58–400\n2.07\n&lt; 0.001\n\n\nHbA1c †\n%\n1281\n539 (29.6%)\n6.61 ± 4.58\n6.20 [5.60–7.00]\n3.40–120.00\n22.32\n&lt; 0.001\n\n\nColesterolo totale\nmg/dL\n1626\n194 (10.7%)\n159 ± 40\n155 [130–184]\n47–344\n0.60\n&lt; 0.001\n\n\nHDL\nmg/dL\n1602\n218 (12.0%)\n48.9 ± 14.0\n47.0 [39.0–57.0]\n6.0–123.0\n0.78\n&lt; 0.001\n\n\nLDL\nmg/dL\n1564\n256 (14.1%)\n86.7 ± 34.8\n82.2 [62.0–109.2]\n4.8–233.8\n0.56\n&lt; 0.001\n\n\nTrigliceridi\nmg/dL\n1611\n209 (11.5%)\n119 ± 65\n103 [76–144]\n34–866\n2.82\n&lt; 0.001\n\n\n\n\nIn grassetto il riassunto da riportare: media ± DS se |asimmetria| ≤ 1, altrimenti mediana [Q1–Q3]. † Esame non incluso nella selezione LASSO-Cox.\n\n\nScarica la tabella: Word · LaTeX",
+    "crumbs": [
+      "Dataset",
+      "Dataset 14 dicembre 2026"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Modelli predittivi per l’epatologia",
+    "section": "",
+    "text": "Ultimo aggiornamento: 12/12/2026, ore 18:27",
+    "crumbs": [
+      "Modelli predittivi per l'epatologia"
+    ]
+  },
+  {
+    "objectID": "index.html#liniziativa-epato-raidd",
+    "href": "index.html#liniziativa-epato-raidd",
+    "title": "Modelli predittivi per l’epatologia",
+    "section": "L’iniziativa epato-rAIdD",
+    "text": "L’iniziativa epato-rAIdD\nepato-rAIdD è un’iniziativa dedicata all’applicazione di tecniche di Machine Learning nel dominio epatologico, nata nel contesto del progetto rAIdD – eHealth Network: AI and innovative ICT tools for Digital Diagnostics (Grant No. J43C22000380001) finanziato dal Ministero della Salute.",
+    "crumbs": [
+      "Modelli predittivi per l'epatologia"
+    ]
+  },
+  {
+    "objectID": "index.html#research-team",
+    "href": "index.html#research-team",
+    "title": "Modelli predittivi per l’epatologia",
+    "section": "Research Team",
+    "text": "Research Team\n\n\n\nNome\nRuolo\nDipartimento\nORCID\n\n\n\n\nIrene Cacciola\nFull Professor\nDIMED – Hepatology Unit\n0000-0001-7721-6799\n\n\nMassimo Villari\nFull Professor\nMIFT – FCRLab\n0000-0001-9457-0677\n\n\nClelia Asero\nPhD Student\nDIMED – Hepatology Unit\n0000-0003-0427-6963\n\n\nMiriam Schillaci\nResearch Fellow\nMIFT – FCRLab\n\n\n\nRoberto Marino\nResearch Fellow\nMIFT – FCRLab\n0009-0008-4541-1678",
+    "crumbs": [
+      "Modelli predittivi per l'epatologia"
+    ]
+  },
+  {
+    "objectID": "index.html#publications",
+    "href": "index.html#publications",
+    "title": "Modelli predittivi per l’epatologia",
+    "section": "Publications",
+    "text": "Publications\nNessuna pubblicazione ancora.",
+    "crumbs": [
+      "Modelli predittivi per l'epatologia"
+    ]
+  },
+  {
+    "objectID": "index.html#organizzazione-del-sito",
+    "href": "index.html#organizzazione-del-sito",
+    "title": "Modelli predittivi per l’epatologia",
+    "section": "Organizzazione del sito",
+    "text": "Organizzazione del sito\n\nDataset: i dataset (estratti dal database clinico), una pagina per dataset, con le coorti costruite da ciascuno e la descrittiva degli esami.\nElaborazioni: una pagina per elaborazione, che segue tutta la pipeline di lavoro: descrizione (dataset, outcome, modello), selezione della coorte, descrittiva della coorte, selezione delle feature, modello e iperparametri, risultati.\n\nLe elaborazioni sono realizzate principalmente in R (eventualmente in Python) e sono presentate utilizzando il framework Quarto. Ogni tabella si può scaricare in Word e in LaTeX dal link sotto la tabella.",
+    "crumbs": [
+      "Modelli predittivi per l'epatologia"
+    ]
+  },
+  {
+    "objectID": "sorgenti/2026-11-25.html",
+    "href": "sorgenti/2026-11-25.html",
+    "title": "Dataset 25 novembre 2026",
+    "section": "",
+    "text": "Ultimo aggiornamento: 12/12/2026, ore 18:20",
+    "crumbs": [
+      "Dataset",
+      "Dataset 25 novembre 2026"
+    ]
+  },
+  {
+    "objectID": "sorgenti/2026-11-25.html#il-file",
+    "href": "sorgenti/2026-11-25.html#il-file",
+    "title": "Dataset 25 novembre 2026",
+    "section": "Il file",
+    "text": "Il file\n\nDataset del 25/11/2026: 451 pazienti, 1508 visite (una riga per visita).\nIl file Excel originale contiene dati identificativi e resta fuori dal sito e dal repository.",
+    "crumbs": [
+      "Dataset",
+      "Dataset 25 novembre 2026"
+    ]
+  },
+  {
+    "objectID": "sorgenti/2026-11-25.html#coorti-costruite-da-questo-dataset",
+    "href": "sorgenti/2026-11-25.html#coorti-costruite-da-questo-dataset",
+    "title": "Dataset 25 novembre 2026",
+    "section": "Coorti costruite da questo dataset",
+    "text": "Coorti costruite da questo dataset\n\ncoorte355 (355 pazienti, 92 eventi): Criteri e outcome dell’analisi preliminare, senza i pazienti con una sola visita. Esclusi al baseline: ascite, encefalopatia, sanguinamento GI o HCC (47), varici (43), scompenso in atto (4); una sola visita (2).",
+    "crumbs": [
+      "Dataset",
+      "Dataset 25 novembre 2026"
+    ]
+  },
+  {
+    "objectID": "sorgenti/2026-11-25.html#esami-ematochimici-su-tutte-le-visite",
+    "href": "sorgenti/2026-11-25.html#esami-ematochimici-su-tutte-le-visite",
+    "title": "Dataset 25 novembre 2026",
+    "section": "Esami ematochimici su tutte le visite",
+    "text": "Esami ematochimici su tutte le visite\nTutte le 1508 visite, senza selezione di pazienti. Valori fuori dai limiti di plausibilità trattati come mancanti.\n\n\nEsami ematochimici su tutte le visite del dataset del 25/11/2026\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nEsame\nUnità\nValidi\nMancanti\nMedia ± DS\nMediana [Q1–Q3]\nIntervallo\nAsimmetria\nShapiro-Wilk p\n\n\n\n\nEmocromo\n\n\n\n\n\n\n\n\n\n\nPiastrine\n×103/µL\n1489\n19 (1.3%)\n170 ± 82\n162 [103–226]\n12–465\n0.55\n&lt; 0.001\n\n\nGlobuli rossi\n×106/µL\n1451\n57 (3.8%)\n4.60 ± 0.67\n4.60 [4.21–4.98]\n1.81–7.85\n-0.01\n&lt; 0.001\n\n\nEmoglobina\ng/dL\n1480\n28 (1.9%)\n13.3 ± 2.0\n13.5 [12.2–14.7]\n6.7–22.9\n-0.51\n&lt; 0.001\n\n\nMCV\nfL\n1441\n67 (4.4%)\n87.0 ± 8.3\n88.0 [83.4–92.0]\n53.0–118.0\n-0.83\n&lt; 0.001\n\n\nGlobuli bianchi\n×103/µL\n1460\n48 (3.2%)\n6.15 ± 2.08\n5.96 [4.71–7.44]\n1.30–14.73\n0.49\n&lt; 0.001\n\n\nNeutrofili\n%\n1439\n69 (4.6%)\n58.7 ± 9.4\n59.0 [52.0–65.0]\n3.7–87.5\n-0.21\n&lt; 0.001\n\n\nLinfociti\n%\n1436\n72 (4.8%)\n30.1 ± 8.7\n30.0 [24.0–36.0]\n3.7–64.0\n0.06\n0.354\n\n\nSintesi epatica e proteine\n\n\n\n\n\n\n\n\n\n\nAlbumina\ng/dL\n1443\n65 (4.3%)\n3.99 ± 0.54\n4.07 [3.70–4.37]\n1.40–5.47\n-0.74\n&lt; 0.001\n\n\nProteine totali\ng/dL\n1434\n74 (4.9%)\n7.13 ± 0.60\n7.19 [6.80–7.50]\n4.20–9.00\n-0.26\n&lt; 0.001\n\n\nGammaglobuline\ng/dL\n1414\n94 (6.2%)\n1.27 ± 0.80\n1.17 [0.94–1.43]\n0.17–23.30\n16.40\n&lt; 0.001\n\n\nINR\n\n1420\n88 (5.8%)\n1.16 ± 0.27\n1.10 [1.00–1.21]\n0.80–3.62\n3.92\n&lt; 0.001\n\n\nPT\n%\n1380\n128 (8.5%)\n84.2 ± 19.4\n85.0 [72.0–98.0]\n20.5–147.0\n-0.23\n&lt; 0.001\n\n\nBilirubina\nmg/dL\n1471\n37 (2.5%)\n1.06 ± 1.95\n0.80 [0.54–1.20]\n0.00–67.60\n27.56\n&lt; 0.001\n\n\nEnzimi epatici\n\n\n\n\n\n\n\n\n\n\nAST\nU/L\n1493\n15 (1.0%)\n36.5 ± 34.9\n30.0 [22.0–41.0]\n9.0–807.0\n11.09\n&lt; 0.001\n\n\nALT\nU/L\n1495\n13 (0.9%)\n38.2 ± 49.1\n28.0 [19.0–44.0]\n5.0–1208.0\n14.17\n&lt; 0.001\n\n\nGGT\nU/L\n1485\n23 (1.5%)\n78.6 ± 97.4\n46.0 [26.0–94.0]\n8.0–1122.0\n4.13\n&lt; 0.001\n\n\nALP\nU/L\n1437\n71 (4.7%)\n114.0 ± 77.3\n92.0 [69.0–133.0]\n15.0–1341.1\n4.37\n&lt; 0.001\n\n\nFunzione renale ed elettroliti\n\n\n\n\n\n\n\n\n\n\nCreatinina\nmg/dL\n1473\n35 (2.3%)\n0.95 ± 0.44\n0.89 [0.74–1.06]\n0.30–9.80\n8.93\n&lt; 0.001\n\n\nAzotemia †\nmg/dL\n1000\n508 (33.7%)\n40.0 ± 17.7\n37.0 [29.0–46.0]\n7.6–196.0\n2.83\n&lt; 0.001\n\n\nSodio\nmmol/L\n1477\n31 (2.1%)\n140 ± 3\n140 [138–142]\n121–156\n-0.30\n&lt; 0.001\n\n\nPotassio\nmmol/L\n1462\n46 (3.1%)\n4.44 ± 0.47\n4.42 [4.10–4.70]\n2.70–6.48\n0.02\n&lt; 0.001\n\n\nMetabolismo\n\n\n\n\n\n\n\n\n\n\nGlicemia\nmg/dL\n1412\n96 (6.4%)\n121 ± 38\n111 [96–135]\n58–400\n2.11\n&lt; 0.001\n\n\nHbA1c †\n%\n1114\n394 (26.1%)\n6.63 ± 4.89\n6.20 [5.60–7.00]\n3.40–120.00\n21.11\n&lt; 0.001\n\n\nColesterolo totale\nmg/dL\n1369\n139 (9.2%)\n159 ± 39\n156 [131–183]\n47–344\n0.62\n&lt; 0.001\n\n\nHDL\nmg/dL\n1371\n137 (9.1%)\n49.1 ± 14.0\n47.0 [40.0–57.0]\n6.0–123.0\n0.85\n&lt; 0.001\n\n\nLDL\nmg/dL\n1341\n167 (11.1%)\n86.4 ± 34.3\n82.3 [61.8–108.6]\n4.8–233.8\n0.54\n&lt; 0.001\n\n\nTrigliceridi\nmg/dL\n1361\n147 (9.7%)\n118 ± 63\n101 [75–144]\n34–866\n2.82\n&lt; 0.001\n\n\n\n\nIn grassetto il riassunto da riportare: media ± DS se |asimmetria| ≤ 1, altrimenti mediana [Q1–Q3]. † Esame non incluso nella selezione LASSO-Cox.\n\n\nScarica la tabella: Word · LaTeX",
+    "crumbs": [
+      "Dataset",
+      "Dataset 25 novembre 2026"
+    ]
+  },
+  {
+    "objectID": "sorgenti/index.html",
+    "href": "sorgenti/index.html",
+    "title": "Dataset",
+    "section": "",
+    "text": "Ultimo aggiornamento: 12/12/2026, ore 18:20\nDataset e coorti\n\n\n\nDataset\nPazienti nel database\nVisite\nCoorte\nPazienti\nEventi\nOutcome\nElaborazioni\n\n\n\n\n2026-11-25\n451\n1508\ncoorte355\n355\n92\ncon varici\nProgressione malattia epatica (con varici)\n\n\n\n\nScarica la tabella: Word · LaTeX",
+    "crumbs": [
+      "Dataset"
+    ]
+  },
+  {
+    "objectID": "sorgenti/index.html#criteri-comuni-a-tutte-le-coorti",
+    "href": "sorgenti/index.html#criteri-comuni-a-tutte-le-coorti",
+    "title": "Dataset",
+    "section": "Criteri comuni a tutte le coorti",
+    "text": "Criteri comuni a tutte le coorti\n\nBaseline: per ogni paziente, primo valore non vuoto di ogni campo.\nOutcome: prima visita di follow-up con una complicanza epatica (ascite, encefalopatia, sanguinamento gastrointestinale, HCC; varici a seconda della definizione dell’outcome).\nTempo: anni tra la prima visita e la visita dell’evento, o l’ultima visita.\n\nI codici paziente cambiano tra un dataset e l’altro: ogni dataset si analizza da solo e non viene mai collegata alle altre. Nel sito ci sono solo risultati aggregati.",
+    "crumbs": [
+      "Dataset"
+    ]
+  },
+  {
+    "objectID": "elaborazioni/02-progressione-con-varici-ii.html",
+    "href": "elaborazioni/02-progressione-con-varici-ii.html",
+    "title": "RSF per progressione malattia epatica, con varici (II)",
+    "section": "",
+    "text": "Ultimo aggiornamento: 15/12/2026, ore 07:49",
+    "crumbs": [
+      "Elaborazioni",
+      "RSF per progressione malattia epatica, con varici (II)"
+    ]
+  },
+  {
+    "objectID": "elaborazioni/02-progressione-con-varici-ii.html#domanda",
+    "href": "elaborazioni/02-progressione-con-varici-ii.html#domanda",
+    "title": "RSF per progressione malattia epatica, con varici (II)",
     "section": "Domanda di ricerca",
     "text": "Domanda di ricerca\n\nCon quali esami di laboratorio di routine, misurati alla prima visita, è possibile predire tramite un modello di sopravvivenza (Random Survival Forest, variante oblique, o Cox) la prima complicanza epatica (ascite, encefalopatia, sanguinamento gastrointestinale, HCC o varici) in pazienti con epatopatia cronica compensata?\n\n\n\n1Dataset→2Selezione della coorte→3Descrittiva della coorte→4Selezione delle feature→5Modello→6Risultati",
     "crumbs": [
       "Elaborazioni",
-      "RSF per progressione malattia epatica, con varici (III)"
+      "RSF per progressione malattia epatica, con varici (II)"
     ]
   },
   {
-    "objectID": "elaborazioni/03-progressione-con-varici-iii.html#descrizione",
-    "href": "elaborazioni/03-progressione-con-varici-iii.html#descrizione",
-    "title": "RSF per progressione malattia epatica, con varici (III)",
+    "objectID": "elaborazioni/02-progressione-con-varici-ii.html#descrizione",
+    "href": "elaborazioni/02-progressione-con-varici-ii.html#descrizione",
+    "title": "RSF per progressione malattia epatica, con varici (II)",
     "section": "1. Descrizione",
-    "text": "1. Descrizione\n\n\n\n\n\n\n\nDataset\nDataset del 14 dicembre 2026, coorte365\n\n\nOutcome\nPrima complicanza epatica: ascite, encefalopatia, sanguinamento GI, HCC o varici\n\n\nTempo\nGiorni tra la data della prima visita e la data della visita dell’evento (o dell’ultima visita), espressi in anni (giorni / 365.25)\n\n\nSelezione delle feature\nNumero di esami (5) scelto dopo l’elaborazione 02 (EPV ≥ 20), esami scelti con stability selection LASSO-Cox e verificati con RSF-VIMP\n\n\nModello\nRandom Survival Forest (variante oblique) e Cox\n\n\nStato\nCompleta (risultati preliminari)",
+    "text": "1. Descrizione\n\n\n\n\n\n\n\nDataset\nDataset del 14 dicembre 2026, coorte365\n\n\nOutcome\nPrima complicanza epatica: ascite, encefalopatia, sanguinamento GI, HCC o varici\n\n\nTempo\nGiorni tra la data della prima visita e la data della visita dell’evento (o dell’ultima visita), espressi in anni (giorni / 365.25)\n\n\nSelezione delle feature\nNumero di esami (4) fissato a priori come nell’elaborazione 01, esami scelti con stability selection LASSO-Cox e verificati con RSF-VIMP\n\n\nModello\nRandom Survival Forest (variante oblique) e Cox\n\n\nStato\nCompleta (risultati preliminari)",
     "crumbs": [
       "Elaborazioni",
-      "RSF per progressione malattia epatica, con varici (III)"
+      "RSF per progressione malattia epatica, con varici (II)"
     ]
   },
   {
-    "objectID": "elaborazioni/03-progressione-con-varici-iii.html#selezione",
-    "href": "elaborazioni/03-progressione-con-varici-iii.html#selezione",
-    "title": "RSF per progressione malattia epatica, con varici (III)",
+    "objectID": "elaborazioni/02-progressione-con-varici-ii.html#selezione",
+    "href": "elaborazioni/02-progressione-con-varici-ii.html#selezione",
+    "title": "RSF per progressione malattia epatica, con varici (II)",
     "section": "2. Selezione della coorte",
     "text": "2. Selezione della coorte\n\n\nDatabase451 pazienti, 1820 visite↓Esclusi: ascite, encefalopatia, sanguinamento GI o HCC al baseline (38)413 pazienti↓Esclusi: varici al baseline (45)368 pazienti↓Esclusi: scompenso in atto al baseline (3)365 pazienti↓Esclusi: una sola visita (nessun follow-up) (0)365 pazienti, 104 eventiCoorte coorte365\n\n\n\n\nSelezione della coorte 365 dal dataset del 14/12/2026\n\n\n\n\n\n\n\n\nPassaggio\nEsclusi\nRestano\n\n\n\n\nDatabase\n\n451\n\n\nEsclusi: ascite, encefalopatia, sanguinamento GI o HCC al baseline\n38\n413\n\n\nEsclusi: varici al baseline\n45\n368\n\n\nEsclusi: scompenso in atto al baseline\n3\n365\n\n\nEsclusi: una sola visita (nessun follow-up)\n0\n365\n\n\n\n\nScarica la tabella: Word · LaTeX",
     "crumbs": [
       "Elaborazioni",
-      "RSF per progressione malattia epatica, con varici (III)"
+      "RSF per progressione malattia epatica, con varici (II)"
     ]
   },
   {
-    "objectID": "elaborazioni/03-progressione-con-varici-iii.html#descrittiva",
-    "href": "elaborazioni/03-progressione-con-varici-iii.html#descrittiva",
-    "title": "RSF per progressione malattia epatica, con varici (III)",
+    "objectID": "elaborazioni/02-progressione-con-varici-ii.html#descrittiva",
+    "href": "elaborazioni/02-progressione-con-varici-ii.html#descrittiva",
+    "title": "RSF per progressione malattia epatica, con varici (II)",
     "section": "3. Descrittiva della coorte",
     "text": "3. Descrittiva della coorte\n\n\nEsami alla prima visita (baseline) dei 365 pazienti della coorte, un valore per paziente\n\n\n\n\n\n\n\n\n\n\n\n\n\nVariabile\nUnità\nValidi\nMancanti\nMedia ± DS\nMediana [Q1–Q3]\nIntervallo\nSkewness\n\n\n\n\nFollow-up\nanni\n365\n0\n8.21 ± 4.56\n7.03 [4.69–10.98]\n0.41–23.30\n0.91\n\n\nEmocromo\n\n\n\n\n\n\n\n\n\nPiastrine\n×103/µL\n365\n0\n188 ± 224\n176 [110–233]\n12–4190\n15.72\n\n\nGlobuli rossi\n×106/µL\n356\n9\n4.69 ± 0.55\n4.63 [4.38–5.00]\n3.06–7.47\n0.65\n\n\nEmoglobina\ng/dL\n365\n0\n13.8 ± 1.6\n13.9 [12.7–14.9]\n8.2–18.3\n-0.40\n\n\nMCV\nfL\n365\n0\n87.9 ± 7.7\n88.3 [84.9–92.4]\n57.4–118.0\n-0.76\n\n\nGlobuli bianchi\n×103/µL\n364\n1\n6.36 ± 1.94\n6.20 [5.00–7.58]\n2.29–12.80\n0.41\n\n\nNeutrofili\n%\n364\n1\n63.6 ± 138.9\n56.0 [51.0–62.6]\n3.7–2700.0\n18.96\n\n\nLinfociti\n%\n364\n1\n37.9 ± 103.4\n32.5 [27.6–37.8]\n1.8–2000.0\n18.91\n\n\nSintesi epatica e proteine\n\n\n\n\n\n\n\n\n\nAlbumina\ng/dL\n361\n4\n4.12 ± 0.48\n4.15 [3.89–4.40]\n1.44–5.40\n-0.78\n\n\nProteine totali\ng/dL\n363\n2\n7.28 ± 0.54\n7.30 [6.90–7.65]\n5.60–8.90\n0.06\n\n\nGammaglobuline\ng/dL\n361\n4\n1.29 ± 0.67\n1.17 [0.98–1.42]\n0.48–7.96\n5.57\n\n\nINR\n\n362\n3\n1.12 ± 0.25\n1.08 [1.00–1.19]\n0.85–4.00\n6.94\n\n\nPT\n%\n360\n5\n86.1 ± 17.3\n87.0 [75.0–98.0]\n33.0–143.0\n-0.09\n\n\nBilirubina\nmg/dL\n365\n0\n0.88 ± 0.62\n0.70 [0.51–1.01]\n0.00–6.92\n4.41\n\n\nEnzimi epatici\n\n\n\n\n\n\n\n\n\nAST\nU/L\n365\n0\n50.1 ± 55.1\n37.0 [26.0–56.0]\n10.0–807.0\n8.45\n\n\nALT\nU/L\n365\n0\n60.5 ± 65.7\n43.0 [29.0–75.0]\n10.0–936.0\n7.44\n\n\nGGT\nU/L\n365\n0\n104.0 ± 113.2\n66.0 [35.0–127.0]\n9.0–780.0\n2.70\n\n\nALP\nU/L\n363\n2\n118.9 ± 95.2\n93.0 [68.0–144.5]\n29.0–1341.1\n6.49\n\n\nFunzione renale ed elettroliti\n\n\n\n\n\n\n\n\n\nCreatinina\nmg/dL\n365\n0\n0.89 ± 0.25\n0.85 [0.72–1.00]\n0.40–2.25\n1.66\n\n\nSodio\nmmol/L\n363\n2\n140 ± 3\n141 [138–142]\n132–151\n0.14\n\n\nPotassio\nmmol/L\n365\n0\n4.48 ± 0.45\n4.50 [4.20–4.80]\n2.90–5.70\n-0.01\n\n\nMetabolismo\n\n\n\n\n\n\n\n\n\nGlicemia\nmg/dL\n363\n2\n120 ± 40\n107 [96–129]\n68–310\n2.01\n\n\nColesterolo totale\nmg/dL\n363\n2\n175 ± 43\n175 [147–198]\n81–342\n0.53\n\n\nHDL\nmg/dL\n362\n3\n49.2 ± 14.7\n45.1 [39.0–58.0]\n6.0–123.0\n1.06\n\n\nLDL\nmg/dL\n355\n10\n101.2 ± 36.7\n99.4 [75.5–123.5]\n13.2–233.8\n0.32\n\n\nTrigliceridi\nmg/dL\n364\n1\n130 ± 71\n112 [83–154]\n34–609\n2.23\n\n\n\n\nTutti i 365 pazienti della coorte. Esami: valore della prima visita; se l’esame manca alla prima visita, il primo valore disponibile nelle visite successive. Follow-up: anni dalla prima visita alla visita dell’evento o all’ultima visita (non è un esame). Validi: pazienti con il valore disponibile. Intervallo: minimo–massimo. Skewness: coefficiente G1 (come in JASP). In grassetto il riassunto da usare: media ± DS se |skewness| ≤ 1, altrimenti mediana [Q1–Q3] (distribuzione asimmetrica). Valori fuori dai limiti di plausibilità trattati come mancanti.\n\n\nScarica la tabella: Word · LaTeX",
     "crumbs": [
       "Elaborazioni",
-      "RSF per progressione malattia epatica, con varici (III)"
+      "RSF per progressione malattia epatica, con varici (II)"
     ]
   },
   {
-    "objectID": "elaborazioni/03-progressione-con-varici-iii.html#feature",
-    "href": "elaborazioni/03-progressione-con-varici-iii.html#feature",
-    "title": "RSF per progressione malattia epatica, con varici (III)",
+    "objectID": "elaborazioni/02-progressione-con-varici-ii.html#feature",
+    "href": "elaborazioni/02-progressione-con-varici-ii.html#feature",
+    "title": "RSF per progressione malattia epatica, con varici (II)",
     "section": "4. Selezione delle feature",
-    "text": "4. Selezione delle feature\n\nNumero di esami: eventi per variabile (EPV)\n\\[\\text{EPV} = \\frac{\\text{numero di eventi}}{\\text{numero di variabili}}\n\\quad\\Longrightarrow\\quad\n\\text{numero massimo di variabili} = \\frac{\\text{numero di eventi}}{\\text{EPV}}\\]\nHarrell, Lee e Mark (1996) raccomandano da 10 a 20 eventi per variabile. Con la soglia prudente di 20 e i 104 eventi della coorte:\n\\[\\frac{104}{20} = 5.2 \\;\\Longrightarrow\\; 5 \\text{ esami}\\]\narrotondato per difetto. Il modello ha quindi 5 esami (EPV = 104/5 = 20.8).\nScelta fatta dopo aver visto i risultati. Questa elaborazione ripete la 02 (stesso dataset, stessa coorte, 4 esami) con un esame in più. È stata decisa dopo aver visto i risultati della 02, con l’idea di far entrare i globuli bianchi, esclusi con 4 esami. Il numero 5 è comunque quello che dà la regola EPV con 104 eventi. Quali 5, tra i 25 candidati, lo decide la stability selection con LASSO-Cox, metodo penalizzato (Tibshirani 1997).\n\nMetodo di selezione: stability selection con LASSO-Cox. È un metodo embedded (la selezione avviene dentro la stima di un modello, non con test sui singoli esami), multivariato (i 25 esami entrano insieme, quindi un esame ridondante rispetto a un altro tende a non essere scelto) e supervisionato (usa outcome e tempo all’evento). Due componenti:\n\nLASSO-Cox (Tibshirani 1997): regressione di Cox con penalità L1, che porta esattamente a zero i coefficienti degli esami meno utili; più forte la penalità (lambda), meno esami restano nel modello.\nStability selection (Meinshausen e Bühlmann 2010): il LASSO-Cox viene ripetuto su 1000 sottocampioni casuali di metà dei pazienti, e per ogni esame si conta in quale frazione dei sottocampioni è selezionato (frequenza di selezione). Si tengono gli esami scelti in modo stabile, non quelli scelti per caso in un singolo campione.\n\nNon si usano p-value né selezione per passi (stepwise). La selezione è fatta sulla coorte 365 (365 pazienti, 104 eventi), con lo stesso outcome del modello.\n\n25 esami al baseline. Valori implausibili trattati come mancanti (limiti fissi); trasformazione logaritmica se |asimmetria| &gt; 1; mancanti sostituiti con la mediana; standardizzazione.\nglmnet, famiglia Cox, alpha = 1 (LASSO puro), 40 valori di penalità (lambda minima = 2% della massima), gestione dei tempi coincidenti di Breslow.\nSoglia di stabilità: frequenza di selezione ≥ 0.6. Lambda di riferimento: la penalità più forte con almeno 5 esami stabili (qui 0.0616). A questa penalità superano la soglia 6 esami: si tengono i primi 5 per frequenza (decisione dell’utente).\nLambda stabile: la penalità più forte alla quale l’esame supera la soglia (più alta = più robusto).\n\n\n\nFrequenza di selezione dei 25 esami alla lambda di riferimento (1000 sottocampioni)\n\n\n\n\n\n\n\n\n\nPosto\nEsame\nFrequenza alla λ di riferimento\nLambda stabile\n\n\n\n\n1\nPiastrine\n0.996\n0.168\n\n\n2\nGGT\n0.976\n0.102\n\n\n3\nGammaglobuline\n0.923\n0.112\n\n\n4\nColesterolo totale\n0.753\n0.0832\n\n\n5\nALT\n0.703\n0.0616\n\n\n6\nGlobuli bianchi\n0.616\n0.0616\n\n\n7\nAlbumina\n0.573\n0.0557\n\n\n8\nGlobuli rossi\n0.516\n0.0151\n\n\n9\nLDL\n0.474\n0.00828\n\n\n10\nPT\n0.312\n0.0112\n\n\n11\nGlicemia\n0.265\n0.0305\n\n\n12\nBilirubina\n0.238\n0.0226\n\n\n13\nSodio\n0.167\n0.025\n\n\n14\nEmoglobina\n0.127\n0.0124\n\n\n15\nNeutrofili\n0.049\n0.0137\n\n\n16\nProteine totali\n0.038\n0.0204\n\n\n17\nHDL\n0.034\n0.0167\n\n\n18\nCreatinina\n0.033\n0.0137\n\n\n19\nPotassio\n0.028\n0.0167\n\n\n20\nTrigliceridi\n0.018\n0.0101\n\n\n21\nMCV\n0.015\n0.0151\n\n\n22\nALP\n0.015\n0.0151\n\n\n23\nLinfociti\n0.006\n0.0101\n\n\n24\nAST\n0.003\n0.00828\n\n\n25\nINR\n0.000\n0.0124\n\n\n\n\nIn grassetto gli esami selezionati: i primi 5 per frequenza tra quelli con frequenza ≥ 0.6.\n\n\nScarica la tabella: Word · LaTeX\n\n\n\n\n\n\n\n\n\n\n\nFigura 1: Frequenza di selezione in funzione della penalità (B = 1000). Penalità più forte a sinistra. Linee tratteggiate: lambda di riferimento (verticale) e soglia di 0.6 (orizzontale). In colore i cinque esami più frequenti alla lambda di riferimento.\n\n\n\n\n\nEsami selezionati: piastrine, GGT, gammaglobuline, colesterolo totale, ALT. Frequenze: piastrine (0.996), GGT (0.976), gammaglobuline (0.923), colesterolo totale (0.753), ALT (0.703); il primo escluso è globuli bianchi (0.616). I globuli bianchi restano fuori: superano la soglia alla stessa penalità di ALT, ma con frequenza più bassa. Per farli entrare servirebbero 6 esami (EPV 17.3, sotto 20) oppure toglierli a mano ad ALT. Rispetto all’elaborazione 02 entra ALT.\n\nImportanza degli esami nella RSF (variante oblique) con tutti i 25 esami\n\n\nImportanza per permutazione dei 25 esami nella RSF (variante oblique) stimata su tutta la coorte\n\n\n\nPosto\nEsame\nImportanza (VIMP)\nIC 95%\n\n\n\n\n1\nPiastrine\n0.0189\n0.0046 – 0.0332\n\n\n2\nGammaglobuline\n0.0161\n0.0038 – 0.0284\n\n\n3\nGGT\n0.0134\n0.0007 – 0.0262\n\n\n4\nColesterolo totale\n0.0126\n0.0031 – 0.0222\n\n\n5\nGlobuli bianchi\n0.0120\n0.0006 – 0.0234\n\n\n6\nLDL\n0.0101\n0.0020 – 0.0181\n\n\n7\nPT\n0.0086\n0.0005 – 0.0166\n\n\n8\nALT\n0.0070\n0.0007 – 0.0133\n\n\n9\nAlbumina\n0.0067\n-0.0029 – 0.0163\n\n\n10\nGlobuli rossi\n0.0067\n-0.0000 – 0.0133\n\n\n11\nGlicemia\n0.0033\n-0.0028 – 0.0094\n\n\n12\nSodio\n0.0025\n-0.0029 – 0.0079\n\n\n13\nBilirubina\n0.0024\n-0.0029 – 0.0076\n\n\n14\nAST\n0.0023\n-0.0011 – 0.0057\n\n\n15\nEmoglobina\n0.0017\n-0.0055 – 0.0088\n\n\n16\nTrigliceridi\n0.0013\n-0.0023 – 0.0049\n\n\n17\nINR\n0.0004\n-0.0056 – 0.0065\n\n\n18\nHDL\n0.0000\n-0.0046 – 0.0047\n\n\n19\nALP\n-0.0003\n-0.0028 – 0.0023\n\n\n20\nCreatinina\n-0.0007\n-0.0037 – 0.0022\n\n\n21\nLinfociti\n-0.0008\n-0.0038 – 0.0023\n\n\n22\nProteine totali\n-0.0008\n-0.0035 – 0.0020\n\n\n23\nNeutrofili\n-0.0009\n-0.0036 – 0.0018\n\n\n24\nPotassio\n-0.0010\n-0.0034 – 0.0014\n\n\n25\nMCV\n-0.0011\n-0.0037 – 0.0016\n\n\n\n\nRSF, variante oblique (aorsf, 1000 alberi, parametri predefiniti). VIMP: di quanto cala il C-index fuori dal campione (out-of-bag) quando i valori dell’esame vengono mescolati a caso tra i pazienti. In grassetto gli esami con IC tutto sopra zero.\n\n\nScarica la tabella: Word · LaTeX\n\n\n\nCon la RSF nella variante oblique (Jaeger et al. 2019), che divide i pazienti su combinazioni di esami, i primi 5 esami per importanza sono piastrine, gammaglobuline, GGT, colesterolo totale, globuli bianchi: 4 su 5 coincidono con quelli scelti dal LASSO-Cox. Esami con intervallo di confidenza (Ishwaran e Lu 2019) tutto sopra zero: piastrine, gammaglobuline, GGT, colesterolo totale, globuli bianchi, LDL, PT, ALT.",
+    "text": "4. Selezione delle feature\n\nNumero di esami: eventi per variabile (EPV)\n\\[\\text{EPV} = \\frac{\\text{numero di eventi}}{\\text{numero di variabili}}\n\\quad\\Longrightarrow\\quad\n\\text{numero massimo di variabili} = \\frac{\\text{numero di eventi}}{\\text{EPV}}\\]\nHarrell, Lee e Mark (1996) raccomandano da 10 a 20 eventi per variabile. Con la soglia prudente di 20 e i 104 eventi della coorte:\n\\[\\frac{104}{20} = 5.2 \\;\\Longrightarrow\\; 5 \\text{ esami}\\]\narrotondato per difetto. Per ripetere la stessa analisi dell’elaborazione 01 sul nuovo dataset, il numero di esami resta quello fissato a priori: 4 (EPV = 104/4 = 26, sopra la soglia di 20). Quali 4, tra i 25 candidati, lo decide la stability selection con LASSO-Cox, metodo penalizzato (Tibshirani 1997).\n\nMetodo di selezione: stability selection con LASSO-Cox. È un metodo embedded (la selezione avviene dentro la stima di un modello, non con test sui singoli esami), multivariato (i 25 esami entrano insieme, quindi un esame ridondante rispetto a un altro tende a non essere scelto) e supervisionato (usa outcome e tempo all’evento). Due componenti:\n\nLASSO-Cox (Tibshirani 1997): regressione di Cox con penalità L1, che porta esattamente a zero i coefficienti degli esami meno utili; più forte la penalità (lambda), meno esami restano nel modello.\nStability selection (Meinshausen e Bühlmann 2010): il LASSO-Cox viene ripetuto su 1000 sottocampioni casuali di metà dei pazienti, e per ogni esame si conta in quale frazione dei sottocampioni è selezionato (frequenza di selezione). Si tengono gli esami scelti in modo stabile, non quelli scelti per caso in un singolo campione.\n\nNon si usano p-value né selezione per passi (stepwise). La selezione è fatta sulla coorte 365 (365 pazienti, 104 eventi), con lo stesso outcome del modello.\n\n25 esami al baseline. Valori implausibili trattati come mancanti (limiti fissi); trasformazione logaritmica se |asimmetria| &gt; 1; mancanti sostituiti con la mediana; standardizzazione.\nglmnet, famiglia Cox, alpha = 1 (LASSO puro), 40 valori di penalità (lambda minima = 2% della massima), gestione dei tempi coincidenti di Breslow.\nSoglia di stabilità: frequenza di selezione ≥ 0.6. Lambda di riferimento: la penalità più forte con almeno 4 esami stabili (qui 0.0832).\nLambda stabile: la penalità più forte alla quale l’esame supera la soglia (più alta = più robusto).\n\n\n\nFrequenza di selezione dei 25 esami alla lambda di riferimento (1000 sottocampioni)\n\n\n\n\n\n\n\n\n\nPosto\nEsame\nFrequenza alla λ di riferimento\nLambda stabile\n\n\n\n\n1\nPiastrine\n0.992\n0.168\n\n\n2\nGGT\n0.874\n0.102\n\n\n3\nGammaglobuline\n0.853\n0.112\n\n\n4\nColesterolo totale\n0.625\n0.0832\n\n\n5\nGlobuli bianchi\n0.481\n0.0616\n\n\n6\nAlbumina\n0.457\n0.0557\n\n\n7\nGlobuli rossi\n0.440\n0.0151\n\n\n8\nLDL\n0.417\n0.00828\n\n\n9\nALT\n0.357\n0.0616\n\n\n10\nPT\n0.261\n0.0112\n\n\n11\nBilirubina\n0.133\n0.0226\n\n\n12\nGlicemia\n0.106\n0.0305\n\n\n13\nEmoglobina\n0.065\n0.0124\n\n\n14\nSodio\n0.036\n0.025\n\n\n15\nNeutrofili\n0.007\n0.0137\n\n\n16\nMCV\n0.006\n0.0151\n\n\n17\nPotassio\n0.004\n0.0167\n\n\n18\nHDL\n0.004\n0.0167\n\n\n19\nALP\n0.003\n0.0151\n\n\n20\nCreatinina\n0.003\n0.0137\n\n\n21\nTrigliceridi\n0.003\n0.0101\n\n\n22\nProteine totali\n0.001\n0.0204\n\n\n23\nAST\n0.001\n0.00828\n\n\n24\nINR\n0.000\n0.0124\n\n\n25\nLinfociti\n0.000\n0.0101\n\n\n\n\nIn grassetto gli esami selezionati (frequenza ≥ 0.6).\n\n\nScarica la tabella: Word · LaTeX\n\n\n\n\n\n\n\n\n\n\n\nFigura 1: Frequenza di selezione in funzione della penalità (B = 1000). Penalità più forte a sinistra. Linee tratteggiate: lambda di riferimento (verticale) e soglia di 0.6 (orizzontale). In colore i cinque esami più frequenti alla lambda di riferimento.\n\n\n\n\n\nEsami selezionati: piastrine, GGT, gammaglobuline, colesterolo totale. Frequenze: piastrine (0.992), GGT (0.874), gammaglobuline (0.853), colesterolo totale (0.625); il primo escluso è globuli bianchi (0.481). Rispetto al dataset del 25/11/2026 (elaborazione 01: piastrine, GGT, globuli bianchi, gammaglobuline) i globuli bianchi escono e entra il colesterolo totale, che allora era il quinto esame (0.588), appena sotto la soglia.\n\nImportanza degli esami nella RSF (variante oblique) con tutti i 25 esami\n\n\nImportanza per permutazione dei 25 esami nella RSF (variante oblique) stimata su tutta la coorte\n\n\n\nPosto\nEsame\nImportanza (VIMP)\nIC 95%\n\n\n\n\n1\nPiastrine\n0.0189\n0.0046 – 0.0332\n\n\n2\nGammaglobuline\n0.0161\n0.0038 – 0.0284\n\n\n3\nGGT\n0.0134\n0.0007 – 0.0262\n\n\n4\nColesterolo totale\n0.0126\n0.0031 – 0.0222\n\n\n5\nGlobuli bianchi\n0.0120\n0.0006 – 0.0234\n\n\n6\nLDL\n0.0101\n0.0020 – 0.0181\n\n\n7\nPT\n0.0086\n0.0005 – 0.0166\n\n\n8\nALT\n0.0070\n0.0007 – 0.0133\n\n\n9\nAlbumina\n0.0067\n-0.0029 – 0.0163\n\n\n10\nGlobuli rossi\n0.0067\n-0.0000 – 0.0133\n\n\n11\nGlicemia\n0.0033\n-0.0028 – 0.0094\n\n\n12\nSodio\n0.0025\n-0.0029 – 0.0079\n\n\n13\nBilirubina\n0.0024\n-0.0029 – 0.0076\n\n\n14\nAST\n0.0023\n-0.0011 – 0.0057\n\n\n15\nEmoglobina\n0.0017\n-0.0055 – 0.0088\n\n\n16\nTrigliceridi\n0.0013\n-0.0023 – 0.0049\n\n\n17\nINR\n0.0004\n-0.0056 – 0.0065\n\n\n18\nHDL\n0.0000\n-0.0046 – 0.0047\n\n\n19\nALP\n-0.0003\n-0.0028 – 0.0023\n\n\n20\nCreatinina\n-0.0007\n-0.0037 – 0.0022\n\n\n21\nLinfociti\n-0.0008\n-0.0038 – 0.0023\n\n\n22\nProteine totali\n-0.0008\n-0.0035 – 0.0020\n\n\n23\nNeutrofili\n-0.0009\n-0.0036 – 0.0018\n\n\n24\nPotassio\n-0.0010\n-0.0034 – 0.0014\n\n\n25\nMCV\n-0.0011\n-0.0037 – 0.0016\n\n\n\n\nRSF, variante oblique (aorsf, 1000 alberi, parametri predefiniti). VIMP: di quanto cala il C-index fuori dal campione (out-of-bag) quando i valori dell’esame vengono mescolati a caso tra i pazienti. In grassetto gli esami con IC tutto sopra zero.\n\n\nScarica la tabella: Word · LaTeX\n\n\n\nCon la RSF nella variante oblique (Jaeger et al. 2019), che divide i pazienti su combinazioni di esami, i primi 4 esami per importanza sono piastrine, gammaglobuline, GGT, colesterolo totale: 4 su 4 coincidono con quelli scelti dal LASSO-Cox. Esami con intervallo di confidenza (Ishwaran e Lu 2019) tutto sopra zero: piastrine, gammaglobuline, GGT, colesterolo totale, globuli bianchi, LDL, PT, ALT.",
     "crumbs": [
       "Elaborazioni",
-      "RSF per progressione malattia epatica, con varici (III)"
+      "RSF per progressione malattia epatica, con varici (II)"
     ]
   },
   {
-    "objectID": "elaborazioni/03-progressione-con-varici-iii.html#auc-al-crescere-del-numero-di-esami",
-    "href": "elaborazioni/03-progressione-con-varici-iii.html#auc-al-crescere-del-numero-di-esami",
-    "title": "RSF per progressione malattia epatica, con varici (III)",
+    "objectID": "elaborazioni/02-progressione-con-varici-ii.html#auc-al-crescere-del-numero-di-esami",
+    "href": "elaborazioni/02-progressione-con-varici-ii.html#auc-al-crescere-del-numero-di-esami",
+    "title": "RSF per progressione malattia epatica, con varici (II)",
     "section": "AUC al crescere del numero di esami",
-    "text": "AUC al crescere del numero di esami\nRSF (variante oblique) con i primi k esami, nell’ordine del LASSO-Cox (lambda stabile, dalla più alta); AUC a 4 anni negli stessi 50 fold delle prestazioni (sezione 6).\n\n\n\n\n\n\n\n\nFigura 2: AUC a 4 anni al crescere del numero di esami, RSF (variante oblique) (media ± errore standard sui 50 fold, con la correzione di Nadeau e Bengio (2003)).\n\n\n\n\n\n\n\nAUC a 4 anni della RSF (variante oblique) con i primi k esami (validazione incrociata 5 fold × 10 ripetizioni)\n\n\n\nNumero di esami\nEsame aggiunto\nAUC a 4 anni\n\n\n\n\n1\nPiastrine\n0.781 ± 0.082\n\n\n2\nGammaglobuline\n0.793 ± 0.074\n\n\n3\nGGT\n0.800 ± 0.073\n\n\n4\nColesterolo totale\n0.782 ± 0.088\n\n\n5\nALT\n0.812 ± 0.079\n\n\n6\nGlobuli bianchi\n0.815 ± 0.076\n\n\n7\nAlbumina\n0.825 ± 0.072\n\n\n8\nGlicemia\n0.821 ± 0.076\n\n\n\n\nMedia ± DS tra i 50 fold.\n\n\nScarica la tabella: Word · LaTeX\n\n\n\nLa curva è la stessa dell’elaborazione 02: i primi 5 esami nell’ordine del LASSO-Cox sono proprio quelli di questo modello. Con le sole piastrine l’AUC è 0.781; con 4 esami 0.782; con 5 esami (aggiunta di ALT) 0.812; con 8 esami 0.821.",
+    "text": "AUC al crescere del numero di esami\nRSF (variante oblique) con i primi k esami, nell’ordine del LASSO-Cox (lambda stabile, dalla più alta); AUC a 4 anni negli stessi 50 fold delle prestazioni (sezione 6).\n\n\n\n\n\n\n\n\nFigura 2: AUC a 4 anni al crescere del numero di esami, RSF (variante oblique) (media ± errore standard sui 50 fold, con la correzione di Nadeau e Bengio (2003)).\n\n\n\n\n\n\n\nAUC a 4 anni della RSF (variante oblique) con i primi k esami (validazione incrociata 5 fold × 10 ripetizioni)\n\n\n\nNumero di esami\nEsame aggiunto\nAUC a 4 anni\n\n\n\n\n1\nPiastrine\n0.781 ± 0.082\n\n\n2\nGammaglobuline\n0.793 ± 0.074\n\n\n3\nGGT\n0.800 ± 0.073\n\n\n4\nColesterolo totale\n0.782 ± 0.088\n\n\n5\nALT\n0.812 ± 0.079\n\n\n6\nGlobuli bianchi\n0.815 ± 0.076\n\n\n7\nAlbumina\n0.825 ± 0.072\n\n\n8\nGlicemia\n0.821 ± 0.076\n\n\n\n\nMedia ± DS tra i 50 fold.\n\n\nScarica la tabella: Word · LaTeX\n\n\n\nCon le sole piastrine l’AUC è 0.781; con i primi quattro esami 0.782; con 8 esami 0.821. A differenza del dataset del 25/11/2026, qui il quarto esame (colesterolo totale) non migliora l’AUC, mentre gli esami successivi la fanno salire. Il modello resta comunque a 4 esami, come fissato a priori: la curva è un’analisi descrittiva, non serve a scegliere il numero di esami.",
     "crumbs": [
       "Elaborazioni",
-      "RSF per progressione malattia epatica, con varici (III)"
+      "RSF per progressione malattia epatica, con varici (II)"
     ]
   },
   {
-    "objectID": "elaborazioni/03-progressione-con-varici-iii.html#modello",
-    "href": "elaborazioni/03-progressione-con-varici-iii.html#modello",
-    "title": "RSF per progressione malattia epatica, con varici (III)",
+    "objectID": "elaborazioni/02-progressione-con-varici-ii.html#modello",
+    "href": "elaborazioni/02-progressione-con-varici-ii.html#modello",
+    "title": "RSF per progressione malattia epatica, con varici (II)",
     "section": "5. Modello e iperparametri",
-    "text": "5. Modello e iperparametri\nDue modelli confrontati alla pari, con gli stessi esami (piastrine, GGT, gammaglobuline, colesterolo totale, ALT) e la stessa coorte: Random Survival Forest nella variante oblique (Jaeger et al. 2019), che divide i pazienti su combinazioni lineari degli esami, e modello di Cox. Nessun iperparametro è stato ottimizzato: per la RSF si usano i valori predefiniti del pacchetto aorsf, tranne il numero di alberi (1000).\n\n\nIperparametri dei due modelli\n\n\n\n\n\n\n\n\nParametro\nRSF (variante oblique)\nCox\n\n\n\n\nEsami\nPiastrine, GGT, Gammaglobuline, Colesterolo totale, ALT\nPiastrine, GGT, Gammaglobuline, Colesterolo totale, ALT\n\n\nAlberi\n1000\n—\n\n\nEsami provati a ogni divisione (mtry)\n3\n—\n\n\nDivisione dei nodi\ncombinazione lineare degli esami, coefficienti da regressione di Cox (1 iterazione di Newton-Raphson)\n—\n\n\nScelta del punto di divisione\nlog-rank su 5 punti a caso; fino a 3 tentativi; statistica minima 3.84\n—\n\n\nDimensione dei nodi\nper dividere: almeno 10 pazienti e 5 eventi; nodo terminale: almeno 5 pazienti e 1 evento\n—\n\n\nCampionamento per albero\nbootstrap, frazione 0.632\n—\n\n\nTrasformazioni\nnessuna\nlog degli esami con |asimmetria| &gt; 1 nel training\n\n\nLegami tra tempi di evento\nefron\nefron\n\n\nPenalizzazione\nnessuna\nnessuna (massima verosimiglianza)\n\n\nMancanti\nmediana del training\nmediana del training\n\n\nPazienti / eventi\n365 / 104\n365 / 104\n\n\nTempo\nanni dalla prima visita (dalle date)\nanni dalla prima visita (dalle date)\n\n\nPacchetto R\naorsf 0.1.6\nsurvival 3.8.13\n\n\n\n\nRSF (variante oblique): valori predefiniti di aorsf tranne il numero di alberi. Mancanti e trasformazioni stimati nel training di ogni fold.\n\n\nScarica la tabella: Word · LaTeX",
+    "text": "5. Modello e iperparametri\nDue modelli confrontati alla pari, con gli stessi esami (piastrine, GGT, gammaglobuline, colesterolo totale) e la stessa coorte: Random Survival Forest nella variante oblique (Jaeger et al. 2019), che divide i pazienti su combinazioni lineari degli esami, e modello di Cox. Nessun iperparametro è stato ottimizzato: per la RSF si usano i valori predefiniti del pacchetto aorsf, tranne il numero di alberi (1000).\n\n\nIperparametri dei due modelli\n\n\n\n\n\n\n\n\nParametro\nRSF (variante oblique)\nCox\n\n\n\n\nEsami\nPiastrine, GGT, Gammaglobuline, Colesterolo totale\nPiastrine, GGT, Gammaglobuline, Colesterolo totale\n\n\nAlberi\n1000\n—\n\n\nEsami provati a ogni divisione (mtry)\n2\n—\n\n\nDivisione dei nodi\ncombinazione lineare degli esami, coefficienti da regressione di Cox (1 iterazione di Newton-Raphson)\n—\n\n\nScelta del punto di divisione\nlog-rank su 5 punti a caso; fino a 3 tentativi; statistica minima 3.84\n—\n\n\nDimensione dei nodi\nper dividere: almeno 10 pazienti e 5 eventi; nodo terminale: almeno 5 pazienti e 1 evento\n—\n\n\nCampionamento per albero\nbootstrap, frazione 0.632\n—\n\n\nTrasformazioni\nnessuna\nlog degli esami con |asimmetria| &gt; 1 nel training\n\n\nLegami tra tempi di evento\nefron\nefron\n\n\nPenalizzazione\nnessuna\nnessuna (massima verosimiglianza)\n\n\nMancanti\nmediana del training\nmediana del training\n\n\nPazienti / eventi\n365 / 104\n365 / 104\n\n\nTempo\nanni dalla prima visita (dalle date)\nanni dalla prima visita (dalle date)\n\n\nPacchetto R\naorsf 0.1.6\nsurvival 3.8.13\n\n\n\n\nRSF (variante oblique): valori predefiniti di aorsf tranne il numero di alberi. Mancanti e trasformazioni stimati nel training di ogni fold.\n\n\nScarica la tabella: Word · LaTeX",
     "crumbs": [
       "Elaborazioni",
-      "RSF per progressione malattia epatica, con varici (III)"
+      "RSF per progressione malattia epatica, con varici (II)"
     ]
   },
   {
-    "objectID": "elaborazioni/03-progressione-con-varici-iii.html#risultati",
-    "href": "elaborazioni/03-progressione-con-varici-iii.html#risultati",
-    "title": "RSF per progressione malattia epatica, con varici (III)",
+    "objectID": "elaborazioni/02-progressione-con-varici-ii.html#risultati",
+    "href": "elaborazioni/02-progressione-con-varici-ii.html#risultati",
+    "title": "RSF per progressione malattia epatica, con varici (II)",
     "section": "6. Risultati",
-    "text": "6. Risultati\nValidazione incrociata a 5 fold ripetuta 10 volte (fold stratificati per evento, gli stessi per tutti i modelli); metriche sui pazienti lasciati fuori, all’orizzonte di 4 anni. Nel training di ogni fold si stimano mediane, modello e soglia di rischio (incidenza cumulativa a 4 anni, circa 10%). Accuratezza, sensibilità, specificità e Brier pesano i pazienti per l’inverso della probabilità di non essere censurati (IPCW). I due modelli usano i 5 esami scelti su tutta la coorte, compresi i pazienti di test. Stima onesta (LASSO-Cox con la stessa regola rifatto nel training di ogni fold): AUC 0.803 per la RSF e 0.809 per il Cox. Con 4 esami (elaborazione 02) l’AUC era 0.781 per la RSF e 0.806 per il Cox.\n\n\nPrestazioni a 4 anni in validazione incrociata (5 fold × 10 ripetizioni)\n\n\n\n\n\n\n\n\n\n\n\n\nModello\nAccuratezza\nSensibilità\nSpecificità\nAUC a 4 anni\nC-index\nBrier a 4 anni\n\n\n\n\nRSF (variante oblique), 5 esami\n0.704 ± 0.052\n0.792 ± 0.141\n0.694 ± 0.054\n0.811 ± 0.081\n0.782 ± 0.054\n0.078 ± 0.018\n\n\nCox, 5 esami\n0.754 ± 0.051\n0.741 ± 0.179\n0.753 ± 0.051\n0.828 ± 0.073\n0.795 ± 0.046\n0.074 ± 0.019\n\n\n\n\nMedia ± DS tra i 50 fold. Brier: più basso è meglio.\n\n\nScarica la tabella: Word · LaTeX\n\n\n\n\nTerzili di rischio a 4 anni\nIn ogni fold i pazienti di test sono divisi in tre gruppi di rischio previsto (basso, medio, alto) con i limiti stimati nel training: 33° e 67° percentile del rischio previsto (per il Cox sul training stesso, per la RSF fuori dal campione bootstrap di ogni albero). Sensibilità e specificità (IPCW) per due regole: positivo = rischio alto; positivo = rischio medio o alto.\n\n\nSensibilità e specificità a 4 anni per terzili di rischio (validazione incrociata 5 fold × 10 ripetizioni)\n\n\n\n\n\n\n\n\n\n\nModello\nAlto: sensibilità\nAlto: specificità\nMedio o alto: sensibilità\nMedio o alto: specificità\n\n\n\n\nRSF (variante oblique), 5 esami\n0.787 ± 0.146\n0.704 ± 0.058\n0.943 ± 0.079\n0.339 ± 0.058\n\n\nCox, 5 esami\n0.800 ± 0.171\n0.711 ± 0.058\n0.959 ± 0.070\n0.353 ± 0.069\n\n\n\n\nMedia ± DS tra i 50 fold. Alto: positivi i pazienti nel terzile di rischio più alto. Medio o alto: positivi i pazienti nel secondo o terzo terzile.\n\n\nScarica la tabella: Word · LaTeX\n\n\n\n\n\nPazienti, eventi e incidenza osservata a 4 anni per terzile di rischio previsto\n\n\n\n\n\n\n\n\n\n\n\nModello\nTerzile\nPazienti\nEventi\nRischio medio previsto\nIncidenza osservata (KM)\n\n\n\n\nRSF (variante oblique), 5 esami\nbasso (&lt; 3.0%)\n119\n11\n1.8%\n1.7%\n\n\n\nmedio (3.0–10.5%)\n124\n25\n5.9%\n4.3%\n\n\n\nalto (≥ 10.5%)\n122\n68\n24.2%\n23.5%\n\n\nCox, 5 esami\nbasso (&lt; 2.8%)\n122\n8\n1.6%\n1.1%\n\n\n\nmedio (2.8–8.3%)\n122\n25\n5.1%\n4.3%\n\n\n\nalto (≥ 8.3%)\n121\n71\n22.0%\n24.3%\n\n\n\n\nLimiti dei terzili: media tra i fold. Pazienti di test riuniti per ripetizione (ognuno una volta), poi media sulle 10 ripetizioni. Incidenza osservata: Kaplan-Meier a 4 anni.\n\n\nScarica la tabella: Word · LaTeX\n\n\n\n\n\n\n\n\n\n\n\nFigura 3: Incidenza cumulativa della prima complicanza (1 − Kaplan-Meier) per terzile di rischio previsto a 4 anni, in validazione incrociata: verde rischio basso, giallo medio, rosso alto. Media sulle 10 ripetizioni delle curve dei pazienti di test; bande: IC 95%. Linea tratteggiata: orizzonte di 4 anni. Sotto le curve, i pazienti ancora a rischio.\n\n\n\n\n\n\n\nCalibrazione a 4 anni\nPrevisioni fuori dal fold, mediate sulle 10 ripetizioni (una per paziente). Punti: quintili di rischio previsto, con incidenza osservata (Kaplan-Meier) e intervallo di confidenza al 95%. Linea: curva di calibrazione liscia (Austin et al. 2020). Diagonale: calibrazione perfetta.\n\n\n\n\n\n\n\n\nFigura 4: Calibrazione a 4 anni in validazione incrociata.\n\n\n\n\n\n\n\nCalibrazione a 4 anni in validazione incrociata\n\n\n\n\n\n\n\n\n\n\n\n\nModello\nRischio medio previsto\nIncidenza osservata\nO/E\nPendenza\nICI\nE90\n\n\n\n\nRSF (variante oblique), 5 esami\n10.7%\n9.9%\n0.93\n0.95\n0.012\n0.030\n\n\nCox, 5 esami\n9.5%\n9.9%\n1.04\n0.95\n0.010\n0.015\n\n\n\n\nO/E: incidenza osservata / rischio medio previsto (ideale 1). Pendenza: ideale 1; minore di 1 vuol dire rischi previsti troppo estremi. ICI ed E90: differenza assoluta media e 90° percentile tra rischio previsto e osservato (ideale 0).\n\n\nScarica la tabella: Word · LaTeX",
+    "text": "6. Risultati\nValidazione incrociata a 5 fold ripetuta 10 volte (fold stratificati per evento, gli stessi per tutti i modelli); metriche sui pazienti lasciati fuori, all’orizzonte di 4 anni. Nel training di ogni fold si stimano mediane, modello e soglia di rischio (incidenza cumulativa a 4 anni, circa 10%). Accuratezza, sensibilità, specificità e Brier pesano i pazienti per l’inverso della probabilità di non essere censurati (IPCW). I due modelli usano i 4 esami scelti su tutta la coorte, compresi i pazienti di test.\n\n\nPrestazioni a 4 anni in validazione incrociata (5 fold × 10 ripetizioni)\n\n\n\n\n\n\n\n\n\n\n\n\nModello\nAccuratezza\nSensibilità\nSpecificità\nAUC a 4 anni\nC-index\nBrier a 4 anni\n\n\n\n\nRSF (variante oblique), 4 esami\n0.665 ± 0.056\n0.689 ± 0.184\n0.661 ± 0.060\n0.781 ± 0.089\n0.758 ± 0.061\n0.080 ± 0.020\n\n\nCox, 4 esami\n0.729 ± 0.050\n0.688 ± 0.191\n0.731 ± 0.053\n0.806 ± 0.073\n0.776 ± 0.050\n0.077 ± 0.020\n\n\n\n\nMedia ± DS tra i 50 fold. Brier: più basso è meglio.\n\n\nScarica la tabella: Word · LaTeX\n\n\n\n\nTerzili di rischio a 4 anni\nIn ogni fold i pazienti di test sono divisi in tre gruppi di rischio previsto (basso, medio, alto) con i limiti stimati nel training: 33° e 67° percentile del rischio previsto (per il Cox sul training stesso, per la RSF fuori dal campione bootstrap di ogni albero). Sensibilità e specificità (IPCW) per due regole: positivo = rischio alto; positivo = rischio medio o alto.\n\n\nSensibilità e specificità a 4 anni per terzili di rischio (validazione incrociata 5 fold × 10 ripetizioni)\n\n\n\n\n\n\n\n\n\n\nModello\nAlto: sensibilità\nAlto: specificità\nMedio o alto: sensibilità\nMedio o alto: specificità\n\n\n\n\nRSF (variante oblique), 4 esami\n0.678 ± 0.166\n0.699 ± 0.065\n0.944 ± 0.079\n0.342 ± 0.064\n\n\nCox, 4 esami\n0.745 ± 0.187\n0.709 ± 0.062\n0.948 ± 0.075\n0.351 ± 0.066\n\n\n\n\nMedia ± DS tra i 50 fold. Alto: positivi i pazienti nel terzile di rischio più alto. Medio o alto: positivi i pazienti nel secondo o terzo terzile.\n\n\nScarica la tabella: Word · LaTeX\n\n\n\n\n\nPazienti, eventi e incidenza osservata a 4 anni per terzile di rischio previsto\n\n\n\n\n\n\n\n\n\n\n\nModello\nTerzile\nPazienti\nEventi\nRischio medio previsto\nIncidenza osservata (KM)\n\n\n\n\nRSF (variante oblique), 4 esami\nbasso (&lt; 3.4%)\n119\n9\n1.9%\n1.6%\n\n\n\nmedio (3.4–11.1%)\n125\n33\n6.5%\n7.5%\n\n\n\nalto (≥ 11.1%)\n121\n62\n23.1%\n20.5%\n\n\nCox, 4 esami\nbasso (&lt; 3.2%)\n122\n5\n1.9%\n1.5%\n\n\n\nmedio (3.2–9.0%)\n123\n32\n5.7%\n5.5%\n\n\n\nalto (≥ 9.0%)\n120\n67\n21.8%\n22.9%\n\n\n\n\nLimiti dei terzili: media tra i fold. Pazienti di test riuniti per ripetizione (ognuno una volta), poi media sulle 10 ripetizioni. Incidenza osservata: Kaplan-Meier a 4 anni.\n\n\nScarica la tabella: Word · LaTeX\n\n\n\n\n\n\n\n\n\n\n\nFigura 3: Incidenza cumulativa della prima complicanza (1 − Kaplan-Meier) per terzile di rischio previsto a 4 anni, in validazione incrociata: verde rischio basso, giallo medio, rosso alto. Media sulle 10 ripetizioni delle curve dei pazienti di test; bande: IC 95%. Linea tratteggiata: orizzonte di 4 anni. Sotto le curve, i pazienti ancora a rischio.\n\n\n\n\n\n\n\nCalibrazione a 4 anni\nPrevisioni fuori dal fold, mediate sulle 10 ripetizioni (una per paziente). Punti: quintili di rischio previsto, con incidenza osservata (Kaplan-Meier) e intervallo di confidenza al 95%. Linea: curva di calibrazione liscia (Austin et al. 2020). Diagonale: calibrazione perfetta.\n\n\n\n\n\n\n\n\nFigura 4: Calibrazione a 4 anni in validazione incrociata.\n\n\n\n\n\n\n\nCalibrazione a 4 anni in validazione incrociata\n\n\n\n\n\n\n\n\n\n\n\n\nModello\nRischio medio previsto\nIncidenza osservata\nO/E\nPendenza\nICI\nE90\n\n\n\n\nRSF (variante oblique), 4 esami\n10.5%\n9.9%\n0.95\n0.90\n0.017\n0.045\n\n\nCox, 4 esami\n9.7%\n9.9%\n1.02\n0.93\n0.013\n0.020\n\n\n\n\nO/E: incidenza osservata / rischio medio previsto (ideale 1). Pendenza: ideale 1; minore di 1 vuol dire rischi previsti troppo estremi. ICI ed E90: differenza assoluta media e 90° percentile tra rischio previsto e osservato (ideale 0).\n\n\nScarica la tabella: Word · LaTeX",
     "crumbs": [
       "Elaborazioni",
-      "RSF per progressione malattia epatica, con varici (III)"
+      "RSF per progressione malattia epatica, con varici (II)"
     ]
   },
   {
-    "objectID": "elaborazioni/03-progressione-con-varici-iii.html#bibliografia",
-    "href": "elaborazioni/03-progressione-con-varici-iii.html#bibliografia",
-    "title": "RSF per progressione malattia epatica, con varici (III)",
+    "objectID": "elaborazioni/02-progressione-con-varici-ii.html#bibliografia",
+    "href": "elaborazioni/02-progressione-con-varici-ii.html#bibliografia",
+    "title": "RSF per progressione malattia epatica, con varici (II)",
     "section": "Bibliografia",
     "text": "Bibliografia\n\n\nAustin, Peter C., Frank E. Harrell, e David van Klaveren. 2020. «Graphical calibration curves and the integrated calibration index (ICI) for survival models». Statistics in Medicine 39 (21): 2714–42. https://doi.org/10.1002/sim.8570.\n\n\nHarrell, Frank E., Kerry L. Lee, e Daniel B. Mark. 1996. «Multivariable prognostic models: issues in developing models, evaluating assumptions and adequacy, and measuring and reducing errors». Statistics in Medicine 15 (4): 361–87. https://doi.org/10.1002/(SICI)1097-0258(19960229)15:4%3C361::AID-SIM168%3E3.0.CO;2-4.\n\n\nIshwaran, Hemant, e Min Lu. 2019. «Standard errors and confidence intervals for variable importance in random forest regression, classification, and survival». Statistics in Medicine 38 (4): 558–82. https://doi.org/10.1002/sim.7803.\n\n\nJaeger, Byron C., D. Leann Long, Dustin M. Long, et al. 2019. «Oblique random survival forests». The Annals of Applied Statistics 13 (3): 1847–83. https://doi.org/10.1214/19-AOAS1261.\n\n\nMeinshausen, Nicolai, e Peter Bühlmann. 2010. «Stability selection». Journal of the Royal Statistical Society: Series B (Statistical Methodology) 72 (4): 417–73. https://doi.org/10.1111/j.1467-9868.2010.00740.x.\n\n\nNadeau, Claude, e Yoshua Bengio. 2003. «Inference for the generalization error». Machine Learning 52 (3): 239–81. https://doi.org/10.1023/A:1024068626366.\n\n\nTibshirani, Robert. 1997. «The lasso method for variable selection in the Cox model». Statistics in Medicine 16 (4): 385–95. https://doi.org/10.1002/(SICI)1097-0258(19970228)16:4%3C385::AID-SIM380%3E3.0.CO;2-3.",
     "crumbs": [
       "Elaborazioni",
-      "RSF per progressione malattia epatica, con varici (III)"
+      "RSF per progressione malattia epatica, con varici (II)"
+    ]
+  },
+  {
+    "objectID": "elaborazioni/04-progressione-con-varici-iv.html",
+    "href": "elaborazioni/04-progressione-con-varici-iv.html",
+    "title": "RSF per progressione malattia epatica, con varici (IV)",
+    "section": "",
+    "text": "Ultimo aggiornamento: 15/12/2026, ore 13:29",
+    "crumbs": [
+      "Elaborazioni",
+      "RSF per progressione malattia epatica, con varici (IV)"
+    ]
+  },
+  {
+    "objectID": "elaborazioni/04-progressione-con-varici-iv.html#domanda",
+    "href": "elaborazioni/04-progressione-con-varici-iv.html#domanda",
+    "title": "RSF per progressione malattia epatica, con varici (IV)",
+    "section": "Domanda di ricerca",
+    "text": "Domanda di ricerca\n\nCon quali esami di laboratorio di routine, misurati alla prima visita, è possibile predire tramite un modello di sopravvivenza (Random Survival Forest, variante oblique, o Cox) la prima complicanza epatica (ascite, encefalopatia, sanguinamento gastrointestinale, HCC o varici) in pazienti con epatopatia cronica compensata?\n\n\n\n1Dataset→2Selezione della coorte→3Descrittiva della coorte→4Selezione delle feature→5Modello→6Risultati",
+    "crumbs": [
+      "Elaborazioni",
+      "RSF per progressione malattia epatica, con varici (IV)"
+    ]
+  },
+  {
+    "objectID": "elaborazioni/04-progressione-con-varici-iv.html#descrizione",
+    "href": "elaborazioni/04-progressione-con-varici-iv.html#descrizione",
+    "title": "RSF per progressione malattia epatica, con varici (IV)",
+    "section": "1. Descrizione",
+    "text": "1. Descrizione\n\n\n\n\n\n\n\nDataset\nDataset del 14 dicembre 2026, coorte365\n\n\nOutcome\nPrima complicanza epatica: ascite, encefalopatia, sanguinamento GI, HCC o varici\n\n\nTempo\nGiorni tra la data della prima visita e la data della visita dell’evento (o dell’ultima visita), espressi in anni (giorni / 365.25)\n\n\nSelezione delle feature\nLASSO-Cox con almeno 5 esami stabili: 6 esami, globuli bianchi inclusi (scelta fatta dopo le elaborazioni 02 e 03), esami scelti con stability selection LASSO-Cox e verificati con RSF-VIMP\n\n\nModello\nRandom Survival Forest (variante oblique) e Cox\n\n\nStato\nCompleta (risultati preliminari)",
+    "crumbs": [
+      "Elaborazioni",
+      "RSF per progressione malattia epatica, con varici (IV)"
+    ]
+  },
+  {
+    "objectID": "elaborazioni/04-progressione-con-varici-iv.html#selezione",
+    "href": "elaborazioni/04-progressione-con-varici-iv.html#selezione",
+    "title": "RSF per progressione malattia epatica, con varici (IV)",
+    "section": "2. Selezione della coorte",
+    "text": "2. Selezione della coorte\n\n\nDatabase451 pazienti, 1820 visite↓Esclusi: ascite, encefalopatia, sanguinamento GI o HCC al baseline (38)413 pazienti↓Esclusi: varici al baseline (45)368 pazienti↓Esclusi: scompenso in atto al baseline (3)365 pazienti↓Esclusi: una sola visita (nessun follow-up) (0)365 pazienti, 104 eventiCoorte coorte365\n\n\n\n\nSelezione della coorte 365 dal dataset del 14/12/2026\n\n\n\n\n\n\n\n\nPassaggio\nEsclusi\nRestano\n\n\n\n\nDatabase\n\n451\n\n\nEsclusi: ascite, encefalopatia, sanguinamento GI o HCC al baseline\n38\n413\n\n\nEsclusi: varici al baseline\n45\n368\n\n\nEsclusi: scompenso in atto al baseline\n3\n365\n\n\nEsclusi: una sola visita (nessun follow-up)\n0\n365\n\n\n\n\nScarica la tabella: Word · LaTeX",
+    "crumbs": [
+      "Elaborazioni",
+      "RSF per progressione malattia epatica, con varici (IV)"
+    ]
+  },
+  {
+    "objectID": "elaborazioni/04-progressione-con-varici-iv.html#descrittiva",
+    "href": "elaborazioni/04-progressione-con-varici-iv.html#descrittiva",
+    "title": "RSF per progressione malattia epatica, con varici (IV)",
+    "section": "3. Descrittiva della coorte",
+    "text": "3. Descrittiva della coorte\n\n\nEsami alla prima visita (baseline) dei 365 pazienti della coorte, un valore per paziente\n\n\n\n\n\n\n\n\n\n\n\n\n\nVariabile\nUnità\nValidi\nMancanti\nMedia ± DS\nMediana [Q1–Q3]\nIntervallo\nSkewness\n\n\n\n\nFollow-up\nanni\n365\n0\n8.21 ± 4.56\n7.03 [4.69–10.98]\n0.41–23.30\n0.91\n\n\nEmocromo\n\n\n\n\n\n\n\n\n\nPiastrine\n×103/µL\n365\n0\n188 ± 224\n176 [110–233]\n12–4190\n15.72\n\n\nGlobuli rossi\n×106/µL\n356\n9\n4.69 ± 0.55\n4.63 [4.38–5.00]\n3.06–7.47\n0.65\n\n\nEmoglobina\ng/dL\n365\n0\n13.8 ± 1.6\n13.9 [12.7–14.9]\n8.2–18.3\n-0.40\n\n\nMCV\nfL\n365\n0\n87.9 ± 7.7\n88.3 [84.9–92.4]\n57.4–118.0\n-0.76\n\n\nGlobuli bianchi\n×103/µL\n364\n1\n6.36 ± 1.94\n6.20 [5.00–7.58]\n2.29–12.80\n0.41\n\n\nNeutrofili\n%\n364\n1\n63.6 ± 138.9\n56.0 [51.0–62.6]\n3.7–2700.0\n18.96\n\n\nLinfociti\n%\n364\n1\n37.9 ± 103.4\n32.5 [27.6–37.8]\n1.8–2000.0\n18.91\n\n\nSintesi epatica e proteine\n\n\n\n\n\n\n\n\n\nAlbumina\ng/dL\n361\n4\n4.12 ± 0.48\n4.15 [3.89–4.40]\n1.44–5.40\n-0.78\n\n\nProteine totali\ng/dL\n363\n2\n7.28 ± 0.54\n7.30 [6.90–7.65]\n5.60–8.90\n0.06\n\n\nGammaglobuline\ng/dL\n361\n4\n1.29 ± 0.67\n1.17 [0.98–1.42]\n0.48–7.96\n5.57\n\n\nINR\n\n362\n3\n1.12 ± 0.25\n1.08 [1.00–1.19]\n0.85–4.00\n6.94\n\n\nPT\n%\n360\n5\n86.1 ± 17.3\n87.0 [75.0–98.0]\n33.0–143.0\n-0.09\n\n\nBilirubina\nmg/dL\n365\n0\n0.88 ± 0.62\n0.70 [0.51–1.01]\n0.00–6.92\n4.41\n\n\nEnzimi epatici\n\n\n\n\n\n\n\n\n\nAST\nU/L\n365\n0\n50.1 ± 55.1\n37.0 [26.0–56.0]\n10.0–807.0\n8.45\n\n\nALT\nU/L\n365\n0\n60.5 ± 65.7\n43.0 [29.0–75.0]\n10.0–936.0\n7.44\n\n\nGGT\nU/L\n365\n0\n104.0 ± 113.2\n66.0 [35.0–127.0]\n9.0–780.0\n2.70\n\n\nALP\nU/L\n363\n2\n118.9 ± 95.2\n93.0 [68.0–144.5]\n29.0–1341.1\n6.49\n\n\nFunzione renale ed elettroliti\n\n\n\n\n\n\n\n\n\nCreatinina\nmg/dL\n365\n0\n0.89 ± 0.25\n0.85 [0.72–1.00]\n0.40–2.25\n1.66\n\n\nSodio\nmmol/L\n363\n2\n140 ± 3\n141 [138–142]\n132–151\n0.14\n\n\nPotassio\nmmol/L\n365\n0\n4.48 ± 0.45\n4.50 [4.20–4.80]\n2.90–5.70\n-0.01\n\n\nMetabolismo\n\n\n\n\n\n\n\n\n\nGlicemia\nmg/dL\n363\n2\n120 ± 40\n107 [96–129]\n68–310\n2.01\n\n\nColesterolo totale\nmg/dL\n363\n2\n175 ± 43\n175 [147–198]\n81–342\n0.53\n\n\nHDL\nmg/dL\n362\n3\n49.2 ± 14.7\n45.1 [39.0–58.0]\n6.0–123.0\n1.06\n\n\nLDL\nmg/dL\n355\n10\n101.2 ± 36.7\n99.4 [75.5–123.5]\n13.2–233.8\n0.32\n\n\nTrigliceridi\nmg/dL\n364\n1\n130 ± 71\n112 [83–154]\n34–609\n2.23\n\n\n\n\nTutti i 365 pazienti della coorte. Esami: valore della prima visita; se l’esame manca alla prima visita, il primo valore disponibile nelle visite successive. Follow-up: anni dalla prima visita alla visita dell’evento o all’ultima visita (non è un esame). Validi: pazienti con il valore disponibile. Intervallo: minimo–massimo. Skewness: coefficiente G1 (come in JASP). In grassetto il riassunto da usare: media ± DS se |skewness| ≤ 1, altrimenti mediana [Q1–Q3] (distribuzione asimmetrica). Valori fuori dai limiti di plausibilità trattati come mancanti.\n\n\nScarica la tabella: Word · LaTeX",
+    "crumbs": [
+      "Elaborazioni",
+      "RSF per progressione malattia epatica, con varici (IV)"
+    ]
+  },
+  {
+    "objectID": "elaborazioni/04-progressione-con-varici-iv.html#feature",
+    "href": "elaborazioni/04-progressione-con-varici-iv.html#feature",
+    "title": "RSF per progressione malattia epatica, con varici (IV)",
+    "section": "4. Selezione delle feature",
+    "text": "4. Selezione delle feature\n\nNumero di esami: eventi per variabile (EPV)\n\\[\\text{EPV} = \\frac{\\text{numero di eventi}}{\\text{numero di variabili}}\n\\quad\\Longrightarrow\\quad\n\\text{numero massimo di variabili} = \\frac{\\text{numero di eventi}}{\\text{EPV}}\\]\nHarrell, Lee e Mark (1996) raccomandano da 10 a 20 eventi per variabile. Con la soglia prudente di 20 e i 104 eventi della coorte:\n\\[\\frac{104}{20} = 5.2 \\;\\Longrightarrow\\; 5 \\text{ esami}\\]\narrotondato per difetto. La regola del LASSO-Cox chiede quindi almeno 5 esami stabili; a quella penalità ne superano la soglia 6, due alla pari al quinto posto, e il modello li tiene tutti: EPV = 104/6 = 17.3, sotto 20 ma dentro l’intervallo 10–20 di Harrell.\nScelta fatta dopo aver visto i risultati. Questa elaborazione ripete la 02 e la 03 (stesso dataset, stessa coorte) ed è stata decisa dopo averne visto i risultati, per includere i globuli bianchi: nella 03 (5 esami, i primi per frequenza) restavano fuori. Quali esami, tra i 25 candidati, lo decide la stability selection con LASSO-Cox, metodo penalizzato (Tibshirani 1997).\n\nMetodo di selezione: stability selection con LASSO-Cox. È un metodo embedded (la selezione avviene dentro la stima di un modello, non con test sui singoli esami), multivariato (i 25 esami entrano insieme, quindi un esame ridondante rispetto a un altro tende a non essere scelto) e supervisionato (usa outcome e tempo all’evento). Due componenti:\n\nLASSO-Cox (Tibshirani 1997): regressione di Cox con penalità L1, che porta esattamente a zero i coefficienti degli esami meno utili; più forte la penalità (lambda), meno esami restano nel modello.\nStability selection (Meinshausen e Bühlmann 2010): il LASSO-Cox viene ripetuto su 1000 sottocampioni casuali di metà dei pazienti, e per ogni esame si conta in quale frazione dei sottocampioni è selezionato (frequenza di selezione). Si tengono gli esami scelti in modo stabile, non quelli scelti per caso in un singolo campione.\n\nNon si usano p-value né selezione per passi (stepwise). La selezione è fatta sulla coorte 365 (365 pazienti, 104 eventi), con lo stesso outcome del modello.\n\n25 esami al baseline. Valori implausibili trattati come mancanti (limiti fissi); trasformazione logaritmica se |asimmetria| &gt; 1; mancanti sostituiti con la mediana; standardizzazione.\nglmnet, famiglia Cox, alpha = 1 (LASSO puro), 40 valori di penalità (lambda minima = 2% della massima), gestione dei tempi coincidenti di Breslow.\nSoglia di stabilità: frequenza di selezione ≥ 0.6. Lambda di riferimento: la penalità più forte con almeno 5 esami stabili (qui 0.0616). A questa penalità superano la soglia 6 esami e si tengono tutti.\nLambda stabile: la penalità più forte alla quale l’esame supera la soglia (più alta = più robusto).\n\n\n\nFrequenza di selezione dei 25 esami alla lambda di riferimento (1000 sottocampioni)\n\n\n\n\n\n\n\n\n\nPosto\nEsame\nFrequenza alla λ di riferimento\nLambda stabile\n\n\n\n\n1\nPiastrine\n0.996\n0.168\n\n\n2\nGGT\n0.976\n0.102\n\n\n3\nGammaglobuline\n0.923\n0.112\n\n\n4\nColesterolo totale\n0.753\n0.0832\n\n\n5\nALT\n0.703\n0.0616\n\n\n6\nGlobuli bianchi\n0.616\n0.0616\n\n\n7\nAlbumina\n0.573\n0.0557\n\n\n8\nGlobuli rossi\n0.516\n0.0151\n\n\n9\nLDL\n0.474\n0.00828\n\n\n10\nPT\n0.312\n0.0112\n\n\n11\nGlicemia\n0.265\n0.0305\n\n\n12\nBilirubina\n0.238\n0.0226\n\n\n13\nSodio\n0.167\n0.025\n\n\n14\nEmoglobina\n0.127\n0.0124\n\n\n15\nNeutrofili\n0.049\n0.0137\n\n\n16\nProteine totali\n0.038\n0.0204\n\n\n17\nHDL\n0.034\n0.0167\n\n\n18\nCreatinina\n0.033\n0.0137\n\n\n19\nPotassio\n0.028\n0.0167\n\n\n20\nTrigliceridi\n0.018\n0.0101\n\n\n21\nMCV\n0.015\n0.0151\n\n\n22\nALP\n0.015\n0.0151\n\n\n23\nLinfociti\n0.006\n0.0101\n\n\n24\nAST\n0.003\n0.00828\n\n\n25\nINR\n0.000\n0.0124\n\n\n\n\nIn grassetto gli esami selezionati (frequenza ≥ 0.6).\n\n\nScarica la tabella: Word · LaTeX\n\n\n\n\n\n\n\n\n\n\n\nFigura 1: Frequenza di selezione in funzione della penalità (B = 1000). Penalità più forte a sinistra. Linee tratteggiate: lambda di riferimento (verticale) e soglia di 0.6 (orizzontale). In colore i cinque esami più frequenti alla lambda di riferimento.\n\n\n\n\n\nEsami selezionati: piastrine, GGT, gammaglobuline, colesterolo totale, ALT, globuli bianchi. Frequenze: piastrine (0.996), GGT (0.976), gammaglobuline (0.923), colesterolo totale (0.753), ALT (0.703), globuli bianchi (0.616); il primo escluso è albumina (0.573). ALT e globuli bianchi superano la soglia alla stessa penalità. Rispetto all’elaborazione 02 entrano ALT e globuli bianchi; rispetto alla 03 i globuli bianchi.\n\nImportanza degli esami nella RSF (variante oblique) con tutti i 25 esami\n\n\nImportanza per permutazione dei 25 esami nella RSF (variante oblique) stimata su tutta la coorte\n\n\n\nPosto\nEsame\nImportanza (VIMP)\nIC 95%\n\n\n\n\n1\nPiastrine\n0.0189\n0.0046 – 0.0332\n\n\n2\nGammaglobuline\n0.0161\n0.0038 – 0.0284\n\n\n3\nGGT\n0.0134\n0.0007 – 0.0262\n\n\n4\nColesterolo totale\n0.0126\n0.0031 – 0.0222\n\n\n5\nGlobuli bianchi\n0.0120\n0.0006 – 0.0234\n\n\n6\nLDL\n0.0101\n0.0020 – 0.0181\n\n\n7\nPT\n0.0086\n0.0005 – 0.0166\n\n\n8\nALT\n0.0070\n0.0007 – 0.0133\n\n\n9\nAlbumina\n0.0067\n-0.0029 – 0.0163\n\n\n10\nGlobuli rossi\n0.0067\n-0.0000 – 0.0133\n\n\n11\nGlicemia\n0.0033\n-0.0028 – 0.0094\n\n\n12\nSodio\n0.0025\n-0.0029 – 0.0079\n\n\n13\nBilirubina\n0.0024\n-0.0029 – 0.0076\n\n\n14\nAST\n0.0023\n-0.0011 – 0.0057\n\n\n15\nEmoglobina\n0.0017\n-0.0055 – 0.0088\n\n\n16\nTrigliceridi\n0.0013\n-0.0023 – 0.0049\n\n\n17\nINR\n0.0004\n-0.0056 – 0.0065\n\n\n18\nHDL\n0.0000\n-0.0046 – 0.0047\n\n\n19\nALP\n-0.0003\n-0.0028 – 0.0023\n\n\n20\nCreatinina\n-0.0007\n-0.0037 – 0.0022\n\n\n21\nLinfociti\n-0.0008\n-0.0038 – 0.0023\n\n\n22\nProteine totali\n-0.0008\n-0.0035 – 0.0020\n\n\n23\nNeutrofili\n-0.0009\n-0.0036 – 0.0018\n\n\n24\nPotassio\n-0.0010\n-0.0034 – 0.0014\n\n\n25\nMCV\n-0.0011\n-0.0037 – 0.0016\n\n\n\n\nRSF, variante oblique (aorsf, 1000 alberi, parametri predefiniti). VIMP: di quanto cala il C-index fuori dal campione (out-of-bag) quando i valori dell’esame vengono mescolati a caso tra i pazienti. In grassetto gli esami con IC tutto sopra zero.\n\n\nScarica la tabella: Word · LaTeX\n\n\n\nCon la RSF nella variante oblique (Jaeger et al. 2019), che divide i pazienti su combinazioni di esami, i primi 6 esami per importanza sono piastrine, gammaglobuline, GGT, colesterolo totale, globuli bianchi, LDL: 5 su 6 coincidono con quelli scelti dal LASSO-Cox. Esami con intervallo di confidenza (Ishwaran e Lu 2019) tutto sopra zero: piastrine, gammaglobuline, GGT, colesterolo totale, globuli bianchi, LDL, PT, ALT.",
+    "crumbs": [
+      "Elaborazioni",
+      "RSF per progressione malattia epatica, con varici (IV)"
+    ]
+  },
+  {
+    "objectID": "elaborazioni/04-progressione-con-varici-iv.html#auc-al-crescere-del-numero-di-esami",
+    "href": "elaborazioni/04-progressione-con-varici-iv.html#auc-al-crescere-del-numero-di-esami",
+    "title": "RSF per progressione malattia epatica, con varici (IV)",
+    "section": "AUC al crescere del numero di esami",
+    "text": "AUC al crescere del numero di esami\nRSF (variante oblique) con i primi k esami, nell’ordine del LASSO-Cox (lambda stabile, dalla più alta); AUC a 4 anni negli stessi 50 fold delle prestazioni (sezione 6).\n\n\n\n\n\n\n\n\nFigura 2: AUC a 4 anni al crescere del numero di esami, RSF (variante oblique) (media ± errore standard sui 50 fold, con la correzione di Nadeau e Bengio (2003)).\n\n\n\n\n\n\n\nAUC a 4 anni della RSF (variante oblique) con i primi k esami (validazione incrociata 5 fold × 10 ripetizioni)\n\n\n\nNumero di esami\nEsame aggiunto\nAUC a 4 anni\n\n\n\n\n1\nPiastrine\n0.781 ± 0.082\n\n\n2\nGammaglobuline\n0.793 ± 0.074\n\n\n3\nGGT\n0.800 ± 0.073\n\n\n4\nColesterolo totale\n0.782 ± 0.088\n\n\n5\nALT\n0.812 ± 0.079\n\n\n6\nGlobuli bianchi\n0.815 ± 0.076\n\n\n7\nAlbumina\n0.825 ± 0.072\n\n\n8\nGlicemia\n0.821 ± 0.076\n\n\n\n\nMedia ± DS tra i 50 fold.\n\n\nScarica la tabella: Word · LaTeX\n\n\n\nLa curva è la stessa dell’elaborazione 02: i primi 6 esami nell’ordine del LASSO-Cox sono proprio quelli di questo modello. Con le sole piastrine l’AUC è 0.781; con 4 esami 0.782; con 5 (aggiunta di ALT) 0.812; con 6 (aggiunta dei globuli bianchi) 0.815; con 8 esami 0.821.",
+    "crumbs": [
+      "Elaborazioni",
+      "RSF per progressione malattia epatica, con varici (IV)"
+    ]
+  },
+  {
+    "objectID": "elaborazioni/04-progressione-con-varici-iv.html#modello",
+    "href": "elaborazioni/04-progressione-con-varici-iv.html#modello",
+    "title": "RSF per progressione malattia epatica, con varici (IV)",
+    "section": "5. Modello e iperparametri",
+    "text": "5. Modello e iperparametri\nDue modelli confrontati alla pari, con gli stessi esami (piastrine, GGT, gammaglobuline, colesterolo totale, ALT, globuli bianchi) e la stessa coorte: Random Survival Forest nella variante oblique (Jaeger et al. 2019), che divide i pazienti su combinazioni lineari degli esami, e modello di Cox. Nessun iperparametro è stato ottimizzato: per la RSF si usano i valori predefiniti del pacchetto aorsf, tranne il numero di alberi (1000).\n\n\nIperparametri dei due modelli\n\n\n\n\n\n\n\n\nParametro\nRSF (variante oblique)\nCox\n\n\n\n\nEsami\nPiastrine, GGT, Gammaglobuline, Colesterolo totale, ALT, Globuli bianchi\nPiastrine, GGT, Gammaglobuline, Colesterolo totale, ALT, Globuli bianchi\n\n\nAlberi\n1000\n—\n\n\nEsami provati a ogni divisione (mtry)\n3\n—\n\n\nDivisione dei nodi\ncombinazione lineare degli esami, coefficienti da regressione di Cox (1 iterazione di Newton-Raphson)\n—\n\n\nScelta del punto di divisione\nlog-rank su 5 punti a caso; fino a 3 tentativi; statistica minima 3.84\n—\n\n\nDimensione dei nodi\nper dividere: almeno 10 pazienti e 5 eventi; nodo terminale: almeno 5 pazienti e 1 evento\n—\n\n\nCampionamento per albero\nbootstrap, frazione 0.632\n—\n\n\nTrasformazioni\nnessuna\nlog degli esami con |asimmetria| &gt; 1 nel training\n\n\nLegami tra tempi di evento\nefron\nefron\n\n\nPenalizzazione\nnessuna\nnessuna (massima verosimiglianza)\n\n\nMancanti\nmediana del training\nmediana del training\n\n\nPazienti / eventi\n365 / 104\n365 / 104\n\n\nTempo\nanni dalla prima visita (dalle date)\nanni dalla prima visita (dalle date)\n\n\nPacchetto R\naorsf 0.1.6\nsurvival 3.8.13\n\n\n\n\nRSF (variante oblique): valori predefiniti di aorsf tranne il numero di alberi. Mancanti e trasformazioni stimati nel training di ogni fold.\n\n\nScarica la tabella: Word · LaTeX",
+    "crumbs": [
+      "Elaborazioni",
+      "RSF per progressione malattia epatica, con varici (IV)"
+    ]
+  },
+  {
+    "objectID": "elaborazioni/04-progressione-con-varici-iv.html#risultati",
+    "href": "elaborazioni/04-progressione-con-varici-iv.html#risultati",
+    "title": "RSF per progressione malattia epatica, con varici (IV)",
+    "section": "6. Risultati",
+    "text": "6. Risultati\nValidazione incrociata a 5 fold ripetuta 10 volte (fold stratificati per evento, gli stessi per tutti i modelli); metriche sui pazienti lasciati fuori, all’orizzonte di 4 anni. Nel training di ogni fold si stimano mediane, modello e soglia di rischio (incidenza cumulativa a 4 anni, circa 10%). Accuratezza, sensibilità, specificità e Brier pesano i pazienti per l’inverso della probabilità di non essere censurati (IPCW). I due modelli usano i 6 esami scelti su tutta la coorte, compresi i pazienti di test. Stima onesta (LASSO-Cox con la stessa regola rifatto nel training di ogni fold): AUC 0.804 per la RSF e 0.812 per il Cox. Con 4 esami (elaborazione 02) l’AUC era 0.781 per la RSF e 0.806 per il Cox; con 5 esami (elaborazione 03, ALT senza globuli bianchi) 0.811 e 0.828.\n\n\nPrestazioni a 4 anni in validazione incrociata (5 fold × 10 ripetizioni)\n\n\n\n\n\n\n\n\n\n\n\n\nModello\nAccuratezza\nSensibilità\nSpecificità\nAUC a 4 anni\nC-index\nBrier a 4 anni\n\n\n\n\nRSF (variante oblique), 6 esami\n0.711 ± 0.045\n0.814 ± 0.152\n0.699 ± 0.048\n0.814 ± 0.077\n0.785 ± 0.049\n0.077 ± 0.019\n\n\nCox, 6 esami\n0.759 ± 0.051\n0.728 ± 0.192\n0.760 ± 0.051\n0.832 ± 0.070\n0.799 ± 0.045\n0.074 ± 0.019\n\n\n\n\nMedia ± DS tra i 50 fold. Brier: più basso è meglio.\n\n\nScarica la tabella: Word · LaTeX\n\n\n\n\nTerzili di rischio a 4 anni\nIn ogni fold i pazienti di test sono divisi in tre gruppi di rischio previsto (basso, medio, alto) con i limiti stimati nel training: 33° e 67° percentile del rischio previsto (per il Cox sul training stesso, per la RSF fuori dal campione bootstrap di ogni albero). Sensibilità e specificità (IPCW) per due regole: positivo = rischio alto; positivo = rischio medio o alto.\n\n\nSensibilità e specificità a 4 anni per terzili di rischio (validazione incrociata 5 fold × 10 ripetizioni)\n\n\n\n\n\n\n\n\n\n\nModello\nAlto: sensibilità\nAlto: specificità\nMedio o alto: sensibilità\nMedio o alto: specificità\n\n\n\n\nRSF (variante oblique), 6 esami\n0.814 ± 0.147\n0.709 ± 0.052\n0.941 ± 0.078\n0.346 ± 0.060\n\n\nCox, 6 esami\n0.815 ± 0.163\n0.716 ± 0.056\n0.950 ± 0.075\n0.346 ± 0.062\n\n\n\n\nMedia ± DS tra i 50 fold. Alto: positivi i pazienti nel terzile di rischio più alto. Medio o alto: positivi i pazienti nel secondo o terzo terzile.\n\n\nScarica la tabella: Word · LaTeX\n\n\n\n\n\nPazienti, eventi e incidenza osservata a 4 anni per terzile di rischio previsto\n\n\n\n\n\n\n\n\n\n\n\nModello\nTerzile\nPazienti\nEventi\nRischio medio previsto\nIncidenza osservata (KM)\n\n\n\n\nRSF (variante oblique), 6 esami\nbasso (&lt; 3.1%)\n120\n10\n1.8%\n1.8%\n\n\n\nmedio (3.1–10.4%)\n123\n24\n5.9%\n3.5%\n\n\n\nalto (≥ 10.4%)\n122\n70\n24.4%\n24.2%\n\n\nCox, 6 esami\nbasso (&lt; 2.8%)\n120\n9\n1.5%\n1.4%\n\n\n\nmedio (2.8–8.1%)\n124\n25\n4.9%\n3.6%\n\n\n\nalto (≥ 8.1%)\n120\n70\n22.5%\n24.8%\n\n\n\n\nLimiti dei terzili: media tra i fold. Pazienti di test riuniti per ripetizione (ognuno una volta), poi media sulle 10 ripetizioni. Incidenza osservata: Kaplan-Meier a 4 anni.\n\n\nScarica la tabella: Word · LaTeX\n\n\n\n\n\n\n\n\n\n\n\nFigura 3: Incidenza cumulativa della prima complicanza (1 − Kaplan-Meier) per terzile di rischio previsto a 4 anni, in validazione incrociata: verde rischio basso, giallo medio, rosso alto. Media sulle 10 ripetizioni delle curve dei pazienti di test; bande: IC 95%. Linea tratteggiata: orizzonte di 4 anni. Sotto le curve, i pazienti ancora a rischio.\n\n\n\n\n\n\n\nCalibrazione a 4 anni\nPrevisioni fuori dal fold, mediate sulle 10 ripetizioni (una per paziente). Punti: quintili di rischio previsto, con incidenza osservata (Kaplan-Meier) e intervallo di confidenza al 95%. Linea: curva di calibrazione liscia (Austin et al. 2020). Diagonale: calibrazione perfetta.\n\n\n\n\n\n\n\n\nFigura 4: Calibrazione a 4 anni in validazione incrociata.\n\n\n\n\n\n\n\nCalibrazione a 4 anni in validazione incrociata\n\n\n\n\n\n\n\n\n\n\n\n\nModello\nRischio medio previsto\nIncidenza osservata\nO/E\nPendenza\nICI\nE90\n\n\n\n\nRSF (variante oblique), 6 esami\n10.8%\n9.9%\n0.92\n0.93\n0.012\n0.034\n\n\nCox, 6 esami\n9.6%\n9.9%\n1.03\n0.93\n0.008\n0.013\n\n\n\n\nO/E: incidenza osservata / rischio medio previsto (ideale 1). Pendenza: ideale 1; minore di 1 vuol dire rischi previsti troppo estremi. ICI ed E90: differenza assoluta media e 90° percentile tra rischio previsto e osservato (ideale 0).\n\n\nScarica la tabella: Word · LaTeX",
+    "crumbs": [
+      "Elaborazioni",
+      "RSF per progressione malattia epatica, con varici (IV)"
+    ]
+  },
+  {
+    "objectID": "elaborazioni/04-progressione-con-varici-iv.html#bibliografia",
+    "href": "elaborazioni/04-progressione-con-varici-iv.html#bibliografia",
+    "title": "RSF per progressione malattia epatica, con varici (IV)",
+    "section": "Bibliografia",
+    "text": "Bibliografia\n\n\nAustin, Peter C., Frank E. Harrell, e David van Klaveren. 2020. «Graphical calibration curves and the integrated calibration index (ICI) for survival models». Statistics in Medicine 39 (21): 2714–42. https://doi.org/10.1002/sim.8570.\n\n\nHarrell, Frank E., Kerry L. Lee, e Daniel B. Mark. 1996. «Multivariable prognostic models: issues in developing models, evaluating assumptions and adequacy, and measuring and reducing errors». Statistics in Medicine 15 (4): 361–87. https://doi.org/10.1002/(SICI)1097-0258(19960229)15:4%3C361::AID-SIM168%3E3.0.CO;2-4.\n\n\nIshwaran, Hemant, e Min Lu. 2019. «Standard errors and confidence intervals for variable importance in random forest regression, classification, and survival». Statistics in Medicine 38 (4): 558–82. https://doi.org/10.1002/sim.7803.\n\n\nJaeger, Byron C., D. Leann Long, Dustin M. Long, et al. 2019. «Oblique random survival forests». The Annals of Applied Statistics 13 (3): 1847–83. https://doi.org/10.1214/19-AOAS1261.\n\n\nMeinshausen, Nicolai, e Peter Bühlmann. 2010. «Stability selection». Journal of the Royal Statistical Society: Series B (Statistical Methodology) 72 (4): 417–73. https://doi.org/10.1111/j.1467-9868.2010.00740.x.\n\n\nNadeau, Claude, e Yoshua Bengio. 2003. «Inference for the generalization error». Machine Learning 52 (3): 239–81. https://doi.org/10.1023/A:1024068626366.\n\n\nTibshirani, Robert. 1997. «The lasso method for variable selection in the Cox model». Statistics in Medicine 16 (4): 385–95. https://doi.org/10.1002/(SICI)1097-0258(19970228)16:4%3C385::AID-SIM380%3E3.0.CO;2-3.",
+    "crumbs": [
+      "Elaborazioni",
+      "RSF per progressione malattia epatica, con varici (IV)"
     ]
   }
 ]

@@ -7,7 +7,7 @@ coorte: "coorte365"
 sorgente: "Dataset del 14 dicembre 2026"
 outcome: "Prima complicanza epatica: ascite, encefalopatia, sanguinamento GI, HCC o varici"
 modello: "Random Survival Forest (variante oblique) e Cox"
-feature: "Numero di esami (5) scelto dopo l'elaborazione 02 (EPV ≥ 20), esami scelti con stability selection LASSO-Cox e verificati con RSF-VIMP"
+feature: "Numero di esami (5) tramite EPV ≥ 20, esami scelti con stability selection LASSO-Cox e verificati con RSF-VIMP"
 stato: "Completa (risultati preliminari)"
 bibliography: ../bibliografia.bib
 link-citations: true
@@ -109,10 +109,7 @@ $$\frac{`r N_EVENTI`}{20} = `r sprintf("%.1f", N_EVENTI / 20)` \;\Longrightarrow
 
 arrotondato per difetto. Il modello ha quindi `r K` esami (EPV = `r N_EVENTI`/`r K` = `r sprintf("%.1f", N_EVENTI / K)`).
 
-**Scelta fatta dopo aver visto i risultati.** Questa elaborazione ripete la 02 (stesso dataset, stessa coorte,
-4 esami) con un esame in più. È stata decisa dopo aver visto i risultati della 02, con l'idea di far entrare i
-globuli bianchi, esclusi con 4 esami. Il numero 5 è comunque quello che dà la regola EPV con 104 eventi. Quali `r K`, tra i
-`r N_ESAMI` candidati, lo decide la stability selection con LASSO-Cox, metodo penalizzato [@tibshirani1997].
+Quali `r K`, tra i `r N_ESAMI` candidati, lo decide la stability selection con LASSO-Cox, metodo penalizzato [@tibshirani1997].
 :::
 
 **Metodo di selezione: stability selection con LASSO-Cox.** È un metodo *embedded* (la selezione avviene

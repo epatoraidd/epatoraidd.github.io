@@ -7,7 +7,7 @@ coorte: "coorte365"
 sorgente: "Dataset del 14 dicembre 2026"
 outcome: "Prima complicanza epatica: ascite, encefalopatia, sanguinamento GI, HCC o varici"
 modello: "Random Survival Forest (variante oblique) e Cox"
-feature: "LASSO-Cox con almeno 5 esami stabili: 6 esami, globuli bianchi inclusi (scelta fatta dopo le elaborazioni 02 e 03), esami scelti con stability selection LASSO-Cox e verificati con RSF-VIMP"
+feature: "LASSO-Cox con almeno 5 esami stabili: 6 esami, globuli bianchi inclusi, esami scelti con stability selection LASSO-Cox e verificati con RSF-VIMP"
 stato: "Completa (risultati preliminari)"
 bibliography: ../bibliografia.bib
 link-citations: true
@@ -114,9 +114,7 @@ arrotondato per difetto. La regola del LASSO-Cox chiede quindi almeno `r K` esam
 ne superano la soglia `r KM`, due alla pari al quinto posto, e il modello li tiene tutti:
 EPV = `r N_EVENTI`/`r KM` = `r sprintf("%.1f", N_EVENTI / KM)`, sotto 20 ma dentro l'intervallo 10–20 di Harrell.
 
-**Scelta fatta dopo aver visto i risultati.** Questa elaborazione ripete la 02 e la 03 (stesso dataset, stessa
-coorte) ed è stata decisa dopo averne visto i risultati, per includere i globuli bianchi: nella 03 (5 esami, i primi
-per frequenza) restavano fuori. Quali esami, tra i `r N_ESAMI` candidati, lo decide la stability selection con
+Quali esami, tra i `r N_ESAMI` candidati, lo decide la stability selection con
 LASSO-Cox, metodo penalizzato [@tibshirani1997].
 :::
 

@@ -292,6 +292,11 @@ Possibile anche l'analisi di luglio 2026 in `../lasso_cox_luglio2026`.
 - In cima a ogni pagina "Ultimo aggiornamento: data, ore" (filtro `_includes/aggiornamento.lua`): la più recente tra
   il .qmd e il suo `_freeze/.../html.json`; data dell'ultimo commit, o data del file se ha modifiche non committate.
   Per questo il workflow fa il checkout con `fetch-depth: 0`.
+- Le pagine il cui contenuto viene da altri file indicano nel front matter `aggiornamento-da` (glob): la data è la più
+  recente anche tra quei file. `sorgenti/index.qmd`: `sorgenti/*.yml`, `elaborazioni/*.qmd`; `elaborazioni/index.qmd`:
+  `elaborazioni/*.qmd`. Regola dell'utente (2026-12-15): le date "Ultimo aggiornamento" vanno sempre aggiornate quando
+  serve. Dopo aver aggiunto o cambiato un dataset o un'elaborazione rendere esplicitamente `sorgenti/index.qmd`
+  (il freeze non la riesegue: la tabella "Dataset e coorti" restava ferma al 12/12) e la pagina del dataset.
 
 - `quarto render` di tutto il sito NON riesegue una pagina se cambia solo `R/funzioni/pagine.R` (freeze): dopo modifiche
   alle funzioni rendere la pagina da sola, es. `LC_ALL=C.UTF-8 quarto render elaborazioni/01-progressione-con-varici.qmd`.

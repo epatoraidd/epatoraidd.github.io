@@ -15,6 +15,7 @@ listing:
     modello: "Modello"
     n_feature: "Numero di feature"
     stato: "Stato"
+aggiornamento-da: ["elaborazioni/*.qmd"]   # data di "Ultimo aggiornamento": anche da questi file
 ---
 
 Ogni pagina descrive un'elaborazione dall'inizio alla fine: da quale dataset parte, come è

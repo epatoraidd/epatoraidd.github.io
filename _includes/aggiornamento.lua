@@ -3,6 +3,9 @@
 --   file senza modifiche locali -> data dell'ultimo commit che lo ha cambiato (anche su GitHub Actions,
 --   che deve fare il checkout con tutta la storia: fetch-depth 0);
 --   file modificato e non ancora committato -> data di modifica del file.
+-- Una pagina il cui contenuto viene da altri file (elenchi) li indica nel front matter, anche con *:
+--   aggiornamento-da: ["sorgenti/*.yml", "elaborazioni/*.qmd"]
+-- e la data diventa la piu' recente anche tra quei file.
 
 local function comando(cmd)
   local p = io.popen(cmd .. " 2>/dev/null")
@@ -31,6 +34,14 @@ function Pandoc(doc)
   if not dir or not file then return doc end
   local rel = file:sub(#dir + 2)
   local candidati = { rel, "_freeze/" .. rel:gsub("%.qmd$", "") .. "/execute-results/html.json" }
+  local dip = doc.meta["aggiornamento-da"]
+  if dip then
+    if dip.t ~= "MetaList" then dip = { dip } end
+    for _, g in ipairs(dip) do
+      local elenco = comando("cd " .. q(dir) .. " && ls -d " .. pandoc.utils.stringify(g))
+      for f in elenco:gmatch("[^\n]+") do table.insert(candidati, f) end
+    end
+  end
   local max
   for _, f in ipairs(candidati) do
     local e = epoca(dir, f)

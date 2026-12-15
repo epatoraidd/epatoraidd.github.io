@@ -1,6 +1,7 @@
 ---
 title: "Dataset"
 subtitle: "I dataset del database epatologico e le coorti costruite da ciascuno"
+aggiornamento-da: ["sorgenti/*.yml", "elaborazioni/*.qmd"]   # data di "Ultimo aggiornamento": anche da questi file
 ---
 
 ```{r}

@@ -23,6 +23,7 @@ TAB <- function(nome) file.path("results", DATASET, "tabelle", paste0(ELAB, "_",
 SUFF <- "_almeno5"                                                 # almeno 5 esami, tutti quelli sopra soglia (decisione dell'utente, 2026-12-15)
 REG <- regola_lasso(DATASET, COORTE, suffisso = SUFF)
 VARIANTE_RSF <- "tempo-date_h4_cv5x10_almeno5"                       # file di R/rsf.R min_esami=5
+EPV <- 17                                                           # soglia di eventi per variabile (decisione dell'utente, 2026-12-15)
 KM <- length(REG$selezionati)                                       # esami del modello (6: due alla pari al quinto posto)
 NOMI_MODELLI <- sub("4 esami", paste(KM, "esami"), NOMI_MODELLI)
 NOMI_CALIBRAZIONE <- sub("4 esami", paste(KM, "esami"), NOMI_CALIBRAZIONE)
@@ -106,14 +107,14 @@ $$\text{EPV} = \frac{\text{numero di eventi}}{\text{numero di variabili}}
 \quad\Longrightarrow\quad
 \text{numero massimo di variabili} = \frac{\text{numero di eventi}}{\text{EPV}}$$
 
-Harrell, Lee e Mark [-@harrell1996] raccomandano da 10 a 20 eventi per variabile. Con la soglia
-prudente di 20 e i `r N_EVENTI` eventi della coorte:
+Harrell, Lee e Mark [-@harrell1996] raccomandano da 10 a 20 eventi per variabile. Con una soglia di
+`r EPV` eventi per variabile, compresa in questo intervallo, e i `r N_EVENTI` eventi della coorte:
 
-$$\frac{`r N_EVENTI`}{20} = `r sprintf("%.1f", N_EVENTI / 20)` \;\Longrightarrow\; `r floor(N_EVENTI / 20)` \text{ esami}$$
+$$\frac{`r N_EVENTI`}{`r EPV`} = `r sprintf("%.1f", N_EVENTI / EPV)` \;\Longrightarrow\; `r floor(N_EVENTI / EPV)` \text{ esami}$$
 
-arrotondato per difetto. La regola del LASSO-Cox chiede quindi almeno `r K` esami stabili; a quella penalità
-ne superano la soglia `r KM`, due alla pari al quinto posto, e il modello li tiene tutti:
-EPV = `r N_EVENTI`/`r KM` = `r sprintf("%.1f", N_EVENTI / KM)`, sotto 20 ma dentro l'intervallo 10–20 di Harrell.
+arrotondato per difetto. Il modello ha quindi `r KM` esami (EPV = `r N_EVENTI`/`r KM` = `r sprintf("%.1f", N_EVENTI / KM)`).
+La regola del LASSO-Cox chiede almeno `r K` esami stabili; a quella penalità ne superano la soglia `r KM`,
+due alla pari al quinto posto.
 
 Quali esami, tra i `r N_ESAMI` candidati, lo decide la stability selection con
 LASSO-Cox, metodo penalizzato [@tibshirani1997].

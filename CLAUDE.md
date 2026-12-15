@@ -266,6 +266,7 @@ se non esiste. Verificato su 2026-11-25 (`verifica=coorte355`): identica (pazien
   dichiarato. File con suffisso `_almeno5` (rsf: variante `tempo-date_h4_cv5x10_almeno5`); nella pagina KM = esami del modello.
 - Pagine 03 e 04 SENZA la dichiarazione "scelta fatta dopo aver visto i risultati" (decisione dell'utente, 2026-12-15:
   la tiene a mente lui; nel paper 03 e 04 vanno come sensibilità rispetto alla 02).
+- Riquadro EPV della pagina 04 con soglia 17 (decisione dell'utente, 2026-12-15): 104/17 = 6.1 -> 6 esami.
 - Risultati: Cox AUC 0.832 (onesta 0.812), ORSF 0.814 (onesta 0.804); pendenza 0.93 entrambi. Rispetto alla 03 (+GB): +0.003
   a +0.004, dentro la variabilità.
 
